@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enquiry | Dr. Jigneshkumar P. Desai</title>
+<meta name="description" content="Send an enquiry to Dr. Jigneshkumar P. Desai about PCB design, power electronics, robotics, training or research collaboration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.form{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:grid;gap:16px;max-width:760px}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form label{display:block;font-size:.88rem;color:var(--muted);margin-bottom:6px}
+.form input,.form select,.form textarea{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--copper);border-color:transparent}
+.form textarea{min-height:150px;resize:vertical}
+.form .err{color:#ff8a80;font-size:.82rem;margin-top:4px;display:none}
+.form button{justify-self:start;border:0;cursor:pointer;font:inherit}
+.note{color:var(--muted);font-size:.85rem}
+.sent{display:none;background:#123326;border:1px solid var(--green);border-radius:var(--radius);padding:18px;margin-bottom:22px;max-width:760px}
+@media (max-width:600px){.form .row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="chip mono">JD</span>Dr. J. P. Desai</a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="index.html#teaching">Teaching</a></li>
+      <li><a href="index.html#students">Students</a></li>
+      <li><a href="index.html#books">Books</a></li>
+      <li><a href="index.html#publications">Publications</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="enquiry.html">Enquiry</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <span class="kicker">Enquiry</span>
+    <h1>Tell me about your project</h1>
+    <p class="lead">PCB design, power electronics, robotics, training or research collaboration: describe what you need and I'll reply by email, usually within two working days.</p>
+  </div>
+</header>
+
+<section style="border-top:none;padding-top:10px">
+  <div class="wrap">
+    <div class="sent" id="sent"><b>Thank you, your enquiry was sent.</b> I'll reply by email soon.</div>
+    <form class="form" id="enquiry" action="https://formsubmit.co/jpd.fetr@gmail.com" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="New website enquiry (djignesh02.github.io)">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://djignesh02.github.io/enquiry.html?sent=1">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <div class="row">
+        <div><label for="name">Your name *</label><input id="name" name="name" required><div class="err">Enter your name.</div></div>
+        <div><label for="email">Email *</label><input id="email" name="email" type="email" required><div class="err">Enter a valid email address.</div></div>
+      </div>
+      <div class="row">
+        <div><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel"></div>
+        <div><label for="org">College or company (optional)</label><input id="org" name="organisation"></div>
+      </div>
+      <div><label for="type">Enquiry about *</label>
+        <select id="type" name="enquiry_type" required>
+          <option value="">Choose one</option>
+          <option>PCB design and prototyping</option>
+          <option>Power electronics project (converter, inverter, BMS)</option>
+          <option>Robotics project or training</option>
+          <option>Workshop, FDP or course</option>
+          <option>Research collaboration or Ph.D. supervision</option>
+          <option>Other</option>
+        </select><div class="err">Choose what your enquiry is about.</div></div>
+      <div><label for="msg">Details *</label><textarea id="msg" name="message" required placeholder="What you need, ratings or specifications, quantity, and your timeline"></textarea><div class="err">Add a few details about your enquiry.</div></div>
+      <button class="btn primary" type="submit">Send enquiry</button>
+      <p class="note">Your details go only to Dr. Desai's email through the FormSubmit service and are used only to reply to you. You can also write directly to <a href="mailto:jpd.fetr@gmail.com">jpd.fetr@gmail.com</a>.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Dr. Jigneshkumar P. Desai</span>
+    <span class="mono">PCB · Power electronics · Robotics · Teaching</span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+</script>
+<script>
+if (location.search.indexOf('sent=1') !== -1) { document.getElementById('sent').style.display = 'block'; }
+document.getElementById('enquiry').addEventListener('submit', function (ev) {
+  var ok = true;
+  this.querySelectorAll('[required]').forEach(function (f) {
+    var err = f.parentNode.querySelector('.err');
+    var bad = !f.value.trim() || (f.type === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.value));
+    if (err) err.style.display = bad ? 'block' : 'none';
+    if (bad) ok = false;
+  });
+  if (!ok) ev.preventDefault();
+});
+document.querySelectorAll('#enquiry [required]').forEach(function (f) {
+  f.addEventListener('input', function () { var err = f.parentNode.querySelector('.err'); if (err) err.style.display = 'none'; });
+});
+</script>
+<script src="chat.js" defer></script>
+</body>
+</html>
