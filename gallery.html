@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery | Dr. Jigneshkumar P. Desai</title>
+<meta name="description" content="Photos from robotics training, university events and lab work by Dr. Jigneshkumar P. Desai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="chip mono">JD</span>Dr. J. P. Desai</a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="index.html#teaching">Teaching</a></li>
+      <li><a href="index.html#students">Students</a></li>
+      <li><a href="index.html#books">Books</a></li>
+      <li><a href="index.html#publications">Publications</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <span class="kicker">Gallery</span>
+    <h1>Teaching, robotics and events</h1>
+    <p class="lead">Moments from robotics training sessions, university events and hands-on builds. Click a photo to see it full size.</p>
+  </div>
+</header>
+
+<section style="border-top:none;padding-top:10px">
+  <div class="wrap">
+    <h2 style="font-size:1.4rem;margin-bottom:16px">Robotics training: Certified Robot Developer, Level 1</h2>
+    <div class="gallery">
+      <figure><a href="images/robotics-certificate-2.jpg"><img src="images/robotics-certificate-2.jpg" alt="Presenting a Certified Robot Developer certificate next to a student-built robot" loading="lazy"></a><figcaption>Certificate and a student-built robot car</figcaption></figure>
+      <figure><a href="images/robotics-certificate-4.jpg"><img src="images/robotics-certificate-4.jpg" alt="Certificate presentation in front of an IR sensor wiring slide" loading="lazy"></a><figcaption>After the IR sensor and Arduino session</figcaption></figure>
+      <figure><a href="images/robotics-certificate-3.jpg"><img src="images/robotics-certificate-3.jpg" alt="Certificate presentation during a block-programming lesson" loading="lazy"></a><figcaption>Block programming for robots</figcaption></figure>
+      <figure><a href="images/robotics-certificate-1.jpg"><img src="images/robotics-certificate-1.jpg" alt="Certificate presentation in the robotics classroom" loading="lazy"></a><figcaption>Level 1 robot developer certificate</figcaption></figure>
+      <figure><video controls preload="none" poster="images/robot-demo-poster.jpg"><source src="images/robot-demo.mp4" type="video/mp4"></video><figcaption>A robot car on test at home</figcaption></figure>
+    </div>
+
+    <h2 style="font-size:1.4rem;margin:48px 0 16px">University and personal</h2>
+    <div class="gallery">
+      <figure><a href="images/convocation-parul-university.jpg"><img src="images/convocation-parul-university.jpg" alt="Dr. Desai at the 10th convocation of Parul University" loading="lazy"></a><figcaption>10th Convocation, Parul University</figcaption></figure>
+      <figure><a href="images/family.jpg"><img src="images/family.jpg" alt="Dr. Desai with his family" loading="lazy"></a><figcaption>With my family</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Dr. Jigneshkumar P. Desai</span>
+    <span class="mono">PCB · Power electronics · Robotics · Teaching</span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
