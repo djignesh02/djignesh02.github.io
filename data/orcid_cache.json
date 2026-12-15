@@ -1,0 +1,3065 @@
+{
+ "last-modified-date": {
+  "value": 1796970793216
+ },
+ "group": [
+  {
+   "last-modified-date": {
+    "value": 1790853171680
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1088/2631-8695/aeab45",
+      "external-id-normalized": {
+       "value": "10.1088/2631-8695/aeab45",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1088/2631-8695/aeab45"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 227518738,
+     "created-date": {
+      "value": 1790130092435
+     },
+     "last-modified-date": {
+      "value": 1790853171680
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "AI-enabled cybersecurity framework for three-phase grid-tied inverters"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1088/2631-8695/aeab45",
+        "external-id-normalized": {
+         "value": "10.1088/2631-8695/aeab45",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1088/2631-8695/aeab45"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1088/2631-8695/aeab45"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2026"
+      },
+      "month": {
+       "value": "10"
+      },
+      "day": {
+       "value": "01"
+      }
+     },
+     "journal-title": {
+      "value": "Engineering Research Express"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/227518738",
+     "display-index": "1"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1789683655104
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1016/j.cpes.2026.04.004",
+      "external-id-normalized": {
+       "value": "10.1016/j.cpes.2026.04.004",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1016/j.cpes.2026.04.004"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 227065674,
+     "created-date": {
+      "value": 1789683655104
+     },
+     "last-modified-date": {
+      "value": 1789683655104
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Agent AI-based platform for renewable energy system design and optimization"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1016/j.cpes.2026.04.004",
+        "external-id-normalized": {
+         "value": "10.1016/j.cpes.2026.04.004",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1016/j.cpes.2026.04.004"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1016/j.cpes.2026.04.004"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2026"
+      },
+      "month": {
+       "value": "09"
+      },
+      "day": null
+     },
+     "journal-title": {
+      "value": "Cyber-Physical Energy Systems"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/227065674",
+     "display-index": "1"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1785253830650
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1007/s44465-026-00030-3",
+      "external-id-normalized": {
+       "value": "10.1007/s44465-026-00030-3",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1007/s44465-026-00030-3"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 222051032,
+     "created-date": {
+      "value": 1785253830650
+     },
+     "last-modified-date": {
+      "value": 1785253830650
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Consumer knowledge, attitude, and practice toward electric vehicle adoption: a psychometric re-evaluation of the KAP framework with PLS-SEM analysis"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1007/s44465-026-00030-3",
+        "external-id-normalized": {
+         "value": "10.1007/s44465-026-00030-3",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1007/s44465-026-00030-3"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1007/s44465-026-00030-3"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2026"
+      },
+      "month": {
+       "value": "07"
+      },
+      "day": {
+       "value": "28"
+      }
+     },
+     "journal-title": {
+      "value": "Discover Vehicles"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/222051032",
+     "display-index": "1"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1782989844169
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.20998/2074-272X.2026.4.02",
+      "external-id-normalized": {
+       "value": "10.20998/2074-272x.2026.4.02",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.20998/2074-272X.2026.4.02"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 219446905,
+     "created-date": {
+      "value": 1782989844169
+     },
+     "last-modified-date": {
+      "value": 1782989844169
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Optimal battery energy storage system scheduling in grid-connected photovoltaic systems based on metaheuristic algorithms"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.20998/2074-272X.2026.4.02",
+        "external-id-normalized": {
+         "value": "10.20998/2074-272x.2026.4.02",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.20998/2074-272X.2026.4.02"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.20998/2074-272X.2026.4.02"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2026"
+      },
+      "month": {
+       "value": "07"
+      },
+      "day": {
+       "value": "02"
+      }
+     },
+     "journal-title": {
+      "value": "Electrical Engineering & Electromechanics"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/219446905",
+     "display-index": "1"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1781729534765
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1016/j.rese.2026.05.001",
+      "external-id-normalized": {
+       "value": "10.1016/j.rese.2026.05.001",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1016/j.rese.2026.05.001"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 218037537,
+     "created-date": {
+      "value": 1781729534765
+     },
+     "last-modified-date": {
+      "value": 1781729534765
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Comparative analysis of quantum machine learning and classical deep learning for power system fault classification under noisy conditions"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1016/j.rese.2026.05.001",
+        "external-id-normalized": {
+         "value": "10.1016/j.rese.2026.05.001",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1016/j.rese.2026.05.001"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1016/j.rese.2026.05.001"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2026"
+      },
+      "month": {
+       "value": "06"
+      },
+      "day": null
+     },
+     "journal-title": {
+      "value": "Renewable Energy System and Equipment"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/218037537",
+     "display-index": "1"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1771327468698
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1016/j.dsef.2026.100116",
+      "external-id-normalized": {
+       "value": "10.1016/j.dsef.2026.100116",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1016/j.dsef.2026.100116"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 205756328,
+     "created-date": {
+      "value": 1771174511227
+     },
+     "last-modified-date": {
+      "value": 1771327468698
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Integrating machine learning and natural language processing for electric vehicle purchase intention prediction: A novel framework for emerging markets"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1016/j.dsef.2026.100116",
+        "external-id-normalized": {
+         "value": "10.1016/j.dsef.2026.100116",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1016/j.dsef.2026.100116"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1016/j.dsef.2026.100116"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2026"
+      },
+      "month": {
+       "value": "03"
+      },
+      "day": null
+     },
+     "journal-title": {
+      "value": "Development and Sustainability in Economics and Finance"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/205756328",
+     "display-index": "1"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1796970793216
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "wosuid",
+      "external-id-value": "WOS:001656689200002",
+      "external-id-normalized": {
+       "value": "wos:001656689200002",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=Publons&SrcAuth=Publons_CEL&KeyUT=WOS:001656689200002&DestLinkType=FullRecord&DestApp=WOS_CPL"
+      },
+      "external-id-relationship": "self"
+     },
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1007/s00202-025-03391-2",
+      "external-id-normalized": {
+       "value": "10.1007/s00202-025-03391-2",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1007/s00202-025-03391-2"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 201869347,
+     "created-date": {
+      "value": 1767928344077
+     },
+     "last-modified-date": {
+      "value": 1767928344077
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Parallel support vector machine classification framework for diagnosis of transformer faults"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1007/s00202-025-03391-2",
+        "external-id-normalized": {
+         "value": "10.1007/s00202-025-03391-2",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1007/s00202-025-03391-2"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1007/s00202-025-03391-2"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2026"
+      },
+      "month": {
+       "value": "02"
+      },
+      "day": null
+     },
+     "journal-title": {
+      "value": "Electrical Engineering"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/201869347",
+     "display-index": "1"
+    },
+    {
+     "put-code": 236355847,
+     "created-date": {
+      "value": 1796970793216
+     },
+     "last-modified-date": {
+      "value": 1796970793216
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
+       "path": "APP-PIPD3W8Z8DY9GESR",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Web of Science Researcher Profiles"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Parallel support vector machine classification framework for diagnosis of transformer faults"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1007/S00202-025-03391-2",
+        "external-id-normalized": {
+         "value": "10.1007/s00202-025-03391-2",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1007/S00202-025-03391-2"
+        },
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "wosuid",
+        "external-id-value": "WOS:001656689200002",
+        "external-id-normalized": {
+         "value": "wos:001656689200002",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=Publons&SrcAuth=Publons_CEL&KeyUT=WOS:001656689200002&DestLinkType=FullRecord&DestApp=WOS_CPL"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://publons.com/wos-op/publon/80907926/"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2026"
+      },
+      "month": null,
+      "day": null
+     },
+     "journal-title": {
+      "value": "Electrical Engineering"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/236355847",
+     "display-index": "1"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1784207162014
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "eid",
+      "external-id-value": "2-s2.0-105043631348",
+      "external-id-normalized": {
+       "value": "2-s2.0-105043631348",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": null,
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 220887107,
+     "created-date": {
+      "value": 1784207162014
+     },
+     "last-modified-date": {
+      "value": 1784207162014
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0002-5982-8983",
+       "path": "0000-0002-5982-8983",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Scopus - Elsevier"
+      },
+      "assertion-origin-orcid": {
+       "uri": "https://orcid.org/0000-0002-4985-1960",
+       "path": "0000-0002-4985-1960",
+       "host": "orcid.org"
+      },
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": {
+       "value": "Jigneshkumar P.Desai"
+      }
+     },
+     "title": {
+      "title": {
+       "value": "Artificial Intelligence in Engineering Education: Opportunities, Risks, and a Human-Centred Framework for Responsible Integration"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "eid",
+        "external-id-value": "2-s2.0-105043631348",
+        "external-id-normalized": {
+         "value": "2-s2.0-105043631348",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "issn",
+        "external-id-value": "08273383 19177844",
+        "external-id-normalized": {
+         "value": "0827-3383",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "part-of"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://www.scopus.com/inward/record.url?eid=2-s2.0-105043631348&partnerID=MN8TOARS"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2026"
+      },
+      "month": null,
+      "day": null
+     },
+     "journal-title": {
+      "value": "International Journal of Special Education"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/220887107",
+     "display-index": "1"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1784207162011
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "eid",
+      "external-id-value": "2-s2.0-105043565058",
+      "external-id-normalized": {
+       "value": "2-s2.0-105043565058",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": null,
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 220887105,
+     "created-date": {
+      "value": 1784207162011
+     },
+     "last-modified-date": {
+      "value": 1784207162011
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0002-5982-8983",
+       "path": "0000-0002-5982-8983",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Scopus - Elsevier"
+      },
+      "assertion-origin-orcid": {
+       "uri": "https://orcid.org/0000-0002-4985-1960",
+       "path": "0000-0002-4985-1960",
+       "host": "orcid.org"
+      },
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": {
+       "value": "Jigneshkumar P.Desai"
+      }
+     },
+     "title": {
+      "title": {
+       "value": "Rethinking Engineering Assessment in the Age of Generative Artificial Intelligence: Challenges, Risks, and a Responsible Redesign Framework"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "eid",
+        "external-id-value": "2-s2.0-105043565058",
+        "external-id-normalized": {
+         "value": "2-s2.0-105043565058",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "issn",
+        "external-id-value": "08273383 19177844",
+        "external-id-normalized": {
+         "value": "0827-3383",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "part-of"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://www.scopus.com/inward/record.url?eid=2-s2.0-105043565058&partnerID=MN8TOARS"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2026"
+      },
+      "month": null,
+      "day": null
+     },
+     "journal-title": {
+      "value": "International Journal of Special Education"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/220887105",
+     "display-index": "1"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1776290483604
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1109/SPERT67079.2025.11469368",
+      "external-id-normalized": {
+       "value": "10.1109/spert67079.2025.11469368",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1109/SPERT67079.2025.11469368"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 211834967,
+     "created-date": {
+      "value": 1776290483604
+     },
+     "last-modified-date": {
+      "value": 1776290483604
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Enhanced Modified Particle Swarm Optimization for Optimal Battery Energy Storage System Scheduling in Photovoltaic-Integrated Microgrids"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1109/SPERT67079.2025.11469368",
+        "external-id-normalized": {
+         "value": "10.1109/spert67079.2025.11469368",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1109/SPERT67079.2025.11469368"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1109/SPERT67079.2025.11469368"
+     },
+     "type": "conference-paper",
+     "publication-date": {
+      "year": {
+       "value": "2025"
+      },
+      "month": {
+       "value": "12"
+      },
+      "day": {
+       "value": "22"
+      }
+     },
+     "journal-title": null,
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/211834967",
+     "display-index": "1"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1778242493954
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1007/s44202-025-00476-8",
+      "external-id-normalized": {
+       "value": "10.1007/s44202-025-00476-8",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1007/s44202-025-00476-8"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 214075532,
+     "created-date": {
+      "value": 1778242493954
+     },
+     "last-modified-date": {
+      "value": 1778242493954
+     },
+     "source": {
+      "source-orcid": {
+       "uri": "https://orcid.org/0000-0002-4985-1960",
+       "path": "0000-0002-4985-1960",
+       "host": "orcid.org"
+      },
+      "source-client-id": null,
+      "source-name": {
+       "value": "Jigneshkumar P.Desai"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Investigation of connection between Sloka of Ashtavakra Gita with mind"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1007/s44202-025-00476-8",
+        "external-id-normalized": {
+         "value": "10.1007/s44202-025-00476-8",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1007/s44202-025-00476-8"
+        },
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "issn",
+        "external-id-value": "2731-4537",
+        "external-id-normalized": {
+         "value": "2731-4537",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://portal.issn.org/resource/ISSN/2731-4537"
+        },
+        "external-id-relationship": "part-of"
+       }
+      ]
+     },
+     "url": {
+      "value": "http://dx.doi.org/10.1007/s44202-025-00476-8"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2025"
+      },
+      "month": {
+       "value": "11"
+      },
+      "day": {
+       "value": "14"
+      }
+     },
+     "journal-title": {
+      "value": "Discover Psychology"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/214075532",
+     "display-index": "0"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1716830754374
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1007/s41403-024-00474-7",
+      "external-id-normalized": {
+       "value": "10.1007/s41403-024-00474-7",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1007/s41403-024-00474-7"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 158196452,
+     "created-date": {
+      "value": 1713797679544
+     },
+     "last-modified-date": {
+      "value": 1716830754374
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "A Study with Simulation Implementation of Field Failure Protection on Synchronous Generator"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1007/s41403-024-00474-7",
+        "external-id-normalized": {
+         "value": "10.1007/s41403-024-00474-7",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1007/s41403-024-00474-7"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1007/s41403-024-00474-7"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2024"
+      },
+      "month": {
+       "value": "06"
+      },
+      "day": null
+     },
+     "journal-title": {
+      "value": "Transactions of the Indian National Academy of Engineering"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/158196452",
+     "display-index": "0"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1711407395610
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1007/s40031-023-00976-y",
+      "external-id-normalized": {
+       "value": "10.1007/s40031-023-00976-y",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1007/s40031-023-00976-y"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 151379868,
+     "created-date": {
+      "value": 1706019008811
+     },
+     "last-modified-date": {
+      "value": 1711407395610
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Microgrid Harmonic-Restrained Dual Slope Differential Protection"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1007/s40031-023-00976-y",
+        "external-id-normalized": {
+         "value": "10.1007/s40031-023-00976-y",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1007/s40031-023-00976-y"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1007/s40031-023-00976-y"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2024"
+      },
+      "month": {
+       "value": "04"
+      },
+      "day": null
+     },
+     "journal-title": {
+      "value": "Journal of The Institution of Engineers (India): Series B"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/151379868",
+     "display-index": "0"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1683800922105
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1007/s41403-023-00399-7",
+      "external-id-normalized": {
+       "value": "10.1007/s41403-023-00399-7",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1007/s41403-023-00399-7"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 131727856,
+     "created-date": {
+      "value": 1679991704293
+     },
+     "last-modified-date": {
+      "value": 1683800922105
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Analytical Review of MTPA with Field Weakening Control of IPMSM on FEA Validated Design"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1007/s41403-023-00399-7",
+        "external-id-normalized": {
+         "value": "10.1007/s41403-023-00399-7",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1007/s41403-023-00399-7"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1007/s41403-023-00399-7"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2023"
+      },
+      "month": {
+       "value": "06"
+      },
+      "day": null
+     },
+     "journal-title": {
+      "value": "Transactions of the Indian National Academy of Engineering"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/131727856",
+     "display-index": "0"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1688899105924
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1007/978-981-99-0483-9_36",
+      "external-id-normalized": {
+       "value": "10.1007/978-981-99-0483-9_36",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1007/978-981-99-0483-9_36"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 138326220,
+     "created-date": {
+      "value": 1688899105924
+     },
+     "last-modified-date": {
+      "value": 1688899105924
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Comparative Analysis of Induction Motor Speed Control Methods"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1007/978-981-99-0483-9_36",
+        "external-id-normalized": {
+         "value": "10.1007/978-981-99-0483-9_36",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1007/978-981-99-0483-9_36"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1007/978-981-99-0483-9_36"
+     },
+     "type": "book-chapter",
+     "publication-date": {
+      "year": {
+       "value": "2023"
+      },
+      "month": null,
+      "day": null
+     },
+     "journal-title": null,
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/138326220",
+     "display-index": "0"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1796970793161
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1007/S00202-023-01993-2",
+      "external-id-normalized": {
+       "value": "10.1007/s00202-023-01993-2",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1007/S00202-023-01993-2"
+      },
+      "external-id-relationship": "self"
+     },
+     {
+      "external-id-type": "wosuid",
+      "external-id-value": "WOS:001058990000004",
+      "external-id-normalized": {
+       "value": "wos:001058990000004",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=Publons&SrcAuth=Publons_CEL&KeyUT=WOS:001058990000004&DestLinkType=FullRecord&DestApp=WOS_CPL"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 236355845,
+     "created-date": {
+      "value": 1796970793161
+     },
+     "last-modified-date": {
+      "value": 1796970793161
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
+       "path": "APP-PIPD3W8Z8DY9GESR",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Web of Science Researcher Profiles"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Modified blinder-based out-of-step relays with renewable integration"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1007/S00202-023-01993-2",
+        "external-id-normalized": {
+         "value": "10.1007/s00202-023-01993-2",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1007/S00202-023-01993-2"
+        },
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "wosuid",
+        "external-id-value": "WOS:001058990000004",
+        "external-id-normalized": {
+         "value": "wos:001058990000004",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=Publons&SrcAuth=Publons_CEL&KeyUT=WOS:001058990000004&DestLinkType=FullRecord&DestApp=WOS_CPL"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://publons.com/wos-op/publon/63675552/"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2023"
+      },
+      "month": null,
+      "day": null
+     },
+     "journal-title": {
+      "value": "Electrical Engineering"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/236355845",
+     "display-index": "1"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1796970793190
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "wosuid",
+      "external-id-value": "WOS:001065678600011",
+      "external-id-normalized": {
+       "value": "wos:001065678600011",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=Publons&SrcAuth=Publons_CEL&KeyUT=WOS:001065678600011&DestLinkType=FullRecord&DestApp=WOS_CPL"
+      },
+      "external-id-relationship": "self"
+     },
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.20998/2074-272X.2023.5.12",
+      "external-id-normalized": {
+       "value": "10.20998/2074-272x.2023.5.12",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.20998/2074-272X.2023.5.12"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 236355846,
+     "created-date": {
+      "value": 1796970793190
+     },
+     "last-modified-date": {
+      "value": 1796970793190
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
+       "path": "APP-PIPD3W8Z8DY9GESR",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Web of Science Researcher Profiles"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Transmission line planning using global best artificial bee colony method"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.20998/2074-272X.2023.5.12",
+        "external-id-normalized": {
+         "value": "10.20998/2074-272x.2023.5.12",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.20998/2074-272X.2023.5.12"
+        },
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "wosuid",
+        "external-id-value": "WOS:001065678600011",
+        "external-id-normalized": {
+         "value": "wos:001065678600011",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=Publons&SrcAuth=Publons_CEL&KeyUT=WOS:001065678600011&DestLinkType=FullRecord&DestApp=WOS_CPL"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://publons.com/wos-op/publon/63675555/"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2023"
+      },
+      "month": null,
+      "day": null
+     },
+     "journal-title": {
+      "value": "Electrical Engineering & Electromechanics"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/236355846",
+     "display-index": "1"
+    },
+    {
+     "put-code": 141154354,
+     "created-date": {
+      "value": 1692968028855
+     },
+     "last-modified-date": {
+      "value": 1692968028855
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Transmission line planning using global best artificial bee colony method"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.20998/2074-272X.2023.5.12",
+        "external-id-normalized": {
+         "value": "10.20998/2074-272x.2023.5.12",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.20998/2074-272X.2023.5.12"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.20998/2074-272X.2023.5.12"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2023"
+      },
+      "month": {
+       "value": "08"
+      },
+      "day": {
+       "value": "21"
+      }
+     },
+     "journal-title": {
+      "value": "Electrical Engineering & Electromechanics"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/141154354",
+     "display-index": "0"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1668419384882
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1007/s40031-022-00795-7",
+      "external-id-normalized": {
+       "value": "10.1007/s40031-022-00795-7",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1007/s40031-022-00795-7"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 118456254,
+     "created-date": {
+      "value": 1662376861930
+     },
+     "last-modified-date": {
+      "value": 1668419384882
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Three-Terminal Transmission Line Protection By Considering Effect of Infeed Current"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1007/s40031-022-00795-7",
+        "external-id-normalized": {
+         "value": "10.1007/s40031-022-00795-7",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1007/s40031-022-00795-7"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1007/s40031-022-00795-7"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2022"
+      },
+      "month": {
+       "value": "12"
+      },
+      "day": null
+     },
+     "journal-title": {
+      "value": "Journal of The Institution of Engineers (India): Series B"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/118456254",
+     "display-index": "0"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1667530196441
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1109/R10-HTC54060.2022.9929757",
+      "external-id-normalized": {
+       "value": "10.1109/r10-htc54060.2022.9929757",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1109/R10-HTC54060.2022.9929757"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 122086546,
+     "created-date": {
+      "value": 1667530196441
+     },
+     "last-modified-date": {
+      "value": 1667530196441
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Hardware Implementation of Monitoring, Control and Protection of Transformer Using IoT Based Scheme"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1109/R10-HTC54060.2022.9929757",
+        "external-id-normalized": {
+         "value": "10.1109/r10-htc54060.2022.9929757",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1109/R10-HTC54060.2022.9929757"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1109/R10-HTC54060.2022.9929757"
+     },
+     "type": "conference-paper",
+     "publication-date": {
+      "year": {
+       "value": "2022"
+      },
+      "month": {
+       "value": "09"
+      },
+      "day": {
+       "value": "16"
+      }
+     },
+     "journal-title": null,
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/122086546",
+     "display-index": "0"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1654147326591
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1007/s40031-021-00679-2",
+      "external-id-normalized": {
+       "value": "10.1007/s40031-021-00679-2",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1007/s40031-021-00679-2"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 101252671,
+     "created-date": {
+      "value": 1633943274290
+     },
+     "last-modified-date": {
+      "value": 1654147326591
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Modeling and Implementation of Power Swing Detection and Out-of-Step Protection"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1007/s40031-021-00679-2",
+        "external-id-normalized": {
+         "value": "10.1007/s40031-021-00679-2",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1007/s40031-021-00679-2"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1007/s40031-021-00679-2"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2022"
+      },
+      "month": {
+       "value": "04"
+      },
+      "day": null
+     },
+     "journal-title": {
+      "value": "Journal of The Institution of Engineers (India): Series B"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/101252671",
+     "display-index": "0"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1654616919412
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1109/INGELECTRA54297.2021.9748070",
+      "external-id-normalized": {
+       "value": "10.1109/ingelectra54297.2021.9748070",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1109/INGELECTRA54297.2021.9748070"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 111349559,
+     "created-date": {
+      "value": 1649815741358
+     },
+     "last-modified-date": {
+      "value": 1654616919412
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Analysis of Power Swings and Blackouts"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1109/INGELECTRA54297.2021.9748070",
+        "external-id-normalized": {
+         "value": "10.1109/ingelectra54297.2021.9748070",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1109/INGELECTRA54297.2021.9748070"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1109/INGELECTRA54297.2021.9748070"
+     },
+     "type": "conference-paper",
+     "publication-date": {
+      "year": {
+       "value": "2021"
+      },
+      "month": {
+       "value": "11"
+      },
+      "day": {
+       "value": "17"
+      }
+     },
+     "journal-title": null,
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/111349559",
+     "display-index": "0"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1654063542722
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1080/15325008.2021.1906794",
+      "external-id-normalized": {
+       "value": "10.1080/15325008.2021.1906794",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1080/15325008.2021.1906794"
+      },
+      "external-id-relationship": "self"
+     },
+     {
+      "external-id-type": "eid",
+      "external-id-value": "2-s2.0-85104841169",
+      "external-id-normalized": {
+       "value": "2-s2.0-85104841169",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": null,
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 92678246,
+     "created-date": {
+      "value": 1619169317310
+     },
+     "last-modified-date": {
+      "value": 1654059276194
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Power Swing Blocking Algorithm based on Real and Reactive Power Transient Stability"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1080/15325008.2021.1906794",
+        "external-id-normalized": {
+         "value": "10.1080/15325008.2021.1906794",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1080/15325008.2021.1906794"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1080/15325008.2021.1906794"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2021"
+      },
+      "month": {
+       "value": "04"
+      },
+      "day": {
+       "value": "22"
+      }
+     },
+     "journal-title": {
+      "value": "Electric Power Components and Systems"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/92678246",
+     "display-index": "0"
+    },
+    {
+     "put-code": 93341641,
+     "created-date": {
+      "value": 1620227450041
+     },
+     "last-modified-date": {
+      "value": 1654063542722
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0002-5982-8983",
+       "path": "0000-0002-5982-8983",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Scopus - Elsevier"
+      },
+      "assertion-origin-orcid": {
+       "uri": "https://orcid.org/0000-0002-4985-1960",
+       "path": "0000-0002-4985-1960",
+       "host": "orcid.org"
+      },
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": {
+       "value": "Jigneshkumar P.Desai"
+      }
+     },
+     "title": {
+      "title": {
+       "value": "Power Swing Blocking Algorithm based on Real and Reactive Power Transient Stability"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1080/15325008.2021.1906794",
+        "external-id-normalized": {
+         "value": "10.1080/15325008.2021.1906794",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "eid",
+        "external-id-value": "2-s2.0-85104841169",
+        "external-id-normalized": {
+         "value": "2-s2.0-85104841169",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "issn",
+        "external-id-value": "15325016 15325008",
+        "external-id-normalized": {
+         "value": "1532-5016",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "part-of"
+       }
+      ]
+     },
+     "url": {
+      "value": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85104841169&partnerID=MN8TOARS"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2021"
+      },
+      "month": null,
+      "day": null
+     },
+     "journal-title": {
+      "value": "Electric Power Components and Systems"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/93341641",
+     "display-index": "0"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1796970793106
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1186/S41601-021-00221-Y",
+      "external-id-normalized": {
+       "value": "10.1186/s41601-021-00221-y",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.1186/S41601-021-00221-Y"
+      },
+      "external-id-relationship": "self"
+     },
+     {
+      "external-id-type": "wosuid",
+      "external-id-value": "WOS:000729778700001",
+      "external-id-normalized": {
+       "value": "wos:000729778700001",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=Publons&SrcAuth=Publons_CEL&KeyUT=WOS:000729778700001&DestLinkType=FullRecord&DestApp=WOS_CPL"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 236355843,
+     "created-date": {
+      "value": 1796970793106
+     },
+     "last-modified-date": {
+      "value": 1796970793106
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
+       "path": "APP-PIPD3W8Z8DY9GESR",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Web of Science Researcher Profiles"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "A novel out of step relaying algorithm based on wavelet transform and a deep learning machine model"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1186/S41601-021-00221-Y",
+        "external-id-normalized": {
+         "value": "10.1186/s41601-021-00221-y",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1186/S41601-021-00221-Y"
+        },
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "wosuid",
+        "external-id-value": "WOS:000729778700001",
+        "external-id-normalized": {
+         "value": "wos:000729778700001",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=Publons&SrcAuth=Publons_CEL&KeyUT=WOS:000729778700001&DestLinkType=FullRecord&DestApp=WOS_CPL"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://publons.com/wos-op/publon/52754110/"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2021"
+      },
+      "month": null,
+      "day": null
+     },
+     "journal-title": {
+      "value": "Protection and Control of Modern Power Systems"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/236355843",
+     "display-index": "1"
+    },
+    {
+     "put-code": 104708736,
+     "created-date": {
+      "value": 1639467292484
+     },
+     "last-modified-date": {
+      "value": 1654169357095
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0001-9884-1913",
+       "path": "0000-0001-9884-1913",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Crossref"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "A novel out of step relaying algorithm based on wavelet transform and a deep learning machine model"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1186/s41601-021-00221-y",
+        "external-id-normalized": {
+         "value": "10.1186/s41601-021-00221-y",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.1186/s41601-021-00221-y"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://doi.org/10.1186/s41601-021-00221-y"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2021"
+      },
+      "month": {
+       "value": "12"
+      },
+      "day": null
+     },
+     "journal-title": {
+      "value": "Protection and Control of Modern Power Systems"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/104708736",
+     "display-index": "0"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1654063542728
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1109/TPEC51183.2021.9384987",
+      "external-id-normalized": {
+       "value": "10.1109/tpec51183.2021.9384987",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": null,
+      "external-id-relationship": "self"
+     },
+     {
+      "external-id-type": "eid",
+      "external-id-value": "2-s2.0-85104475857",
+      "external-id-normalized": {
+       "value": "2-s2.0-85104475857",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": null,
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 93341642,
+     "created-date": {
+      "value": 1620227450268
+     },
+     "last-modified-date": {
+      "value": 1654063542728
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0002-5982-8983",
+       "path": "0000-0002-5982-8983",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Scopus - Elsevier"
+      },
+      "assertion-origin-orcid": {
+       "uri": "https://orcid.org/0000-0002-4985-1960",
+       "path": "0000-0002-4985-1960",
+       "host": "orcid.org"
+      },
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": {
+       "value": "Jigneshkumar P.Desai"
+      }
+     },
+     "title": {
+      "title": {
+       "value": "Modeling and Implementation of Percentage Bias Differential Relay with Dual-Slope Characteristic"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1109/TPEC51183.2021.9384987",
+        "external-id-normalized": {
+         "value": "10.1109/tpec51183.2021.9384987",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "eid",
+        "external-id-value": "2-s2.0-85104475857",
+        "external-id-normalized": {
+         "value": "2-s2.0-85104475857",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85104475857&partnerID=MN8TOARS"
+     },
+     "type": "conference-paper",
+     "publication-date": {
+      "year": {
+       "value": "2021"
+      },
+      "month": null,
+      "day": null
+     },
+     "journal-title": {
+      "value": "2021 IEEE Texas Power and Energy Conference, TPEC 2021"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/93341642",
+     "display-index": "0"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1796970793133
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "wosuid",
+      "external-id-value": "WOS:000698831800007",
+      "external-id-normalized": {
+       "value": "wos:000698831800007",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=Publons&SrcAuth=Publons_CEL&KeyUT=WOS:000698831800007&DestLinkType=FullRecord&DestApp=WOS_CPL"
+      },
+      "external-id-relationship": "self"
+     },
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.35833/mpce.2020.000277",
+      "external-id-normalized": {
+       "value": "10.35833/mpce.2020.000277",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": {
+       "value": "https://doi.org/10.35833/mpce.2020.000277"
+      },
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 120605671,
+     "created-date": {
+      "value": 1665563301908
+     },
+     "last-modified-date": {
+      "value": 1665563301908
+     },
+     "source": {
+      "source-orcid": {
+       "uri": "https://orcid.org/0000-0002-4985-1960",
+       "path": "0000-0002-4985-1960",
+       "host": "orcid.org"
+      },
+      "source-client-id": null,
+      "source-name": {
+       "value": "Jigneshkumar P.Desai"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Phasor Measurement Unit Incorporated Adaptive Out-of-step Protection of Synchronous Generator"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.35833/mpce.2020.000277",
+        "external-id-normalized": {
+         "value": "10.35833/mpce.2020.000277",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.35833/mpce.2020.000277"
+        },
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "issn",
+        "external-id-value": "2196-5625",
+        "external-id-normalized": {
+         "value": "2196-5625",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://portal.issn.org/resource/ISSN/2196-5625"
+        },
+        "external-id-relationship": "part-of"
+       }
+      ]
+     },
+     "url": {
+      "value": "http://dx.doi.org/10.35833/mpce.2020.000277"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2021"
+      },
+      "month": null,
+      "day": null
+     },
+     "journal-title": {
+      "value": "Journal of Modern Power Systems and Clean Energy"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/120605671",
+     "display-index": "1"
+    },
+    {
+     "put-code": 236355844,
+     "created-date": {
+      "value": 1796970793133
+     },
+     "last-modified-date": {
+      "value": 1796970793133
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/APP-PIPD3W8Z8DY9GESR",
+       "path": "APP-PIPD3W8Z8DY9GESR",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Web of Science Researcher Profiles"
+      },
+      "assertion-origin-orcid": null,
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": null
+     },
+     "title": {
+      "title": {
+       "value": "Phasor Measurement Unit Incorporated Adaptive Out-of-step Protection of Synchronous Generator"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.35833/MPCE.2020.000277",
+        "external-id-normalized": {
+         "value": "10.35833/mpce.2020.000277",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://doi.org/10.35833/MPCE.2020.000277"
+        },
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "wosuid",
+        "external-id-value": "WOS:000698831800007",
+        "external-id-normalized": {
+         "value": "wos:000698831800007",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": {
+         "value": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=Publons&SrcAuth=Publons_CEL&KeyUT=WOS:000698831800007&DestLinkType=FullRecord&DestApp=WOS_CPL"
+        },
+        "external-id-relationship": "self"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://publons.com/wos-op/publon/52754111/"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2021"
+      },
+      "month": null,
+      "day": null
+     },
+     "journal-title": {
+      "value": "Journal of Modern Power Systems and Clean Energy"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/236355844",
+     "display-index": "1"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1784207162182
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "eid",
+      "external-id-value": "2-s2.0-85002142094",
+      "external-id-normalized": {
+       "value": "2-s2.0-85002142094",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": null,
+      "external-id-relationship": "self"
+     },
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.17485/ijst/2016/v9i44/95253",
+      "external-id-normalized": {
+       "value": "10.17485/ijst/2016/v9i44/95253",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": null,
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 220887146,
+     "created-date": {
+      "value": 1784207162182
+     },
+     "last-modified-date": {
+      "value": 1784207162182
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0002-5982-8983",
+       "path": "0000-0002-5982-8983",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Scopus - Elsevier"
+      },
+      "assertion-origin-orcid": {
+       "uri": "https://orcid.org/0000-0002-4985-1960",
+       "path": "0000-0002-4985-1960",
+       "host": "orcid.org"
+      },
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": {
+       "value": "Jigneshkumar P.Desai"
+      }
+     },
+     "title": {
+      "title": {
+       "value": "ANFIS-PI controller based coordinated control scheme of variable speed PMSG based WECS to improve LVRT capability of wind farm comprising fixed speed SCIG based WECS"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.17485/ijst/2016/v9i44/95253",
+        "external-id-normalized": {
+         "value": "10.17485/ijst/2016/v9i44/95253",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "eid",
+        "external-id-value": "2-s2.0-85002142094",
+        "external-id-normalized": {
+         "value": "2-s2.0-85002142094",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "issn",
+        "external-id-value": "09746846 09745645",
+        "external-id-normalized": {
+         "value": "0974-6846",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "part-of"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85002142094&partnerID=MN8TOARS"
+     },
+     "type": "journal-article",
+     "publication-date": {
+      "year": {
+       "value": "2016"
+      },
+      "month": null,
+      "day": null
+     },
+     "journal-title": {
+      "value": "Indian Journal of Science and Technology"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/220887146",
+     "display-index": "1"
+    }
+   ]
+  },
+  {
+   "last-modified-date": {
+    "value": 1784207162079
+   },
+   "external-ids": {
+    "external-id": [
+     {
+      "external-id-type": "eid",
+      "external-id-value": "2-s2.0-84966297421",
+      "external-id-normalized": {
+       "value": "2-s2.0-84966297421",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": null,
+      "external-id-relationship": "self"
+     },
+     {
+      "external-id-type": "doi",
+      "external-id-value": "10.1109/NUICONE.2015.7449620",
+      "external-id-normalized": {
+       "value": "10.1109/nuicone.2015.7449620",
+       "transient": true
+      },
+      "external-id-normalized-error": null,
+      "external-id-url": null,
+      "external-id-relationship": "self"
+     }
+    ]
+   },
+   "work-summary": [
+    {
+     "put-code": 220887124,
+     "created-date": {
+      "value": 1784207162079
+     },
+     "last-modified-date": {
+      "value": 1784207162079
+     },
+     "source": {
+      "source-orcid": null,
+      "source-client-id": {
+       "uri": "https://orcid.org/client/0000-0002-5982-8983",
+       "path": "0000-0002-5982-8983",
+       "host": "orcid.org"
+      },
+      "source-name": {
+       "value": "Scopus - Elsevier"
+      },
+      "assertion-origin-orcid": {
+       "uri": "https://orcid.org/0000-0002-4985-1960",
+       "path": "0000-0002-4985-1960",
+       "host": "orcid.org"
+      },
+      "assertion-origin-client-id": null,
+      "assertion-origin-name": {
+       "value": "Jigneshkumar P.Desai"
+      }
+     },
+     "title": {
+      "title": {
+       "value": "Prediction of total transfer capability using ANN in restructured power system"
+      },
+      "subtitle": null,
+      "translated-title": null
+     },
+     "external-ids": {
+      "external-id": [
+       {
+        "external-id-type": "doi",
+        "external-id-value": "10.1109/NUICONE.2015.7449620",
+        "external-id-normalized": {
+         "value": "10.1109/nuicone.2015.7449620",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "eid",
+        "external-id-value": "2-s2.0-84966297421",
+        "external-id-normalized": {
+         "value": "2-s2.0-84966297421",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "self"
+       },
+       {
+        "external-id-type": "isbn",
+        "external-id-value": "9781479999910",
+        "external-id-normalized": {
+         "value": "9781479999910",
+         "transient": true
+        },
+        "external-id-normalized-error": null,
+        "external-id-url": null,
+        "external-id-relationship": "part-of"
+       }
+      ]
+     },
+     "url": {
+      "value": "https://www.scopus.com/inward/record.url?eid=2-s2.0-84966297421&partnerID=MN8TOARS"
+     },
+     "type": "conference-paper",
+     "publication-date": {
+      "year": {
+       "value": "2016"
+      },
+      "month": null,
+      "day": null
+     },
+     "journal-title": {
+      "value": "Nuicone 2015 5th Nirma University International Conference on Engineering"
+     },
+     "visibility": "public",
+     "path": "/0000-0002-4985-1960/work/220887124",
+     "display-index": "1"
+    }
+   ]
+  }
+ ],
+ "path": "/0000-0002-4985-1960/works"
+}

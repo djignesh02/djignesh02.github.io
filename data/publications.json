@@ -1,0 +1,382 @@
+{
+ "updated": "15 Dec 2026",
+ "orcid_live": true,
+ "items": [
+  {
+   "kind": "journal",
+   "year": "2026",
+   "title": "Rethinking Engineering Assessment in the Age of Generative Artificial Intelligence: Challenges, Risks, and a Responsible Redesign Framework",
+   "venue": "International Journal of Special Education",
+   "doi": "",
+   "source": "ORCID"
+  },
+  {
+   "kind": "chapter",
+   "year": "2026",
+   "title": "Performance investigation and energy management strategy for fuel cell–battery hybrid electric vehicles",
+   "venue": "Springer (ICCI 2025 proceedings)",
+   "doi": "10.1007/978-3-032-31526-7_35",
+   "source": "profile.json"
+  },
+  {
+   "kind": "journal",
+   "year": "2026",
+   "title": "Parallel support vector machine classification framework for diagnosis of transformer faults",
+   "venue": "Electrical Engineering (Springer) · SCI Q2",
+   "doi": "10.1007/s00202-025-03391-2",
+   "source": "ORCID"
+  },
+  {
+   "kind": "journal",
+   "year": "2026",
+   "title": "Optimal battery energy storage system scheduling in grid-connected photovoltaic systems based on metaheuristic algorithms",
+   "venue": "Electrical Engineering & Electromechanics",
+   "doi": "10.20998/2074-272x.2026.4.02",
+   "source": "ORCID"
+  },
+  {
+   "kind": "journal",
+   "year": "2026",
+   "title": "Integrating machine learning and natural language processing for electric vehicle purchase intention prediction: A novel framework for emerging markets",
+   "venue": "Development and Sustainability in Economics and Finance",
+   "doi": "10.1016/j.dsef.2026.100116",
+   "source": "ORCID"
+  },
+  {
+   "kind": "journal",
+   "year": "2026",
+   "title": "Consumer knowledge, attitude, and practice toward electric vehicle adoption: a psychometric re-evaluation of the KAP framework with PLS-SEM analysis",
+   "venue": "Discover Vehicles",
+   "doi": "10.1007/s44465-026-00030-3",
+   "source": "ORCID"
+  },
+  {
+   "kind": "journal",
+   "year": "2026",
+   "title": "Comparative analysis of quantum machine learning and classical deep learning for power system fault classification under noisy conditions",
+   "venue": "Renewable Energy System and Equipment",
+   "doi": "10.1016/j.rese.2026.05.001",
+   "source": "ORCID"
+  },
+  {
+   "kind": "journal",
+   "year": "2026",
+   "title": "Artificial Intelligence in Engineering Education: Opportunities, Risks, and a Human-Centred Framework for Responsible Integration",
+   "venue": "International Journal of Special Education",
+   "doi": "",
+   "source": "ORCID"
+  },
+  {
+   "kind": "conference",
+   "year": "2026",
+   "title": "AI-enhanced energy management for small-scale standalone microgrids",
+   "venue": "ICAICS 2026, Sankalchand Patel University",
+   "doi": "",
+   "source": "profile.json"
+  },
+  {
+   "kind": "journal",
+   "year": "2026",
+   "title": "AI-enabled cybersecurity framework for three-phase grid-tied inverters",
+   "venue": "Engineering Research Express",
+   "doi": "10.1088/2631-8695/aeab45",
+   "source": "ORCID"
+  },
+  {
+   "kind": "journal",
+   "year": "2026",
+   "title": "Agent AI-based platform for renewable energy system design and optimization",
+   "venue": "Cyber-Physical Energy Systems",
+   "doi": "10.1016/j.cpes.2026.04.004",
+   "source": "ORCID"
+  },
+  {
+   "kind": "chapter",
+   "year": "2025",
+   "title": "Smart grid and energy management",
+   "venue": "EV Charging Infrastructures and its Challenges, Springer",
+   "doi": "10.1007/978-981-96-0361-9_6",
+   "source": "profile.json"
+  },
+  {
+   "kind": "journal",
+   "year": "2025",
+   "title": "Investigation of connection between Sloka of Ashtavakra Gita with mind",
+   "venue": "Discover Psychology",
+   "doi": "10.1007/s44202-025-00476-8",
+   "source": "ORCID"
+  },
+  {
+   "kind": "chapter",
+   "year": "2025",
+   "title": "Hybrid charging for electrical vehicle",
+   "venue": "Hybrid Renewable Power Infrastructure for Sustainable EV Development, Springer",
+   "doi": "10.1007/978-981-95-1323-9_3",
+   "source": "profile.json"
+  },
+  {
+   "kind": "conference",
+   "year": "2025",
+   "title": "Enhanced Modified Particle Swarm Optimization for Optimal Battery Energy Storage System Scheduling in Photovoltaic-Integrated Microgrids",
+   "venue": "IEEE SPERT 2025, SVNIT Surat",
+   "doi": "10.1109/spert67079.2025.11469368",
+   "source": "ORCID"
+  },
+  {
+   "kind": "conference",
+   "year": "2025",
+   "title": "Application of AI for solar generation prediction in hybrid microgrid",
+   "venue": "IEEE SPERT 2025, SVNIT Surat",
+   "doi": "10.1109/spert67079.2025.11469651",
+   "source": "profile.json"
+  },
+  {
+   "kind": "conference",
+   "year": "2025",
+   "title": "A simulation and analysis of voltage and frequency stability in electric vehicle integrated microgrid",
+   "venue": "IEEE APCI 2025",
+   "doi": "10.1109/apci65531.2025.11136858",
+   "source": "profile.json"
+  },
+  {
+   "kind": "chapter",
+   "year": "2024",
+   "title": "Universal motor",
+   "venue": "Special Electrical Machinery, Wiley",
+   "doi": "10.1002/9781394193912.ch6",
+   "source": "profile.json"
+  },
+  {
+   "kind": "chapter",
+   "year": "2024",
+   "title": "Switch reluctance motor",
+   "venue": "Special Electrical Machinery, Wiley",
+   "doi": "10.1002/9781394193912.ch4",
+   "source": "profile.json"
+  },
+  {
+   "kind": "chapter",
+   "year": "2024",
+   "title": "Stepper motors",
+   "venue": "Special Electrical Machinery, Wiley",
+   "doi": "10.1002/9781394193912.ch5",
+   "source": "profile.json"
+  },
+  {
+   "kind": "journal",
+   "year": "2024",
+   "title": "Resilient protection strategy for microgrids using dual-slope relays (accepted)",
+   "venue": "Electrical Engineering (Springer) · SCI Q2",
+   "doi": "",
+   "source": "profile.json"
+  },
+  {
+   "kind": "conference",
+   "year": "2024",
+   "title": "Modeling and implementation of autorecloser in radial power system and microgrid",
+   "venue": "IEEE ICEPES 2024",
+   "doi": "10.1109/icepes60647.2024.10653500",
+   "source": "profile.json"
+  },
+  {
+   "kind": "journal",
+   "year": "2024",
+   "title": "Microgrid Harmonic-Restrained Dual Slope Differential Protection",
+   "venue": "Journal of The Institution of Engineers (India): Series B",
+   "doi": "10.1007/s40031-023-00976-y",
+   "source": "ORCID"
+  },
+  {
+   "kind": "conference",
+   "year": "2024",
+   "title": "Investigation of connection between sloka of Ashtavakra Gita with mind",
+   "venue": "Bhartiya Knowledge System conference, Ganpat University",
+   "doi": "",
+   "source": "profile.json"
+  },
+  {
+   "kind": "conference",
+   "year": "2024",
+   "title": "Exploring the relationship of spirituality with student development and behavior",
+   "venue": "Bhartiya Knowledge System conference, Ganpat University",
+   "doi": "",
+   "source": "profile.json"
+  },
+  {
+   "kind": "conference",
+   "year": "2024",
+   "title": "Comparative analysis between fuzzy-based sensored and back electromotive force observer based sensorless methods",
+   "venue": "IEEE PICET 2024, Parul University",
+   "doi": "10.1109/picet60765.2024.10716118",
+   "source": "profile.json"
+  },
+  {
+   "kind": "journal",
+   "year": "2024",
+   "title": "A Study with Simulation Implementation of Field Failure Protection on Synchronous Generator",
+   "venue": "Transactions of the Indian National Academy of Engineering",
+   "doi": "10.1007/s41403-024-00474-7",
+   "source": "ORCID"
+  },
+  {
+   "kind": "journal",
+   "year": "2023",
+   "title": "Transmission line planning using global best artificial bee colony method",
+   "venue": "Electrical Engineering & Electromechanics",
+   "doi": "10.20998/2074-272x.2023.5.12",
+   "source": "ORCID"
+  },
+  {
+   "kind": "conference",
+   "year": "2023",
+   "title": "Simulation study of sensorless speed control for brushless DC motor",
+   "venue": "IEEE R10-HTC 2023",
+   "doi": "10.1109/r10-htc57504.2023.10461918",
+   "source": "profile.json"
+  },
+  {
+   "kind": "journal",
+   "year": "2023",
+   "title": "Modified blinder-based out-of-step relays with renewable integration",
+   "venue": "Electrical Engineering (Springer) · SCI Q2",
+   "doi": "10.1007/s00202-023-01993-2",
+   "source": "ORCID"
+  },
+  {
+   "kind": "conference",
+   "year": "2023",
+   "title": "Design and analysis of high gain DC-DC converter",
+   "venue": "IEEE RESEM 2023",
+   "doi": "10.1109/resem57584.2023.10236278",
+   "source": "profile.json"
+  },
+  {
+   "kind": "chapter",
+   "year": "2023",
+   "title": "Comparative Analysis of Induction Motor Speed Control Methods",
+   "venue": "Lecture Notes in Electrical Engineering, Springer",
+   "doi": "10.1007/978-981-99-0483-9_36",
+   "source": "ORCID"
+  },
+  {
+   "kind": "journal",
+   "year": "2023",
+   "title": "Analytical Review of MTPA with Field Weakening Control of IPMSM on FEA Validated Design",
+   "venue": "Transactions of the Indian National Academy of Engineering",
+   "doi": "10.1007/s41403-023-00399-7",
+   "source": "ORCID"
+  },
+  {
+   "kind": "journal",
+   "year": "2022",
+   "title": "Three-Terminal Transmission Line Protection By Considering Effect of Infeed Current",
+   "venue": "Journal of The Institution of Engineers (India): Series B",
+   "doi": "10.1007/s40031-022-00795-7",
+   "source": "ORCID"
+  },
+  {
+   "kind": "journal",
+   "year": "2022",
+   "title": "Protection challenges of green technology in power distribution system",
+   "venue": "Green Energy and Environmental Technology (IntechOpen)",
+   "doi": "10.5772/geet.14",
+   "source": "profile.json"
+  },
+  {
+   "kind": "journal",
+   "year": "2022",
+   "title": "Modeling and Implementation of Power Swing Detection and Out-of-Step Protection",
+   "venue": "Journal of The Institution of Engineers (India): Series B",
+   "doi": "10.1007/s40031-021-00679-2",
+   "source": "ORCID"
+  },
+  {
+   "kind": "conference",
+   "year": "2022",
+   "title": "Hardware Implementation of Monitoring, Control and Protection of Transformer Using IoT Based Scheme",
+   "venue": "IEEE R10-HTC 2022",
+   "doi": "10.1109/r10-htc54060.2022.9929757",
+   "source": "ORCID"
+  },
+  {
+   "kind": "chapter",
+   "year": "2022",
+   "title": "An algorithm for fault detection of wind turbine generators",
+   "venue": "Wind Turbines: Advances and Challenges, IntechOpen",
+   "doi": "10.5772/intechopen.104793",
+   "source": "profile.json"
+  },
+  {
+   "kind": "journal",
+   "year": "2021",
+   "title": "Power Swing Blocking Algorithm based on Real and Reactive Power Transient Stability",
+   "venue": "Electric Power Components and Systems (Taylor & Francis) · SCI Q2",
+   "doi": "10.1080/15325008.2021.1906794",
+   "source": "ORCID"
+  },
+  {
+   "kind": "journal",
+   "year": "2021",
+   "title": "Phasor Measurement Unit Incorporated Adaptive Out-of-step Protection of Synchronous Generator",
+   "venue": "Journal of Modern Power Systems and Clean Energy · SCI Q1",
+   "doi": "10.35833/mpce.2020.000277",
+   "source": "ORCID"
+  },
+  {
+   "kind": "conference",
+   "year": "2021",
+   "title": "Modeling and Implementation of Percentage Bias Differential Relay with Dual-Slope Characteristic",
+   "venue": "IEEE Texas Power and Energy Conference (TPEC) 2021",
+   "doi": "10.1109/tpec51183.2021.9384987",
+   "source": "ORCID"
+  },
+  {
+   "kind": "conference",
+   "year": "2021",
+   "title": "Analysis of Power Swings and Blackouts",
+   "venue": "IEEE INGELECTRA 2021",
+   "doi": "10.1109/ingelectra54297.2021.9748070",
+   "source": "ORCID"
+  },
+  {
+   "kind": "journal",
+   "year": "2021",
+   "title": "A novel out of step relaying algorithm based on wavelet transform and a deep learning machine model",
+   "venue": "Protection and Control of Modern Power Systems · SCI Q1",
+   "doi": "10.1186/s41601-021-00221-y",
+   "source": "ORCID"
+  },
+  {
+   "kind": "conference",
+   "year": "2016",
+   "title": "Prediction of total transfer capability using ANN in restructured power system",
+   "venue": "IEEE NUiCONE 2015, Nirma University",
+   "doi": "10.1109/nuicone.2015.7449620",
+   "source": "ORCID"
+  },
+  {
+   "kind": "journal",
+   "year": "2016",
+   "title": "ANFIS-PI controller based coordinated control scheme of variable speed PMSG based WECS to improve LVRT capability of wind farm comprising fixed speed SCIG based WECS",
+   "venue": "Indian Journal of Science and Technology",
+   "doi": "10.17485/ijst/2016/v9i44/95253",
+   "source": "ORCID"
+  },
+  {
+   "kind": "conference",
+   "year": "2015",
+   "title": "Optimization of power losses in existing power system",
+   "venue": "International Conference, SNPIT Bardoli",
+   "doi": "",
+   "source": "profile.json"
+  },
+  {
+   "kind": "journal",
+   "year": "2013",
+   "title": "Electromagnetic model of an arc",
+   "venue": "International Journal of Advancements in Research & Technology",
+   "doi": "",
+   "source": "profile.json"
+  }
+ ]
+}
