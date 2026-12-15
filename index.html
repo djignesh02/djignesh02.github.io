@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Jigneshkumar P. Desai | PCB Design, Power Electronics, Robotics and Teaching</title>
+<meta name="description" content="Dr. Jigneshkumar P. Desai, IEEE Senior Member and Associate Professor in Vadodara: custom PCB design and prototyping, power electronics solutions, robotics engineering and technical training.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b1411; --bg2:#0f1c17; --panel:#13231d; --line:#1f3a30;
+  --copper:#e0a458; --copper2:#f3c98b; --green:#3ddc97; --text:#e8efe9; --muted:#9db3a8;
+  --radius:14px; --max:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.65;font-size:16px}
+a{color:var(--copper2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.mono{font-family:"JetBrains Mono",monospace}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.2}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:8px}
+.kicker{font-family:"JetBrains Mono",monospace;color:var(--green);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px;display:block}
+.lead{color:var(--muted);max-width:720px;margin-bottom:32px}
+section{padding:88px 0;border-top:1px solid var(--line)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(11,20,17,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:"Space Grotesk";font-weight:700;color:var(--text);display:flex;gap:10px;align-items:center}
+.brand .chip{width:28px;height:28px;border:2px solid var(--copper);border-radius:6px;display:grid;place-items:center;font-size:.7rem;color:var(--copper)}
+nav ul{list-style:none;display:flex;gap:22px}
+nav ul a{color:var(--muted);font-size:.92rem}
+nav ul a:hover{color:var(--text);text-decoration:none}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 10px;font-size:.9rem}
+
+/* hero */
+.hero{position:relative;padding:110px 0 90px;overflow:hidden;border-top:none}
+.hero svg.traces{position:absolute;inset:0;width:100%;height:100%;opacity:.35;pointer-events:none}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(2.2rem,5.5vw,4rem);max-width:900px;margin-bottom:18px}
+.hero h1 span{color:var(--copper)}
+.roles{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 30px}
+.roles span{border:1px solid var(--line);background:var(--panel);padding:6px 14px;border-radius:999px;font-size:.9rem;color:var(--text)}
+.roles span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:8px;vertical-align:middle}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;font-size:.95rem}
+.btn.primary{background:var(--copper);color:#1a1206}
+.btn.ghost{border:1px solid var(--copper);color:var(--copper2)}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:56px}
+.stat{background:var(--bg2);padding:20px 16px;text-align:center}
+.stat b{display:block;font-family:"Space Grotesk";font-size:1.9rem;color:var(--copper2)}
+.stat small{color:var(--muted);font-size:.82rem}
+
+/* cards */
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px;position:relative}
+.card h3{font-size:1.2rem;margin-bottom:10px}
+.card p{color:var(--muted);font-size:.95rem}
+.card ul{margin:12px 0 0 18px;color:var(--muted);font-size:.93rem}
+.card li{margin-bottom:4px}
+.card .tag{position:absolute;top:22px;right:22px;font-family:"JetBrains Mono";font-size:.72rem;color:var(--green)}
+.card .tag + h3{padding-right:72px}
+.service .icon{width:44px;height:44px;border-radius:10px;border:1.5px solid var(--copper);display:grid;place-items:center;margin-bottom:16px}
+.service .icon svg{width:24px;height:24px;stroke:var(--copper);fill:none;stroke-width:1.6}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.step{border-left:2px solid var(--copper);padding:6px 0 6px 18px}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:"JetBrains Mono";color:var(--copper);font-size:.85rem}
+.step h3{font-size:1.05rem;margin:6px 0}
+.step p{color:var(--muted);font-size:.9rem}
+
+/* lists */
+.list{list-style:none}
+.list li{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:110px 1fr;gap:16px}
+.list li:last-child{border-bottom:none}
+.list .yr{font-family:"JetBrains Mono";color:var(--green);font-size:.85rem;padding-top:3px}
+.list .t{font-weight:600}
+.list .m{color:var(--muted);font-size:.92rem}
+.badge{display:inline-block;font-family:"JetBrains Mono";font-size:.72rem;padding:2px 8px;border-radius:6px;border:1px solid var(--copper);color:var(--copper2);margin-left:6px;vertical-align:middle}
+.badge.g{border-color:var(--green);color:var(--green)}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:.85rem;padding:5px 12px;border-radius:8px;background:var(--bg2);border:1px solid var(--line);color:var(--text)}
+
+/* contact */
+.contact{background:linear-gradient(180deg,var(--bg2),var(--bg));}
+.contact .card a{word-break:break-all}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+@media (max-width:900px){
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .g3,.steps{grid-template-columns:1fr 1fr}
+  nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:16px 24px;border-bottom:1px solid var(--line)}
+  nav ul.open{display:flex}
+  .menu-btn{display:block}
+}
+@media (max-width:600px){
+  .g2,.g3,.steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .list li{grid-template-columns:1fr;gap:4px}
+  section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="chip mono">JD</span>Dr. J. P. Desai</a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">Menu</button>
+    <ul id="menu">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">How I work</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#books">Books</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <svg class="traces" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#e0a458" stroke-width="2">
+      <path d="M0 120H300L360 180H620"/><path d="M0 200H240L300 260H520L580 320H800"/>
+      <path d="M1200 90H900L840 150H700"/><path d="M1200 260H980L920 320H760L700 380H560"/>
+      <path d="M1200 480H1000L940 420H820"/><path d="M0 470H200L260 410H420"/>
+    </g>
+    <g fill="#0b1411" stroke="#e0a458" stroke-width="2">
+      <circle cx="620" cy="180" r="7"/><circle cx="800" cy="320" r="7"/><circle cx="700" cy="150" r="7"/>
+      <circle cx="560" cy="380" r="7"/><circle cx="820" cy="420" r="7"/><circle cx="420" cy="410" r="7"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <span class="kicker">IEEE Senior Member · Associate Professor · Inventor</span>
+    <h1>Dr. Jigneshkumar P. Desai — I design <span>PCBs</span>, build <span>power electronics</span> and teach engineers to do the same.</h1>
+    <p class="lead">From schematic to tested board: DC-DC converters, rectifiers, inverters and robot controllers, backed by 14+ years of research and teaching in power systems and power electronics.</p>
+    <div class="roles">
+      <span>PCB design &amp; prototyping</span>
+      <span>Power electronics solutions</span>
+      <span>Robotics engineering</span>
+      <span>Teacher &amp; trainer</span>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="mailto:jpd.fetr@gmail.com?subject=Project%20enquiry">Discuss a project</a>
+      <a class="btn ghost" href="#services">See services</a>
+    </div>
+
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><b>14+</b><small>years teaching &amp; research</small></div>
+      <div class="stat" role="listitem"><b>7</b><small>SCI journal papers</small></div>
+      <div class="stat" role="listitem"><b>170+</b><small>citations</small></div>
+      <div class="stat" role="listitem"><b>6</b><small>books authored</small></div>
+      <div class="stat" role="listitem"><b>2</b><small>patents granted</small></div>
+      <div class="stat" role="listitem"><b>6</b><small>Ph.D. scholars guided</small></div>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <span class="kicker">What I offer</span>
+    <h2>Services</h2>
+    <p class="lead">Engineering work for startups, labs, colleges and makers, delivered with tested hardware and clear documentation.</p>
+    <div class="grid g2">
+      <article class="card service">
+        <div class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 4V1M15 4V1M9 23v-3M15 23v-3M4 9H1M4 15H1M23 9h-3M23 15h-3"/><rect x="9" y="9" width="6" height="6"/></svg></div>
+        <h3>PCB design &amp; prototyping</h3>
+        <p>Custom boards from requirement to working prototype.</p>
+        <ul>
+          <li>Schematic capture and multi-layer PCB layout</li>
+          <li>Power-stage layout with proper creepage, clearance and thermal design</li>
+          <li>Fabrication files (Gerber, BOM, pick-and-place) and assembly support</li>
+          <li>Bring-up, debugging and a test report for every board</li>
+        </ul>
+      </article>
+      <article class="card service">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+        <h3>Power electronics solutions</h3>
+        <p>Converters and controllers designed, simulated and verified on the bench.</p>
+        <ul>
+          <li>DC-DC buck, boost and high-gain converters</li>
+          <li>Rectifier and inverter cards, grid-forming inverter control</li>
+          <li>Battery management and EV power-train subsystems</li>
+          <li>FPGA-based PWM and hardware-in-the-loop (HIL) testing</li>
+        </ul>
+      </article>
+      <article class="card service">
+        <div class="icon"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="10" rx="2"/><circle cx="9.5" cy="13" r="1.3"/><circle cx="14.5" cy="13" r="1.3"/><path d="M12 8V4M10 4h4M3 12v3M21 12v3"/></svg></div>
+        <h3>Robotics engineering</h3>
+        <p>Autonomous and educational robots, from mechanism to motor control.</p>
+        <ul>
+          <li>Motor drives: BLDC (sensored and sensorless), stepper, PMSM</li>
+          <li>Autonomous field robots: patent filed for a soil-testing, surveying and weed-removing robot</li>
+          <li>Robot end-effector design and embedded control (Arduino, DSC)</li>
+          <li>GUJCOST Robofest 3.0 robot development grant</li>
+        </ul>
+      </article>
+      <article class="card service">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c3 3 9 3 12 0v-5"/></svg></div>
+        <h3>Teaching, training &amp; workshops</h3>
+        <p>Hands-on courses for students, faculty and industry teams.</p>
+        <ul>
+          <li>Power electronics with simulation and PCB design</li>
+          <li>Power system protection, microgrids and smart grids</li>
+          <li>MATLAB/Simulink, PSCAD and AI for power systems</li>
+          <li>Robotics for school students (mBlock, Arduino)</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <span class="kicker">From idea to tested hardware</span>
+    <h2>How I work</h2>
+    <p class="lead">Every board is simulated before it is ordered and tested before it is delivered.</p>
+    <div class="steps">
+      <div class="step"><h3>Requirements</h3><p>Ratings, interfaces, size and budget agreed in writing.</p></div>
+      <div class="step"><h3>Simulate</h3><p>MATLAB/Simulink and HIL models to fix the design before layout.</p></div>
+      <div class="step"><h3>Design &amp; build</h3><p>Schematic, PCB layout, fabrication and assembly.</p></div>
+      <div class="step"><h3>Test &amp; deliver</h3><p>Bench tests for efficiency, ripple, protection and temperature, with a report.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <span class="kicker">Research</span>
+    <h2>Research &amp; innovation</h2>
+    <p class="lead">Ph.D. (GTU, 2022) on blackout prevention by power swing detection and generator out-of-step protection. Reviewer for IEEE Transactions on Power Systems and IEEE Transactions on Power Delivery.</p>
+    <div class="chips" style="margin-bottom:36px">
+      <span>Power system protection</span><span>Microgrids</span><span>Smart grids</span><span>Grid-forming inverters</span><span>AI in power systems</span><span>EV design</span><span>Renewable integration</span><span>Battery management</span><span>Quantum ML for power systems</span>
+    </div>
+
+    <div class="grid g3">
+      <article class="card">
+        <span class="tag">Patents</span>
+        <h3>Intellectual property</h3>
+        <ul>
+          <li>Protective relay for out-of-step protection in power systems <span class="badge g">Granted</span><br><small>Utility patent No. 514190</small></li>
+          <li>Transformer <span class="badge g">Granted</span><br><small>Design patent 373274-001</small></li>
+          <li>Soil testing, surveying and weed remover autonomous robot <span class="badge">Filed</span><br><small>Application 202321089942</small></li>
+        </ul>
+      </article>
+      <article class="card">
+        <span class="tag">Funding</span>
+        <h3>Research grants as PI</h3>
+        <ul>
+          <li>Microgrid research, KCG, Govt. of Gujarat (2025): ₹1,75,000</li>
+          <li>Microgrid research, Ganpat University (2024): ₹5,87,450</li>
+          <li>Robofest 3.0 robot development, GUJCOST (2023): ₹50,000</li>
+        </ul>
+      </article>
+      <article class="card">
+        <span class="tag">Recognition</span>
+        <h3>Awards</h3>
+        <ul>
+          <li>IEARG Award in Research and Development (2025)</li>
+          <li>IEEE Senior Member, Power &amp; Energy Society</li>
+          <li>Guest Editor, PLOS journal</li>
+          <li>Open-source MATLAB protection models shared with the research community</li>
+        </ul>
+      </article>
+    </div>
+
+    <h3 style="margin:48px 0 8px;font-size:1.3rem">Selected journal papers</h3>
+    <ul class="list">
+      <li><span class="yr">2021</span><div><div class="t">A novel out-of-step relaying algorithm based on wavelet transform and a deep learning model <span class="badge">SCI · Q1</span></div><div class="m">Protection and Control of Modern Power Systems (IEEE &amp; Springer)</div></div></li>
+      <li><span class="yr">2021</span><div><div class="t">Phasor measurement unit-incorporated adaptive out-of-step protection of synchronous generator <span class="badge">SCI · Q1</span></div><div class="m">Journal of Modern Power Systems and Clean Energy (IEEE &amp; SGPRI)</div></div></li>
+      <li><span class="yr">2024</span><div><div class="t">Modified blinder-based out-of-step relays with renewable integration <span class="badge">SCI · Q2</span></div><div class="m">Electrical Engineering (Springer)</div></div></li>
+      <li><span class="yr">2026</span><div><div class="t">Parallel support vector machine classification framework for diagnosis of transformer faults <span class="badge">SCI · Q2</span></div><div class="m">Electrical Engineering (Springer)</div></div></li>
+      <li><span class="yr">2023</span><div><div class="t">Design and analysis of high gain DC-DC converter</div><div class="m">IEEE RESEM Conference</div></div></li>
+      <li><span class="yr">2022</span><div><div class="t">Hardware implementation of IoT-based monitoring, control and protection of transformer</div><div class="m">IEEE R10-HTC Conference</div></div></li>
+    </ul>
+    <p style="margin-top:18px"><a href="https://orcid.org/0000-0002-4985-1960" target="_blank" rel="noopener">Full publication list on ORCID →</a></p>
+  </div>
+</section>
+
+<section id="teaching">
+  <div class="wrap">
+    <span class="kicker">Teaching</span>
+    <h2>Teacher, mentor &amp; trainer</h2>
+    <p class="lead">13+ years of teaching electrical engineering, currently Associate Professor at Parul Institute of Technology, Parul University, Vadodara.</p>
+    <div class="grid g3">
+      <article class="card"><h3>Ph.D. supervision</h3><p>6 Ph.D. scholars on EV-integrated microgrids, low-inertia frequency stability, high PV penetration and bidirectional converters.</p></article>
+      <article class="card"><h3>M.Tech projects</h3><p>High-gain DC-DC converters, sensorless BLDC control, induction motor speed control, microgrid battery life extension and robot end-effector design.</p></article>
+      <article class="card"><h3>Outreach</h3><p>MOOC on transmission line protection, E-Power Club founder, robotics training for school students, and judge at research conclaves.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="books">
+  <div class="wrap">
+    <span class="kicker">Publications</span>
+    <h2>Books</h2>
+    <p class="lead">Authored and edited with Wiley, CRC Press, Springer Nature and others.</p>
+    <div class="grid g2">
+      <article class="card"><span class="tag">2025</span><h3>Power Electronics: Principles, Simulations, and PCB</h3><p>ANE Publications · Single author</p></article>
+      <article class="card"><span class="tag">2025</span><h3>Power System Protection with Artificial Intelligence Applications</h3><p>CRC Press (Taylor &amp; Francis) · First author</p></article>
+      <article class="card"><span class="tag">2024</span><h3>Special Electrical Machinery</h3><p>John Wiley &amp; Sons · Editor-in-chief</p></article>
+      <article class="card"><span class="tag">2023</span><h3>Power Swing Detection and Generator Out-of-Step Protection Under Renewable Power Source Integration</h3><p>Springer Nature · First author</p></article>
+      <article class="card"><span class="tag">2026</span><h3>Control Strategies of Modern Power Systems</h3><p>Springer Nature · Editor-in-chief</p></article>
+      <article class="card"><span class="tag">2022</span><h3>Speed Control of Interior Permanent Magnet Synchronous Machine</h3><p>GRIN Verlag · Single author</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <span class="kicker">Background</span>
+    <h2>Experience &amp; education</h2>
+    <div class="grid g2" style="margin-top:28px">
+      <div>
+        <h3 style="margin-bottom:8px">Experience</h3>
+        <ul class="list">
+          <li><span class="yr">2024–now</span><div><div class="t">Associate Professor</div><div class="m">Parul Institute of Technology, Parul University, Vadodara</div></div></li>
+          <li><span class="yr">2021–2024</span><div><div class="t">Assistant Professor</div><div class="m">U.V. Patel College of Engineering, Ganpat University</div></div></li>
+          <li><span class="yr">2016–2021</span><div><div class="t">Assistant Professor</div><div class="m">Sarvajanik College of Engineering &amp; Technology, Surat</div></div></li>
+          <li><span class="yr">2013–2016</span><div><div class="t">Assistant Professor</div><div class="m">R.N.G. Patel Institute of Technology, Bardoli</div></div></li>
+          <li><span class="yr">2012–2013</span><div><div class="t">Research Student</div><div class="m">ERDA, Vadodara</div></div></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-bottom:8px">Education</h3>
+        <ul class="list">
+          <li><span class="yr">2022</span><div><div class="t">Ph.D., Electrical Engineering</div><div class="m">Gujarat Technological University · Power system protection</div></div></li>
+          <li><span class="yr">2013</span><div><div class="t">M.Tech, Electrical Engineering</div><div class="m">Institute of Technology, Nirma University</div></div></li>
+          <li><span class="yr">2010</span><div><div class="t">B.E., Electrical Engineering</div><div class="m">Sarvajanik College of Engineering &amp; Technology, VNSGU</div></div></li>
+        </ul>
+        <h3 style="margin:28px 0 8px">Tools</h3>
+        <div class="chips">
+          <span>MATLAB/Simulink</span><span>PSCAD/EMTDC</span><span>DIgSILENT PowerFactory</span><span>ETAP</span><span>ANSYS</span><span>Python</span><span>TensorFlow</span><span>C++</span><span>Arduino</span><span>DSC</span><span>PLC</span><span>HIL testing</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <span class="kicker">Let's build something</span>
+    <h2>Contact</h2>
+    <p class="lead">Tell me what you need: the board or system, its ratings, quantity and timeline. I'll reply with an approach and a quote.</p>
+    <div class="grid g3">
+      <article class="card"><h3>Email and phone</h3><p><a href="mailto:jpd.fetr@gmail.com">jpd.fetr@gmail.com</a><br><a href="tel:+919427630486">+91 94276 30486</a></p></article>
+      <article class="card"><h3>Professional profiles</h3><p><a href="https://www.linkedin.com/in/jigneshkumar-desai-7ab74045" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://orcid.org/0000-0002-4985-1960" target="_blank" rel="noopener">ORCID</a> · <a href="https://github.com/djignesh02" target="_blank" rel="noopener">GitHub</a></p></article>
+      <article class="card"><h3>Location</h3><p>Vadodara, Gujarat, India<br>Projects and training across India and online</p></article>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Dr. Jigneshkumar P. Desai</span>
+    <span class="mono">PCB · Power electronics · Robotics · Teaching</span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
