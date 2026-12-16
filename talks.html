@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expert talks | Dr. Jigneshkumar P. Desai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<link rel="stylesheet" href="pro.css">
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="chip mono">JD</span>Dr. J. P. Desai</a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="index.html#teaching">Teaching</a></li>
+      <li><a href="index.html#students">Students</a></li>
+      <li><a href="index.html#books">Books</a></li>
+      <li><a href="index.html#publications">Publications</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="products.html">Products</a></li><li><a href="blog.html">Blog</a></li><li><a href="opensource.html">Open source</a></li>
+      <li><a href="work.html">Projects &amp; Books</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="enquiry.html">Enquiry</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page" id="top"><div class="wrap"><h1>Expert talks</h1><p class="lead">Invited lectures and sessions by Dr. Jigneshkumar P. Desai.</p></div></header>
+<main><div class="wrap"><div id="talks" class="grid g2" style="margin-bottom:48px"><p>Talk details are being added. <a href="enquiry.html">Invite me to speak</a>.</p></div></div></main>
+<script>
+fetch('data/talks.json').then(r=>r.json()).then(list=>{
+  if(!list.length)return; const box=document.getElementById('talks'); box.textContent='';
+  list.forEach(t=>{const a=document.createElement('article');a.className='card';
+    if(t.photo){const i=document.createElement('img');i.src=t.photo;i.alt=t.topic;i.loading='lazy';i.style.cssText='width:100%;border-radius:8px';a.append(i)}
+    const h=document.createElement('h3');h.textContent=t.topic;
+    const m=document.createElement('p');m.textContent=[t.date,t.host,t.place].filter(Boolean).join(', ');
+    const d=document.createElement('p');d.textContent=t.summary||'';a.append(h,m,d);box.append(a)});
+}).catch(()=>{});
+</script>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Dr. Jigneshkumar P. Desai</span>
+    <span class="mono">PCB · Power electronics · Robotics · Teaching</span>
+    <span>Share: <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdjignesh02.github.io%2Fproducts.html" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdjignesh02.github.io%2Fproducts.html" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.linkedin.com/in/jigneshkumar-desai-7ab74045" target="_blank" rel="noopener">Follow on LinkedIn</a> · <a href="https://www.facebook.com/jigs.desai.7" target="_blank" rel="noopener">Follow on Facebook</a></span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+</script>
+<script src="chat.js" defer></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<a class="wa" href="https://wa.me/919427630486?text=Hello%2C%20I%20saw%20your%20website" target="_blank" rel="noopener">WhatsApp</a>
+<script src="pro.js" defer></script>
+</body>
+</html>
