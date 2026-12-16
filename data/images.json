@@ -1,0 +1,65 @@
+{
+ "services": {
+  "src": "images/open/00.jpg",
+  "title": "Samung Galaxy S III Mini Board Codename Closeup (freddy2001).jpg",
+  "by": "Freddy2001",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Samung_Galaxy_S_III_Mini_Board_Codename_Closeup_(freddy2001).jpg"
+ },
+ "process": {
+  "src": "images/open/01.jpg",
+  "title": "Reflow oven.jpg",
+  "by": "Nelatan",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Reflow_oven.jpg"
+ },
+ "research": {
+  "src": "images/open/02.jpg",
+  "title": "DSC04737 APG Leoben Substation, Leoben-Donawitz, 2026-04.jpg",
+  "by": "Aciarium",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:DSC04737_APG_Leoben_Substation,_Leoben-Donawitz,_2026-04.jpg"
+ },
+ "teaching": {
+  "src": "images/open/03.jpg",
+  "title": "Electronics Lab of SRMS Engineering College Lucknow.jpg",
+  "by": "Anant 69",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Electronics_Lab_of_SRMS_Engineering_College_Lucknow.jpg"
+ },
+ "experience": {
+  "src": "images/open/05.jpg",
+  "title": "Ohio University Lecture Hall.jpg",
+  "by": "Garden Sprite",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ohio_University_Lecture_Hall.jpg"
+ },
+ "blog.html": {
+  "src": "images/open/09.jpg",
+  "title": "Solar park inverter and mounts.jpg",
+  "by": "Lauri Veerde",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Solar_park_inverter_and_mounts.jpg"
+ },
+ "enquiry.html": {
+  "src": "images/open/11.jpg",
+  "title": "Arduino & breadboard, mounted.jpg",
+  "by": "TreyDanger",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Arduino_%26_breadboard,_mounted.jpg"
+ },
+ "Power electronics and motor drives": {
+  "src": "images/open/13.jpg",
+  "title": "IGBT 2441.JPG",
+  "by": "Daniel*D",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:IGBT_2441.JPG"
+ },
+ "Design and simulation tools": {
+  "src": "images/open/14.jpg",
+  "title": "Electronics workbench.jpg",
+  "by": "James Bastow",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Electronics_workbench.jpg"
+ }
+}
