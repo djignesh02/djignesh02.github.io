@@ -1,1 +1,102 @@
-[]
+[
+ {
+  "title": "Optimal battery energy storage system scheduling in grid-connected photovoltaic systems based on metaheuristic algorithms",
+  "year": "2026",
+  "venue": "Electrical Engineering & Electromechanics",
+  "doi": "10.20998/2074-272x.2026.4.02",
+  "url": "https://doi.org/10.20998/2074-272x.2026.4.02",
+  "pdf": "https://eie.khpi.edu.ua/article/download/338653/351593",
+  "license": "cc-by-nc",
+  "abstract": "Introduction. The integration of battery energy storage systems (BESS) with photovoltaic (PV) systems has become crucial for managing renewable energy intermittency and optimizing economic benefits in modern power grids. However, the complexity of battery scheduling optimization involving multiple conflicting objectives necessitates advanced computational approaches beyond traditional optimization methods. Problem. Current battery scheduling strategies often fail to adequately balance economic optimization with battery degradation costs, leading to suboptimal performance and reduced system profitability. The challenge lies in developing robust optimization algorithms that can handle the non-linear, multimodal nature of the battery scheduling problem while considering realistic operational constraints and long-term economic viability. Goal. To evaluate and compare the performance of three metaheuristic algorithms – particle swarm optimization (PSO), modified PSO with mutation operators, and grey wolf optimizer (GWO) – for optimal battery scheduling in grid-connected PV systems, with emphasis on economic viability and comprehensive degradation cost considerations. Methodology. The study employs mathematical modeling of battery dynamics, economic objective functions incorporating degradation costs, and realistic system constraints. Three metaheuristic algorithms are implemented and tested using real PV generation and load consumption data overextended periods. Performance evaluation includes convergence analysis, economic metrics, and battery utilization patterns with detailed cost structure analysis. Results. Simulation results demonstrate that GWO achieves superior economic performance with net losses of 2.86 million INR compared to 5.96 million INR for standard PSO, representing a 52 % improvement in economic outcomes. All algorithms show satisfactory convergence properties within 50 iterations, with degradation costs representing approximately 21 % of total system costs, highlighting their critical importance in optimization decisions. Scientific novelty. The study provides the first comprehensive comparative analysis of these three metaheuristic algorithms specifically for BESS scheduling with detailed degradation cost modeling, revealing the critical importance of balanced optimization approaches that consider both short-term arbitrage benefits and long-term degradation impacts. Practical value. The research demonstrates that aggressive battery cycling strategies are not economically viable under current market conditions when degradation costs are properly accounted for, providing valuable insights for BESS deployment and operational strategies in renewable energy systems and highlighting the need for additional revenue streams for economic viability. References 23, tables 2, figures 7."
+ },
+ {
+  "title": "Consumer knowledge, attitude, and practice toward electric vehicle adoption: a psychometric re-evaluation of the KAP framework with PLS-SEM analysis",
+  "year": "2026",
+  "venue": "Discover Vehicles",
+  "doi": "10.1007/s44465-026-00030-3",
+  "url": "https://doi.org/10.1007/s44465-026-00030-3",
+  "pdf": "https://link.springer.com/content/pdf/10.1007/s44465-026-00030-3.pdf",
+  "license": "cc-by-nc-nd",
+  "abstract": "Electric vehicle (EV) adoption research has applied the Knowledge–Attitude–Practice (KAP) framework extensively, yet the empirical separability of its three dimensions in EV contexts has not been rigorously examined. This study contributes a psychometric re-evaluation of KAP measurement for EV adoption in the urban Indian consumer context, revealing a central and previously underreported finding: Knowledge, Attitude, and Practice toward EVs may not constitute empirically distinct constructs, as evidenced by Heterotrait–Monotrait (HTMT) ratios exceeding 0.90 for all construct pairs. This construct fusion reframes the theoretical question from whether the sequential KAP logic holds to why the three dimensions remain psychologically fused in low-exposure markets, and what this implies for attitude formation theory, Consumer Learning Theory, and Innovation Adoption Theory. Analyses are conducted on 1,123 authentic survey responses using composite-based Partial Least Squares Structural Equation Modelling (PLS-SEM) with confirmatory validity assessment. Structural associations,rather than causal effects,between the composite dimensions are estimated: the Knowledge–Attitude association ( $$\\beta = 0.847$$ , 95% CI [0.821, 0.871]) and the Attitude–Practice association ( $$\\beta = 0.761$$ , 95% CI [0.728, 0.793]) are large and robust under bootstrapping, with Attitude accounting for 71.3% of the total Knowledge–Practice relationship. Alternative model comparisons (three-factor, higher-order, single-factor) show that the data are consistent with a unidimensional EV Orientation structure, reinforcing the construct fusion finding. Pathmox segmentation reveals theoretically predicted heterogeneous structural associations across consumers with and without prior EV exposure, grounded in Psychological Distance Theory and Consumer Learning Theory. Common method variance diagnostics, full-collinearity VIF tests, subsample replication, and reverse-causality model tests are reported. These findings challenge prevailing assumptions about KAP’s factorial structure in EV adoption research and provide a blueprint for measurement instrument refinement in nascent-familiarity markets."
+ },
+ {
+  "title": "Comparative analysis of quantum machine learning and classical deep learning for power system fault classification under noisy conditions",
+  "year": "2026",
+  "venue": "Renewable Energy System and Equipment",
+  "doi": "10.1016/j.rese.2026.05.001",
+  "url": "https://doi.org/10.1016/j.rese.2026.05.001",
+  "pdf": "",
+  "license": "cc-by",
+  "abstract": "Classifying faults in a power system is not only an important part of making sure the electrical grid is dependable, it is also a very challenging task since you have to come up with methods that are not only robust but also able to handle things like noisy, imbalance, and overlapping data sources from modern multi-source power networks. This paper is going a step further and doing a thorough comparative study of Quantum Machine Learning (QML) and Classical Machine Learning (CML) methods for detecting seven different classes of faults in three-phase power systems. It created a highly sophisticated dataset that is quite a bit more realistic because it not only takes into account random fault inception angles, varying fault resistance, and current transformer (CT) saturation effects, along with including sensor noise that is correlated and based on realistic Internet of Things (IoT) communication channels; but also imbalance class distributions have been introduced to mimic real-world Supervisory Control and Data Acquisition (SCADA) statistics. Seven different models have been rigorously tested: Random Forest (RF), Support Vector Machine (SVM), Deep Neural Network (DNN), a Classical Shadow Baseline consistent with the constraints of a quantum circuit, a Variational Quantum Classifier (VQC) that is Constrained Optimization BY Linear Approximations (COBYLA) optimized, a Quantum Support Vector Machine (QSVM) with a kernel based on fidelity, and a Quantum Inspired Random Forest (QiRF) that makes use of the WalshHadamard Transform for feature rotation. Experimental results show that traditional models perform around 98.99% weighted F1-score on the real dataset whereas quantum models only reach 93.95%. The QiRF model is the best hybrid model among all and it is able to handle a competitive F1-score of 97.8%."
+ },
+ {
+  "title": "Agent AI-based platform for renewable energy system design and optimization",
+  "year": "2026",
+  "venue": "Cyber-Physical Energy Systems",
+  "doi": "10.1016/j.cpes.2026.04.004",
+  "url": "https://doi.org/10.1016/j.cpes.2026.04.004",
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S3050744826000320/pdf",
+  "license": "cc-by-nc-nd",
+  "abstract": "This paper presents an agent artificial intelligence (AI)-based platform for designing and analyzing solar microgrid systems that integrates AI capabilities through the Google Gemini application programming interface (API). The platform employs a single large language model (LLM)-powered agent implemented via the Google Gemini API that autonomously analyzes system parameters, identifies optimization opportunities, and generates actionable recommendations through natural language interfaces. While this agent performs multiple functional roles encompassing analysis, optimization, and report generation, all operations are carried out by one unified reasoning engine rather than a network of interacting agents. The system provides automated analysis, optimization recommendations, and comprehensive reporting with real-time simulation, financial analysis, environmental impact assessment, and stress testing capabilities. Built using React and TypeScript with modular architecture and role-based access control, the platform addresses critical challenges in renewable energy system design by providing an intuitive interface for non-experts while maintaining technical rigor for professionals. Validation demonstrates accurate modeling of solar-battery systems with reliability metrics, 25-year cost projections, and environmental assessments across diverse scenarios, including residential, commercial, and industrial applications, and various climate zones. The platform reduces microgrid design complexity from weeks to minutes, thereby making renewable energy solutions accessible to broader audiences."
+ },
+ {
+  "title": "Investigation of connection between Sloka of Ashtavakra Gita with mind",
+  "year": "2025",
+  "venue": "Discover Psychology",
+  "doi": "10.1007/s44202-025-00476-8",
+  "url": "https://doi.org/10.1007/s44202-025-00476-8",
+  "pdf": "https://link.springer.com/content/pdf/10.1007/s44202-025-00476-8.pdf",
+  "license": "cc-by-nc-nd",
+  "abstract": "The Ashtavakra Gita (AG), a profound philosophical dialogue embedded in Indian spiritual tradition, offers deep insights into self-realization, freedom, and the nature of the mind. This study explores the relevance of AG's teachings in the context of modern neuroscience, focusing particularly on Sloka 11 from Adhyaya 1. By framing the investigation around the case study “Thinking Makes It So,” the research examines how individual beliefs and thought patterns relate to mental well-being. Data were collected via a structured survey and analyzed using descriptive statistics, correlation, and linear regression. Although the sample size is limited, preliminary findings suggest that individuals who endorse positive thinking tend to report more favorable outcomes related to well-being and perception of freedom resonating with AG’s assertion that “as the mind is, so is the person.” The results, while exploratory, indicate a promising interdisciplinary bridge between ancient spiritual philosophy and contemporary cognitive science, highlighting AG’s potential value beyond its spiritual origins."
+ },
+ {
+  "title": "Transmission line planning using global best artificial bee colony method",
+  "year": "2023",
+  "venue": "Electrical Engineering & Electromechanics",
+  "doi": "10.20998/2074-272x.2023.5.12",
+  "url": "http://dx.doi.org/10.20998/2074-272x.2023.5.12",
+  "pdf": "https://eie.khpi.edu.ua/article/download/267178/279990",
+  "license": "cc-by-nc",
+  "abstract": "Introduction. Network expansion, substation planning, generating expansion planning, and load forecasting are all aspects of modern power system planning. The aim of this work is to solve network planning considering both future demand and all equality and inequality constraints. The transmission network design problem for the 6-bus system is considered and addressed using the Global Best Artificial Bee Colony (GABC) method in this research. The program is written in the Matrix Laboratory in MATLAB environment using the proposed methodology. Novelty of the work consist in considering the behavior of bees to find food source in most optimized way in nature with feature of user based accuracy selection and speed of execution selection on any scale of the system to solve Transmission Lines Expansion Problem (TLEP). The proposed method is implemented on nonlinear mathematical function and TLEP function. When demand grows, the program output optimally distributes new links between new generation buses and old buses, determines the overall minimum cost of those links, and determines if those linkages should meet power system limits. Originality of the proposed method is that it eliminated the need of load shedding while planning the future demand with GABC method. Results are validated using load flow analysis in electrical transient analyzer program, demonstrating that artificial intelligence approaches are accurate and particularly effective in non-linear transmission network planning challenges. Practical value of the program is that it can use to execute cost oriented complex transmission planning decision."
+ },
+ {
+  "title": "Protection challenges of green technology in power distribution system",
+  "year": "2022",
+  "venue": "Green Energy and Environmental Technology (IntechOpen)",
+  "doi": "10.5772/geet.14",
+  "url": "https://doi.org/10.5772/geet.14",
+  "pdf": "https://api.intechopen.com/article/pdf-download/155",
+  "license": "cc-by",
+  "abstract": "The mitigation of future electricity demand is highly dependent upon the integration of green energy technology. Most countries realise the importance of green energy and are given support policies for the encouragement of power integration from green energy sources (GES). The effect of bulk power integration from GES causes stability issues in the power system. The solar and wind energy technologies have been discussed in this paper. Issues relating to integration of GES in the distribution system have also been highlighted. It also describes the desired protection of the distribution network with GES. The coordination issue of auto recloser has been explained in depth. The paper narrates the challenges to green energy technology implementation in the distribution system. Finally, a solution for protection coordination is formulated and solved using a genetic algorithm between auto recloser and fuse using test system. Also, coordination with grid-side relay and fuse is validated. The results give optimised values of plug setting multiplier (PSM), time dial settings (TDS), and constants such as A, B, and x. The optimised values give the correct operating times of auto recloser (t 1) and fuse (t 2) and a coordinated time interval (CTI)."
+ },
+ {
+  "title": "An algorithm for fault detection of wind turbine generators",
+  "year": "2022",
+  "venue": "Wind Turbines: Advances and Challenges, IntechOpen",
+  "doi": "10.5772/intechopen.104793",
+  "url": "https://doi.org/10.5772/intechopen.104793",
+  "pdf": "https://www.intechopen.com/citation-pdf-url/82008",
+  "license": "cc-by",
+  "abstract": "The protection of the wind turbine generator (WTG) required discrimination between internal and parallel WTG faults. Furthermore, it must discriminate the fault of its feeder line and parallel feeder line. This chapter describes the protection of wind turbine generators based on fault current and voltage analysis, which can identify the instantaneous operation, delay operation, or immune operation. A proposed Algorithm based digital relay is presented to provide all the different fault detection in a single unit suitable for internal and external fault protection of wind turbine generator. The main challenge to this scheme is that fault resistance may wrongly operate the scheme in some rare conditions. The phase angle of negative sequence current components determines the type of fault. The algorithm used negative sequence current and voltage to positive sequence current and voltage ratio, which is less than the set value in case of external fault. The fault seniors have been explained using simulation results on the wind turbine generator system modeled in a software environment."
+ },
+ {
+  "title": "Phasor Measurement Unit Incorporated Adaptive Out-of-step Protection of Synchronous Generator",
+  "year": "2021",
+  "venue": "Journal of Modern Power Systems and Clean Energy · SCI Q1",
+  "doi": "10.35833/mpce.2020.000277",
+  "url": "https://doi.org/10.35833/mpce.2020.000277",
+  "pdf": "https://ieeexplore.ieee.org/ielx7/8685265/9548009/09282062.pdf",
+  "license": "",
+  "abstract": ""
+ },
+ {
+  "title": "A novel out of step relaying algorithm based on wavelet transform and a deep learning machine model",
+  "year": "2021",
+  "venue": "Protection and Control of Modern Power Systems · SCI Q1",
+  "doi": "10.1186/s41601-021-00221-y",
+  "url": "https://doi.org/10.1186/s41601-021-00221-y",
+  "pdf": "https://pcmp.springeropen.com/counter/pdf/10.1186/s41601-021-00221-y",
+  "license": "cc-by",
+  "abstract": "Out-of-step protection of one or a group of synchronous generators is unreliable in a power system which has significant renewable power penetration. In this work, an innovative out-of-step protection algorithm using wavelet transform and deep learning is presented to protect synchronous generators and transmission lines. The specific patterns are generated from both stable and unstable power swing, and three-phase fault using the wavelet transform technique. Data containing 27,008 continuous samples of 48 different features is used to train a two-layer feed-forward network. The proposed algorithm gives an automatic, setting free and highly accurate classification for the three-phase fault, stable power swing, and unstable power swing through pattern recognition within a half cycle. The proposed algorithm uses the Kundur 2-area system and a 29-bus electric network for testing under different swing center locations and levels of renewable power penetration. Hardware-in-the-loop (HIL) tests show the hardware compatibility of the developed out-of-step algorithm. The proposed algorithm is also compared with recently reported algorithms. The comparison and test results on different large-scale systems show that the proposed algorithm is simple, fast, accurate, and HIL tested, and not affected by changes in power system parameters."
+ }
+]
