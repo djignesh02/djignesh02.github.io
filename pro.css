@@ -543,7 +543,16 @@ nav ul a[aria-current]::after { right: 0; }
 .badge { display: inline-block; border: 1px solid var(--ink); border-radius: 999px; padding: 2px 8px; color: var(--ink); font-size: 10px; }
 .badge.g { background: var(--lime); border-color: var(--lime); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chips span { border: 1px solid var(--line); border-radius: 999px; background: var(--white); padding: 6px 12px; font-size: 12px; }
+.chips span {
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--white);
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.chips span:hover { border-color: #167c79; background: #167c79; }
 
 details { border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); padding: 6px 22px; margin-bottom: 14px; }
 summary { cursor: pointer; padding: 12px 0; font-size: 18px; font-weight: 800; }
