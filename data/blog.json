@@ -1,1 +1,25 @@
-[]
+[
+ {
+  "date": "16 Dec 2026",
+  "papers": [
+   {
+    "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
+    "link": "http://arxiv.org/abs/2612.07979v1",
+    "authors": "Roopshree Banchode, Swayam Mohta, Raghunathan Ramakrishnan, Shampa Raghunathan",
+    "excerpt": "Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature…"
+   },
+   {
+    "title": "Local AI Agents in Power Electronics Simulation: Deployment, Measurements and Costs",
+    "link": "http://arxiv.org/abs/2611.24880v1",
+    "authors": "Yuzhuo Li, Pasan Gunawardena, Yunwei Li",
+    "excerpt": "Agentic artificial intelligence (AI) is emerging in power electronics, where it drives the simulation loop that engineers used to close largely by hand. In this loop, a converter design, or a study of the network it connects to, is built, run, measured and revised until it satisfies its…"
+   },
+   {
+    "title": "Can STATCOM and UPS-Based Voltage Support Mitigate Fault-Induced Reductions in AI Data Center Grid Power Draw?",
+    "link": "http://arxiv.org/abs/2611.16569v1",
+    "authors": "Ziang Liu, Yimeng Liu, Francis Yunhe Hou",
+    "excerpt": "Artificial intelligence data centers (AIDCs) are rapidly increasing in number and capacity. These large electronic loads are interfaced through power electronic devices and can sharply reduce grid power intake during fault-induced voltage sags. Disturbances exceeding equipment ride-through…"
+   }
+  ]
+ }
+]
