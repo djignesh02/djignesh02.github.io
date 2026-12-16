@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Products | Dr. Jigneshkumar P. Desai</title>
+<meta name="description" content="PCB design, power electronics hardware, robotics training and books by Dr. J. P. Desai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Products and services | Dr. J. P. Desai">
+<meta property="og:image" content="https://djignesh02.github.io/images/pcb-design.jpg">
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="chip mono">JD</span>Dr. J. P. Desai</a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="index.html#teaching">Teaching</a></li>
+      <li><a href="index.html#students">Students</a></li>
+      <li><a href="index.html#books">Books</a></li>
+      <li><a href="index.html#publications">Publications</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="enquiry.html">Enquiry</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-head"><div class="wrap"><span class="kicker">Shop</span><h1>Products and services</h1><p class="lead">Tell me your requirement and quantity, and I will reply with a quote.</p></div></header>
+<section style="border-top:none;padding-top:10px"><div class="wrap"><div class="grid g2">
+<article class="card"><img src="images/pcb-design.jpg" alt="Custom PCB design" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;margin-bottom:14px"><h3>Custom PCB design</h3><p>Schematic, layout and fabrication files for your circuit.</p><p style="margin:10px 0"><b>Price on request</b></p><div class="cta"><a class="btn primary" href="https://wa.me/919427630486?text=Hello%2C%20I%20am%20interested%20in%3A%20Custom%20PCB%20design" target="_blank" rel="noopener">Order on WhatsApp</a><a class="btn ghost" href="mailto:jpd.fetr@gmail.com?subject=Enquiry%3A%20Custom%20PCB%20design">Email</a></div></article>
+<article class="card"><h3>Power electronics boards</h3><p>DC-DC converters, rectifiers and inverters built to your ratings.</p><p style="margin:10px 0"><b>Price on request</b></p><div class="cta"><a class="btn primary" href="https://wa.me/919427630486?text=Hello%2C%20I%20am%20interested%20in%3A%20Power%20electronics%20boards" target="_blank" rel="noopener">Order on WhatsApp</a><a class="btn ghost" href="mailto:jpd.fetr@gmail.com?subject=Enquiry%3A%20Power%20electronics%20boards">Email</a></div></article>
+<article class="card"><img src="images/robotics-certificate-2.jpg" alt="Robotics training" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;margin-bottom:14px"><h3>Robotics training</h3><p>Arduino and block-programming courses for students.</p><p style="margin:10px 0"><b>Price on request</b></p><div class="cta"><a class="btn primary" href="https://wa.me/919427630486?text=Hello%2C%20I%20am%20interested%20in%3A%20Robotics%20training" target="_blank" rel="noopener">Order on WhatsApp</a><a class="btn ghost" href="mailto:jpd.fetr@gmail.com?subject=Enquiry%3A%20Robotics%20training">Email</a></div></article>
+<article class="card"><img src="images/book-power-electronics-pcb.jpg" alt="Book: Power Electronics" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;margin-bottom:14px"><h3>Book: Power Electronics</h3><p>Principles, Simulations, and PCB (ANE Publications, 2025).</p><p style="margin:10px 0"><b>Price on request</b></p><div class="cta"><a class="btn primary" href="https://wa.me/919427630486?text=Hello%2C%20I%20am%20interested%20in%3A%20Book%3A%20Power%20Electronics" target="_blank" rel="noopener">Order on WhatsApp</a><a class="btn ghost" href="mailto:jpd.fetr@gmail.com?subject=Enquiry%3A%20Book%3A%20Power%20Electronics">Email</a></div></article>
+</div></div></section>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Dr. Jigneshkumar P. Desai</span>
+    <span class="mono">PCB · Power electronics · Robotics · Teaching</span>
+    <span>Share: <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdjignesh02.github.io%2Fproducts.html" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdjignesh02.github.io%2Fproducts.html" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.linkedin.com/in/jigneshkumar-desai-7ab74045" target="_blank" rel="noopener">Follow on LinkedIn</a> · <a href="https://www.facebook.com/jigs.desai.7" target="_blank" rel="noopener">Follow on Facebook</a></span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+</script>
+<script src="chat.js" defer></script>
+</body>
+</html>

@@ -13,61 +13,287 @@
   "youtube": "https://www.youtube.com/@JIGNESHDESAIjm",
   "github": "https://github.com/djignesh02",
   "metrics": {
-    "experience_years": "14+",
-    "h_index": "6",
+    "experience_years": "15",
+    "h_index": "7",
     "i10_index": "5",
-    "citations": "170+",
-    "sci_papers": "7",
-    "scopus_papers": "12"
+    "citations": "222+",
+    "sci_papers": "9",
+    "scopus_papers": "17"
   },
-  "summary": "Associate Professor and researcher with 14+ years of teaching and research in power systems and power electronics, and hands-on experience in PCB design, converter hardware, hardware-in-the-loop testing and robotics. Ph.D. (GTU, 2022) on blackout prevention by power swing detection and generator out-of-step protection. Author of books with Wiley, CRC Press and Springer Nature, holder of a granted utility patent and a granted design patent, and Principal Investigator on funded microgrid and robotics projects. IEEE Senior Member and reviewer for IEEE Transactions on Power Systems and IEEE Transactions on Power Delivery.",
-  "interests": ["Power system protection", "Microgrid systems", "Smart grid technology", "Grid-forming inverters", "AI in power systems", "Electric vehicle design", "Renewable energy integration", "Battery management systems", "Quantum machine learning for power systems", "PCB design and power electronics hardware", "Robotics"],
+  "summary": "Associate Professor and researcher with 15 years of teaching and research in power systems and power electronics, and hands-on experience in PCB design, converter hardware, hardware-in-the-loop testing and robotics. Ph.D. (GTU, 2022) on blackout prevention by power swing detection and generator out-of-step protection. Author of books with Wiley, CRC Press and Springer Nature, holder of a granted utility patent and a granted design patent, and Principal Investigator on funded microgrid and robotics projects. IEEE Senior Member and reviewer for IEEE Transactions on Power Systems and IEEE Transactions on Power Delivery.",
+  "interests": [
+    "Power system protection",
+    "Microgrid systems",
+    "Smart grid technology",
+    "Grid-forming inverters",
+    "AI in power systems",
+    "Electric vehicle design",
+    "Renewable energy integration",
+    "Battery management systems",
+    "Quantum machine learning for power systems",
+    "PCB design and power electronics hardware",
+    "Robotics"
+  ],
   "education": [
-    ["2022", "Ph.D., Electrical Engineering", "Gujarat Technological University", "Thesis: Blackout prevention by power swing detection and generator out-of-step protection"],
-    ["2013", "M.Tech, Electrical Engineering", "Institute of Technology, Nirma University", ""],
-    ["2010", "B.E., Electrical Engineering", "Sarvajanik College of Engineering & Technology, VNSGU", ""],
-    ["2009", "GATE, Electrical Engineering", "Indian Institute of Technology", "Score 17.17"]
+    [
+      "2022",
+      "Ph.D., Electrical Engineering",
+      "Gujarat Technological University",
+      "Thesis: Blackout prevention by power swing detection and generator out-of-step protection"
+    ],
+    [
+      "2013",
+      "M.Tech, Electrical Engineering",
+      "Institute of Technology, Nirma University",
+      ""
+    ],
+    [
+      "2010",
+      "B.E., Electrical Engineering",
+      "Sarvajanik College of Engineering & Technology, VNSGU",
+      ""
+    ],
+    [
+      "2009",
+      "GATE, Electrical Engineering",
+      "Indian Institute of Technology",
+      "Score 17.17"
+    ]
   ],
   "experience": [
-    ["Jul 2024 – present", "Associate Professor", "Parul Institute of Technology, Parul University, Vadodara"],
-    ["Aug 2021 – Jul 2024", "Assistant Professor", "U.V. Patel College of Engineering, Ganpat University, Mehsana"],
-    ["Jul 2021 – Aug 2021", "Assistant Professor", "Laxmi Institute of Technology, Sarigam"],
-    ["Apr 2021 – Jul 2021", "Assistant Professor", "Pacific School of Engineering, Surat"],
-    ["Jul 2016 – Apr 2021", "Assistant Professor", "Sarvajanik College of Engineering & Technology, Surat"],
-    ["Jun 2013 – Jun 2016", "Assistant Professor", "R.N.G. Patel Institute of Technology, Bardoli"],
-    ["Feb 2013 – May 2013", "Lecturer", "Parul University, Vadodara"],
-    ["May 2012 – Apr 2013", "Research Student", "ERDA, Vadodara"]
+    [
+      "Jul 2024 – present",
+      "Associate Professor",
+      "Parul Institute of Technology, Parul University, Vadodara"
+    ],
+    [
+      "Aug 2021 – Jul 2024",
+      "Assistant Professor",
+      "U.V. Patel College of Engineering, Ganpat University, Mehsana"
+    ],
+    [
+      "Jul 2021 – Aug 2021",
+      "Assistant Professor",
+      "Laxmi Institute of Technology, Sarigam"
+    ],
+    [
+      "Apr 2021 – Jul 2021",
+      "Assistant Professor",
+      "Pacific School of Engineering, Surat"
+    ],
+    [
+      "Jul 2016 – Apr 2021",
+      "Assistant Professor",
+      "Sarvajanik College of Engineering & Technology, Surat"
+    ],
+    [
+      "Jun 2013 – Jun 2016",
+      "Assistant Professor",
+      "R.N.G. Patel Institute of Technology, Bardoli"
+    ],
+    [
+      "Feb 2013 – May 2013",
+      "Lecturer",
+      "Parul University, Vadodara"
+    ],
+    [
+      "May 2012 – Apr 2013",
+      "Research Student",
+      "ERDA, Vadodara"
+    ]
   ],
   "books": [
-    ["2026", "Control Strategies of Modern Power Systems", "Springer Nature · Editor-in-chief", "", ""],
-    ["2025", "Power System Protection with Artificial Intelligence Applications", "CRC Press (Taylor & Francis) · First author", "10.1201/9781003614937", "9781032513966"],
-    ["2025", "Power Electronics: Principles, Simulations, and PCB", "ANE Publications · Single author", "", ""],
-    ["2024", "Special Electrical Machinery", "John Wiley & Sons · Editor-in-chief", "10.1002/9781394193912", "9781394193615"],
-    ["2023", "Power Swing Detection and Generator Out-of-Step Protection Under Renewable Power Source Integration", "Springer Nature · First author", "10.1007/978-981-19-9546-0", "9789811995453"],
-    ["2022", "Speed Control of Interior Permanent Magnet Synchronous Machine", "GRIN Verlag · Single author", "", "9783346731333"],
-    ["2021", "Pressure Estimation During Internal Arc Test of Circuit Breaker", "GRIN Verlag · Single author", "", "9783346580689"]
+    [
+      "2026",
+      "Control Strategies of Modern Power Systems",
+      "Springer Nature · Editor-in-chief",
+      "",
+      ""
+    ],
+    [
+      "2025",
+      "Power System Protection with Artificial Intelligence Applications",
+      "CRC Press (Taylor & Francis) · First author",
+      "10.1201/9781003614937",
+      "9781032513966"
+    ],
+    [
+      "2025",
+      "Power Electronics: Principles, Simulations, and PCB",
+      "ANE Publications · Single author",
+      "",
+      ""
+    ],
+    [
+      "2024",
+      "Special Electrical Machinery",
+      "John Wiley & Sons · Editor-in-chief",
+      "10.1002/9781394193912",
+      "9781394193615"
+    ],
+    [
+      "2023",
+      "Power Swing Detection and Generator Out-of-Step Protection Under Renewable Power Source Integration",
+      "Springer Nature · First author",
+      "10.1007/978-981-19-9546-0",
+      "9789811995453"
+    ],
+    [
+      "2022",
+      "Speed Control of Interior Permanent Magnet Synchronous Machine",
+      "GRIN Verlag · Single author",
+      "",
+      "9783346731333"
+    ],
+    [
+      "2021",
+      "Pressure Estimation During Internal Arc Test of Circuit Breaker",
+      "GRIN Verlag · Single author",
+      "",
+      "9783346580689"
+    ]
   ],
   "extra_publications": [
-    ["journal", "2024", "Resilient protection strategy for microgrids using dual-slope relays (accepted)", "Electrical Engineering (Springer) · SCI Q2", ""],
-    ["journal", "2022", "Protection challenges of green technology in power distribution system", "Green Energy and Environmental Technology (IntechOpen)", "10.5772/geet.14"],
-    ["journal", "2013", "Electromagnetic model of an arc", "International Journal of Advancements in Research & Technology", ""],
-    ["conference", "2026", "AI-enhanced energy management for small-scale standalone microgrids", "ICAICS 2026, Sankalchand Patel University", ""],
-    ["conference", "2025", "Application of AI for solar generation prediction in hybrid microgrid", "IEEE SPERT 2025, SVNIT Surat", "10.1109/spert67079.2025.11469651"],
-    ["conference", "2025", "A simulation and analysis of voltage and frequency stability in electric vehicle integrated microgrid", "IEEE APCI 2025", "10.1109/apci65531.2025.11136858"],
-    ["conference", "2024", "Modeling and implementation of autorecloser in radial power system and microgrid", "IEEE ICEPES 2024", "10.1109/icepes60647.2024.10653500"],
-    ["conference", "2024", "Comparative analysis between fuzzy-based sensored and back electromotive force observer based sensorless methods", "IEEE PICET 2024, Parul University", "10.1109/picet60765.2024.10716118"],
-    ["conference", "2024", "Investigation of connection between sloka of Ashtavakra Gita with mind", "Bhartiya Knowledge System conference, Ganpat University", ""],
-    ["conference", "2024", "Exploring the relationship of spirituality with student development and behavior", "Bhartiya Knowledge System conference, Ganpat University", ""],
-    ["conference", "2023", "Simulation study of sensorless speed control for brushless DC motor", "IEEE R10-HTC 2023", "10.1109/r10-htc57504.2023.10461918"],
-    ["conference", "2023", "Design and analysis of high gain DC-DC converter", "IEEE RESEM 2023", "10.1109/resem57584.2023.10236278"],
-    ["conference", "2015", "Optimization of power losses in existing power system", "International Conference, SNPIT Bardoli", ""],
-    ["chapter", "2026", "Performance investigation and energy management strategy for fuel cell–battery hybrid electric vehicles", "Springer (ICCI 2025 proceedings)", "10.1007/978-3-032-31526-7_35"],
-    ["chapter", "2025", "Hybrid charging for electrical vehicle", "Hybrid Renewable Power Infrastructure for Sustainable EV Development, Springer", "10.1007/978-981-95-1323-9_3"],
-    ["chapter", "2025", "Smart grid and energy management", "EV Charging Infrastructures and its Challenges, Springer", "10.1007/978-981-96-0361-9_6"],
-    ["chapter", "2024", "Switch reluctance motor", "Special Electrical Machinery, Wiley", "10.1002/9781394193912.ch4"],
-    ["chapter", "2024", "Stepper motors", "Special Electrical Machinery, Wiley", "10.1002/9781394193912.ch5"],
-    ["chapter", "2024", "Universal motor", "Special Electrical Machinery, Wiley", "10.1002/9781394193912.ch6"],
-    ["chapter", "2022", "An algorithm for fault detection of wind turbine generators", "Wind Turbines: Advances and Challenges, IntechOpen", "10.5772/intechopen.104793"]
+    [
+      "journal",
+      "2024",
+      "Resilient protection strategy for microgrids using dual-slope relays (accepted)",
+      "Electrical Engineering (Springer) · SCI Q2",
+      ""
+    ],
+    [
+      "journal",
+      "2022",
+      "Protection challenges of green technology in power distribution system",
+      "Green Energy and Environmental Technology (IntechOpen)",
+      "10.5772/geet.14"
+    ],
+    [
+      "journal",
+      "2013",
+      "Electromagnetic model of an arc",
+      "International Journal of Advancements in Research & Technology",
+      ""
+    ],
+    [
+      "conference",
+      "2026",
+      "AI-enhanced energy management for small-scale standalone microgrids",
+      "ICAICS 2026, Sankalchand Patel University",
+      ""
+    ],
+    [
+      "conference",
+      "2025",
+      "Application of AI for solar generation prediction in hybrid microgrid",
+      "IEEE SPERT 2025, SVNIT Surat",
+      "10.1109/spert67079.2025.11469651"
+    ],
+    [
+      "conference",
+      "2025",
+      "A simulation and analysis of voltage and frequency stability in electric vehicle integrated microgrid",
+      "IEEE APCI 2025",
+      "10.1109/apci65531.2025.11136858"
+    ],
+    [
+      "conference",
+      "2024",
+      "Modeling and implementation of autorecloser in radial power system and microgrid",
+      "IEEE ICEPES 2024",
+      "10.1109/icepes60647.2024.10653500"
+    ],
+    [
+      "conference",
+      "2024",
+      "Comparative analysis between fuzzy-based sensored and back electromotive force observer based sensorless methods",
+      "IEEE PICET 2024, Parul University",
+      "10.1109/picet60765.2024.10716118"
+    ],
+    [
+      "conference",
+      "2024",
+      "Investigation of connection between sloka of Ashtavakra Gita with mind",
+      "Bhartiya Knowledge System conference, Ganpat University",
+      ""
+    ],
+    [
+      "conference",
+      "2024",
+      "Exploring the relationship of spirituality with student development and behavior",
+      "Bhartiya Knowledge System conference, Ganpat University",
+      ""
+    ],
+    [
+      "conference",
+      "2023",
+      "Simulation study of sensorless speed control for brushless DC motor",
+      "IEEE R10-HTC 2023",
+      "10.1109/r10-htc57504.2023.10461918"
+    ],
+    [
+      "conference",
+      "2023",
+      "Design and analysis of high gain DC-DC converter",
+      "IEEE RESEM 2023",
+      "10.1109/resem57584.2023.10236278"
+    ],
+    [
+      "conference",
+      "2015",
+      "Optimization of power losses in existing power system",
+      "International Conference, SNPIT Bardoli",
+      ""
+    ],
+    [
+      "chapter",
+      "2026",
+      "Performance investigation and energy management strategy for fuel cell–battery hybrid electric vehicles",
+      "Springer (ICCI 2025 proceedings)",
+      "10.1007/978-3-032-31526-7_35"
+    ],
+    [
+      "chapter",
+      "2025",
+      "Hybrid charging for electrical vehicle",
+      "Hybrid Renewable Power Infrastructure for Sustainable EV Development, Springer",
+      "10.1007/978-981-95-1323-9_3"
+    ],
+    [
+      "chapter",
+      "2025",
+      "Smart grid and energy management",
+      "EV Charging Infrastructures and its Challenges, Springer",
+      "10.1007/978-981-96-0361-9_6"
+    ],
+    [
+      "chapter",
+      "2024",
+      "Switch reluctance motor",
+      "Special Electrical Machinery, Wiley",
+      "10.1002/9781394193912.ch4"
+    ],
+    [
+      "chapter",
+      "2024",
+      "Stepper motors",
+      "Special Electrical Machinery, Wiley",
+      "10.1002/9781394193912.ch5"
+    ],
+    [
+      "chapter",
+      "2024",
+      "Universal motor",
+      "Special Electrical Machinery, Wiley",
+      "10.1002/9781394193912.ch6"
+    ],
+    [
+      "chapter",
+      "2022",
+      "An algorithm for fault detection of wind turbine generators",
+      "Wind Turbines: Advances and Challenges, IntechOpen",
+      "10.5772/intechopen.104793"
+    ]
   ],
   "venue_overrides": {
     "10.1109/spert67079.2025.11469368": "IEEE SPERT 2025, SVNIT Surat",
@@ -83,29 +309,120 @@
     "10.1080/15325008.2021.1906794": "Electric Power Components and Systems (Taylor & Francis) · SCI Q2"
   },
   "patents": [
-    ["Granted", "Protective relay for out-of-step protection in power systems", "Utility patent No. 514190 (Application 202221018194), Indian Patent Office, 2022"],
-    ["Granted", "Transformer", "Design patent 373274-001 (CBR 207787), Indian Patent Office"],
-    ["Filed", "Soil testing, surveying and weed remover autonomous robot", "Utility patent application 202321089942, Indian Patent Office, 2023"]
+    [
+      "Granted",
+      "Protective relay for out-of-step protection in power systems",
+      "Utility patent No. 514190 (Application 202221018194), Indian Patent Office, 2022"
+    ],
+    [
+      "Granted",
+      "Transformer",
+      "Design patent 373274-001 (CBR 207787), Indian Patent Office"
+    ],
+    [
+      "Filed",
+      "Soil testing, surveying and weed remover autonomous robot",
+      "Utility patent application 202321089942, Indian Patent Office, 2023"
+    ]
   ],
   "grants": [
-    ["2025", "Microgrid research project (PI)", "KCG, Government of Gujarat", "₹1,75,000", "Active"],
-    ["2024", "Microgrid research project (PI)", "Ganpat University", "₹5,87,450", "Completed"],
-    ["2023", "Robofest 3.0 robot development grant (PI)", "GUJCOST, Government of Gujarat", "₹50,000", "Completed"]
+    [
+      "2025",
+      "Microgrid research project (PI)",
+      "KCG, Government of Gujarat",
+      "₹1,75,000",
+      "Active"
+    ],
+    [
+      "2024",
+      "Microgrid research project (PI)",
+      "Ganpat University",
+      "₹5,87,450",
+      "Completed"
+    ],
+    [
+      "2023",
+      "Robofest 3.0 robot development grant (PI)",
+      "GUJCOST, Government of Gujarat",
+      "₹50,000",
+      "Completed"
+    ]
   ],
   "phd_students": [
-    ["2024", "Aniket Kansara", "Control strategies for EV-integrated microgrid", "Ganpat University", "Active"],
-    ["2024", "Naman Bhatt", "Frequency stability in low-inertia power systems", "Ganpat University", "Active"],
-    ["2024", "Gautam Bhatt", "High PV penetration on distribution network", "GTU", "Active"],
-    ["2025", "Harshil Patel", "Design and development of bidirectional converter", "UPL University", "Active"],
-    ["2025", "Krunal Duttesh", "To be determined", "Parul University", "Active"],
-    ["2025", "Vishal Rathod", "To be determined", "GEC Bhuj", "Active"]
+    [
+      "2024",
+      "Aniket Kansara",
+      "Control strategies for EV-integrated microgrid",
+      "Ganpat University",
+      "Active"
+    ],
+    [
+      "2024",
+      "Naman Bhatt",
+      "Frequency stability in low-inertia power systems",
+      "Ganpat University",
+      "Active"
+    ],
+    [
+      "2024",
+      "Gautam Bhatt",
+      "High PV penetration on distribution network",
+      "GTU",
+      "Active"
+    ],
+    [
+      "2025",
+      "Harshil Patel",
+      "Design and development of bidirectional converter",
+      "UPL University",
+      "Active"
+    ],
+    [
+      "2025",
+      "Krunal Duttesh",
+      "To be determined",
+      "Parul University",
+      "Active"
+    ],
+    [
+      "2025",
+      "Vishal Rathod",
+      "To be determined",
+      "GEC Bhuj",
+      "Active"
+    ]
   ],
   "masters_students": [
-    ["2019", "Vipul Panchal", "High gain DC-DC converter for renewable application", "SCET, Surat"],
-    ["2022", "Saunik Prajapati", "Speed control of 3-phase induction motor for pumping application", "UVPCE, Mehsana"],
-    ["2023", "Astha Patel", "Sensorless control of BLDC motor", "UVPCE, Mehsana"],
-    ["2024", "Krutik Patel", "Battery life extension using FPPT control of microgrid", "UVPCE, Mehsana"],
-    ["2025–26", "Karan Vakhariya", "Robot end-effector design", "Parul University, Vadodara"]
+    [
+      "2019",
+      "Vipul Panchal",
+      "High gain DC-DC converter for renewable application",
+      "SCET, Surat"
+    ],
+    [
+      "2022",
+      "Saunik Prajapati",
+      "Speed control of 3-phase induction motor for pumping application",
+      "UVPCE, Mehsana"
+    ],
+    [
+      "2023",
+      "Astha Patel",
+      "Sensorless control of BLDC motor",
+      "UVPCE, Mehsana"
+    ],
+    [
+      "2024",
+      "Krutik Patel",
+      "Battery life extension using FPPT control of microgrid",
+      "UVPCE, Mehsana"
+    ],
+    [
+      "2025–26",
+      "Karan Vakhariya",
+      "Robot end-effector design",
+      "Parul University, Vadodara"
+    ]
   ],
   "awards": [
     "2025: IEARG Award in Research and Development, Math Think Foundation with Sharda University",
@@ -118,7 +435,9 @@
     "Reviewer, IEEE Transactions on Power Systems and IEEE Transactions on Power Delivery",
     "Reviewer, IEEE Access, IET Generation, Transmission & Distribution, Electric Power Components and Systems, Cogent Engineering and others"
   ],
-  "memberships": ["Senior Member, IEEE (No. 97515957), IEEE Power & Energy Society"],
+  "memberships": [
+    "Senior Member, IEEE (No. 97515957), IEEE Power & Energy Society"
+  ],
   "certifications": [
     "Elite: Advanced Distribution System Analysis and Operation, IIT Roorkee (NPTEL)",
     "Elite: Collaborative Robots: Theory and Practice, IIT Kharagpur (NPTEL)",
@@ -140,5 +459,6 @@
     "MOOC developer: Protection of Transmission Line",
     "Open source: 5 MATLAB simulation models shared with the research community",
     "Robotics trainer for school students (mBlock, Arduino and Aviskar kits)"
-  ]
+  ],
+  "facebook": "https://www.facebook.com/jigs.desai.7"
 }
