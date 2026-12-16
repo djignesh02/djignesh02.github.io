@@ -1,15 +1,7 @@
 {
- "updated": "15 Dec 2026",
+ "updated": "16 Dec 2026",
  "orcid_live": true,
  "items": [
-  {
-   "kind": "journal",
-   "year": "2026",
-   "title": "Rethinking Engineering Assessment in the Age of Generative Artificial Intelligence: Challenges, Risks, and a Responsible Redesign Framework",
-   "venue": "International Journal of Special Education",
-   "doi": "",
-   "source": "ORCID"
-  },
   {
    "kind": "chapter",
    "year": "2026",
@@ -56,14 +48,6 @@
    "title": "Comparative analysis of quantum machine learning and classical deep learning for power system fault classification under noisy conditions",
    "venue": "Renewable Energy System and Equipment",
    "doi": "10.1016/j.rese.2026.05.001",
-   "source": "ORCID"
-  },
-  {
-   "kind": "journal",
-   "year": "2026",
-   "title": "Artificial Intelligence in Engineering Education: Opportunities, Risks, and a Human-Centred Framework for Responsible Integration",
-   "venue": "International Journal of Special Education",
-   "doi": "",
    "source": "ORCID"
   },
   {
@@ -344,22 +328,6 @@
    "title": "A novel out of step relaying algorithm based on wavelet transform and a deep learning machine model",
    "venue": "Protection and Control of Modern Power Systems · SCI Q1",
    "doi": "10.1186/s41601-021-00221-y",
-   "source": "ORCID"
-  },
-  {
-   "kind": "conference",
-   "year": "2016",
-   "title": "Prediction of total transfer capability using ANN in restructured power system",
-   "venue": "IEEE NUiCONE 2015, Nirma University",
-   "doi": "10.1109/nuicone.2015.7449620",
-   "source": "ORCID"
-  },
-  {
-   "kind": "journal",
-   "year": "2016",
-   "title": "ANFIS-PI controller based coordinated control scheme of variable speed PMSG based WECS to improve LVRT capability of wind farm comprising fixed speed SCIG based WECS",
-   "venue": "Indian Journal of Science and Technology",
-   "doi": "10.17485/ijst/2016/v9i44/95253",
    "source": "ORCID"
   },
   {
