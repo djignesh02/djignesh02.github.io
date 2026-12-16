@@ -1,4 +1,28 @@
 (function(){
+  var m=document.getElementById('menu');if(!m)return;
+  var root=location.pathname.indexOf('/solar/')>-1?'../':'';
+  var items=[['Software',root+'index.html#software'],['Courses',root+'courses.html'],['Consultancy',root+'consultancy.html']];
+  var hrefs=[].map.call(m.querySelectorAll('a'),function(a){return a.getAttribute('href')});
+  var first=m.querySelector('li');
+  items.forEach(function(it){
+    if(hrefs.some(function(h){return h&&(h===it[1]||h===it[1].replace('index.html',''))}))return;
+    var li=document.createElement('li'),a=document.createElement('a');a.href=it[1];a.textContent=it[0];li.appendChild(a);
+    first?m.insertBefore(li,first):m.appendChild(li);
+  });
+  // fold long menus into "More" (same markup as the home page)
+  if(!m.querySelector('.nav-more')){
+    var lis=[].slice.call(m.children);
+    if(lis.length>8){
+      var more=document.createElement('li');more.className='nav-more';
+      more.innerHTML='<details><summary>More</summary><div class="nav-more-links"></div></details>';
+      var box=more.querySelector('.nav-more-links');
+      lis.slice(7).forEach(function(li){var a=li.querySelector('a');if(a)box.appendChild(a);li.remove()});
+      m.appendChild(more);
+      document.addEventListener('click',function(e){var d=more.querySelector('details');if(d.open&&!more.contains(e.target))d.open=false});
+    }
+  }
+})();
+(function(){
   var page=location.pathname.split('/').pop()||'index.html';
   document.querySelectorAll('#menu a').forEach(function(a){if(a.getAttribute('href')===page)a.setAttribute('aria-current','page')});
   var head=document.querySelector('header');
