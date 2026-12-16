@@ -10,7 +10,7 @@ def get(url,timeout=30):
     except Exception as e:
         return getattr(e,'code',0),b'',time.time()-t
 
-pages=['','products.html','work.html','gallery.html','videos.html','cv.html','enquiry.html']
+pages=['','products.html','work.html','gallery.html','videos.html','cv.html','enquiry.html','blog.html','opensource.html','collaboration.html']
 rows,assets,broken=[],{},[]
 for p in pages:
     url=BASE+p; code,body,sec=get(url)
