@@ -8,14 +8,145 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
-<link rel="stylesheet" href="pro.css">
+<style>
+:root{
+  --ink:#14221d; --ink2:#1d3029; --paper:#f4f2ea; --card:#fffdf7;
+  --lime:#c9ef63; --coral:#e66c55; --blue:#66b9c5; --violet:#9b8cf0; --amber:#f0b54a;
+  --muted:#5a6b64; --line:rgba(20,34,29,.14);
+  --f-d:"Space Grotesk",Arial,sans-serif; --f-b:Inter,Arial,sans-serif; --f-m:"JetBrains Mono","Courier New",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-b);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+.mono{font-family:var(--f-m)}
+
+/* ---------- nav ---------- */
+nav.top{position:sticky;top:0;z-index:40;background:rgba(244,242,234,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--f-d);font-weight:700;text-decoration:none}
+.brand .chip{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--ink);color:var(--lime);font-size:12px}
+.menu-btn{display:none;border:1px solid var(--ink);background:none;border-radius:99px;padding:6px 14px;font:600 13px var(--f-b);cursor:pointer}
+#menu{display:flex;gap:4px;list-style:none;margin:0;padding:0;overflow-x:auto;scrollbar-width:none}
+#menu a{display:block;padding:6px 10px;border-radius:99px;font-size:13px;white-space:nowrap;text-decoration:none;color:var(--muted)}
+#menu a:hover{background:var(--ink);color:var(--paper)}
+#menu a[aria-current]{background:var(--lime);color:var(--ink);font-weight:600}
+@media(max-width:900px){
+  .menu-btn{display:block}
+  #menu{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--paper);padding:10px 20px 20px;border-bottom:1px solid var(--line)}
+  #menu.open{display:flex}
+}
+
+/* ---------- hero: oscilloscope ---------- */
+.hero{position:relative;background:var(--ink);color:var(--paper);overflow:hidden;isolation:isolate}
+.hero .grid-bg{position:absolute;inset:0;z-index:-2;
+  background-image:linear-gradient(rgba(201,239,99,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(201,239,99,.07) 1px,transparent 1px);
+  background-size:48px 48px;mask-image:radial-gradient(ellipse at 70% 40%,#000 30%,transparent 80%)}
+#scope{position:absolute;inset:0;z-index:-1;width:100%;height:100%}
+.hero .wrap{padding:76px 0 64px;display:grid;grid-template-columns:1.3fr .9fr;gap:40px;align-items:end}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:500 12px var(--f-m);letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(201,239,99,.2);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(201,239,99,0)}}
+.hero h1{font-family:var(--f-d);font-size:clamp(52px,8vw,112px);line-height:.92;letter-spacing:-.05em;margin:18px 0 22px}
+.hero h1 em{font-style:normal;color:var(--lime);position:relative}
+.hero .lead{max-width:560px;color:rgba(244,242,234,.78);font-size:17px;margin:0}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:13px 22px;border-radius:99px;background:var(--lime);color:var(--ink);font:700 15px var(--f-d);text-decoration:none;transition:transform .2s}
+.cta:hover{transform:translateY(-2px)}
+.cta span{transition:transform .2s}.cta:hover span{transform:translateX(4px)}
+.readouts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(244,242,234,.15);border:1px solid rgba(244,242,234,.15);border-radius:14px;overflow:hidden}
+.readout{background:rgba(20,34,29,.85);padding:18px 18px 16px}
+.readout b{display:block;font:700 clamp(30px,4vw,44px)/1 var(--f-d);letter-spacing:-.03em;color:var(--paper)}
+.readout small{font:500 11px var(--f-m);letter-spacing:.1em;text-transform:uppercase;color:rgba(244,242,234,.6)}
+.readout .ch{float:right;font:500 10px var(--f-m);color:var(--lime);border:1px solid rgba(201,239,99,.4);padding:1px 6px;border-radius:4px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+
+/* ---------- venue ticker ---------- */
+.ticker{background:var(--lime);border-block:2px solid var(--ink);overflow:hidden;white-space:nowrap}
+.ticker div{display:inline-block;padding:11px 0;font:600 14px var(--f-d);animation:tick 38s linear infinite}
+.ticker span{margin:0 22px}.ticker i{font-style:normal;opacity:.5}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* ---------- filter bar ---------- */
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:42px 0 8px}
+.controls h2{font:700 clamp(28px,3.4vw,40px)/1 var(--f-d);letter-spacing:-.04em;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip-f{border:1.5px solid var(--ink);background:transparent;border-radius:99px;padding:7px 14px;font:600 13px var(--f-b);cursor:pointer;display:inline-flex;gap:8px;align-items:center;color:var(--ink)}
+.chip-f .dot{width:9px;height:9px;border-radius:50%;background:var(--c,var(--ink))}
+.chip-f[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.chip-f .n{font:500 11px var(--f-m);opacity:.6}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative;padding:30px 0 90px}
+.timeline::before{content:"";position:absolute;left:50%;top:0;bottom:60px;width:2px;transform:translateX(-50%);
+  background:repeating-linear-gradient(to bottom,var(--ink) 0 10px,transparent 10px 16px)}
+.year{position:relative;text-align:center;margin:26px 0 10px}
+.year b{display:inline-block;background:var(--ink);color:var(--lime);font:700 15px var(--f-m);padding:6px 16px;border-radius:99px;position:relative;z-index:1}
+.talk{position:relative;width:calc(50% - 44px);margin:18px 0;opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.talk.in{opacity:1;transform:none}
+.talk:nth-of-type(odd){margin-left:auto}
+.talk::before{content:"";position:absolute;top:34px;width:44px;height:2px;background:var(--ink)}
+.talk::after{content:"";position:absolute;top:27px;width:16px;height:16px;border-radius:50%;background:var(--c);border:3px solid var(--ink)}
+.talk:nth-of-type(odd)::before{left:-44px}.talk:nth-of-type(odd)::after{left:-52px}
+.talk:nth-of-type(even)::before{right:-44px}.talk:nth-of-type(even)::after{right:-52px}
+.talk.hide{display:none}
+@media(min-width:761px){.talk+.talk{margin-top:-190px}}
+.card{background:var(--card);border:1.5px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:6px 6px 0 var(--ink);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--c)}
+.poster{position:relative;aspect-ratio:16/8.4;background:var(--ink);overflow:hidden;cursor:pointer;display:block;width:100%;border:0;padding:0;text-align:left}
+.poster svg{position:absolute;inset:0;width:100%;height:100%}
+.poster .no{position:absolute;left:16px;top:14px;font:500 12px var(--f-m);color:var(--c);letter-spacing:.1em}
+.poster .cat{position:absolute;right:14px;top:12px;font:600 11px var(--f-m);text-transform:uppercase;letter-spacing:.1em;background:var(--c);color:var(--ink);padding:3px 9px;border-radius:99px}
+.poster .play{position:absolute;left:16px;bottom:14px;display:inline-flex;align-items:center;gap:8px;background:var(--paper);color:var(--ink);font:600 13px var(--f-b);padding:7px 14px 7px 10px;border-radius:99px;transition:transform .2s}
+.poster .play::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--c) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M7 5l8 5-8 5z' fill='%2314221d'/%3E%3C/svg%3E") center/14px no-repeat}
+.poster:hover .play{transform:scale(1.05)}
+.body{padding:18px 20px 20px}
+.meta{display:flex;justify-content:space-between;gap:10px;font:500 12px var(--f-m);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.body h3{font:700 22px/1.15 var(--f-d);letter-spacing:-.025em;margin:8px 0 6px}
+.venue{font-weight:600;font-size:14px;margin:0 0 6px;display:flex;gap:6px;align-items:flex-start}
+.venue::before{content:"◉";color:var(--c);-webkit-text-stroke:1px var(--ink);font-size:12px;margin-top:2px}
+.desc{color:var(--muted);font-size:14.5px;margin:0}
+.actions{display:flex;gap:14px;margin-top:14px;font-size:13px;font-weight:600}
+.actions a,.actions button{background:none;border:0;padding:0;font:inherit;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--c);text-decoration-thickness:2px;text-underline-offset:4px}
+@media(max-width:760px){
+  .timeline::before{left:12px}
+  .talk{width:calc(100% - 40px);margin-left:auto!important}
+  .talk::before{left:-28px!important;right:auto!important;width:28px}
+  .talk::after{left:-36px!important;right:auto!important}
+  .year{text-align:left}
+}
+
+/* ---------- invite band ---------- */
+.invite{background:var(--coral);border-top:2px solid var(--ink);padding:64px 0}
+.invite .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.invite h2{font:700 clamp(32px,5vw,60px)/.95 var(--f-d);letter-spacing:-.045em;margin:0;max-width:720px;color:var(--ink)}
+.invite .cta{background:var(--ink);color:var(--paper)}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.topics span{border:1.5px solid var(--ink);border-radius:99px;padding:4px 12px;font-size:13px;font-weight:600}
+
+/* ---------- modal ---------- */
+dialog{border:0;padding:0;border-radius:18px;width:min(560px,calc(100% - 24px));max-height:calc(100vh - 40px);background:var(--card);box-shadow:0 30px 80px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(20,34,29,.7);backdrop-filter:blur(4px)}
+.m-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.m-head b{font:700 15px/1.2 var(--f-d)}
+.m-close{border:0;background:var(--ink);color:var(--paper);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:16px;flex:none}
+.m-frame{position:relative;height:min(640px,calc(100vh - 170px));background:#f3f2ef}
+.m-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.m-load{position:absolute;inset:0;display:grid;place-items:center;font:500 13px var(--f-m);color:var(--muted)}
+.m-foot{padding:12px 16px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.m-foot a{font-weight:700;color:var(--ink)}
+
+footer{background:var(--ink);color:rgba(244,242,234,.7);font-size:13px;padding:26px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer a{color:var(--lime);text-decoration:none}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;background:#25d366;color:#fff;font-weight:700;font-size:14px;padding:11px 16px;border-radius:99px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.talk{opacity:1;transform:none}}
+</style>
 </head>
 <body>
 
-<nav aria-label="Main">
+<nav class="top" aria-label="Main">
   <div class="wrap">
     <a class="brand" href="index.html"><span class="chip mono">JD</span>Dr. J. P. Desai</a>
     <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">Menu</button>
@@ -27,10 +158,12 @@
       <li><a href="index.html#books">Books</a></li>
       <li><a href="index.html#publications">Publications</a></li>
       <li><a href="index.html#experience">Experience</a></li>
-      <li><a href="products.html">Products</a></li><li><a href="blog.html">Blog</a></li><li><a href="opensource.html">Open source</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="opensource.html">Open source</a></li>
       <li><a href="work.html">Projects &amp; Books</a></li>
       <li><a href="research.html">Code &amp; data</a></li>
-      <li><a href="talks.html">Expert talks</a></li>
+      <li><a href="talks.html" aria-current="page">Expert talks</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="life.html">Personal life</a></li>
       <li><a href="videos.html">Videos</a></li>
@@ -40,24 +173,215 @@
   </div>
 </nav>
 
-<header class="page-head" id="top"><div class="wrap"><span class="kicker">Invited speaker</span><h1>Expert talks</h1><p class="lead">15 expert sessions delivered as of July 2026, including at IITs, SVNIT, government engineering colleges and private universities, on power systems, electric vehicles, inverter integration and protection. Details and photos of 10 of them are below. <a href="enquiry.html">Invite me to speak</a>.</p></div></header>
-<section style="border-top:none;padding-top:10px"><div class="wrap"><div class="grid g2"><article class="card"><span class="tag">30 Jul 2026</span><h3>Renewable integration issues and hybrid energy systems</h3><p><b>Department of Electrical Engineering, SKP University (online)</b></p><p>Online expert session.</p><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7488829070277836800" title="Renewable integration issues and hybrid energy systems" loading="lazy" allowfullscreen style="width:100%;height:560px;border:0;border-radius:8px;background:#fff"></iframe><p style="font-size:.85rem"><a href="https://www.linkedin.com/feed/update/urn:li:share:7488829070277836800" target="_blank" rel="noopener">Open on LinkedIn</a></p></article><article class="card"><span class="tag">Jul 2026</span><h3>AI for sustainability, with hands-on</h3><p><b>International summer school programme (online)</b></p><p>Online talk with a hands-on component.</p><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7486310751561834498" title="AI for sustainability, with hands-on" loading="lazy" allowfullscreen style="width:100%;height:560px;border:0;border-radius:8px;background:#fff"></iframe><p style="font-size:.85rem"><a href="https://www.linkedin.com/feed/update/urn:li:share:7486310751561834498" target="_blank" rel="noopener">Open on LinkedIn</a></p></article><article class="card"><span class="tag">Jun 2026</span><h3>Lecture in STTP on recent technological advancements in smart and sustainable power systems</h3><p><b>Department of Electrical Engineering, Ganpat University</b></p><p>Expert lecture in a five-day short-term training programme.</p><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7472147237146554368" title="Lecture in STTP on recent technological advancements in smart and sustainable power systems" loading="lazy" allowfullscreen style="width:100%;height:560px;border:0;border-radius:8px;background:#fff"></iframe><p style="font-size:.85rem"><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7472147237146554368" target="_blank" rel="noopener">Open on LinkedIn</a></p></article><article class="card"><span class="tag">Feb 2026</span><h3>Electric machines and design of electric and hybrid vehicles</h3><p><b>SPCE, SPU</b></p><p>For B.Tech Electrical Engineering students and faculty: electric machines, EV and hybrid vehicle design, and sustainable transportation.</p><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7432386910595121153" title="Electric machines and design of electric and hybrid vehicles" loading="lazy" allowfullscreen style="width:100%;height:560px;border:0;border-radius:8px;background:#fff"></iframe><p style="font-size:.85rem"><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7432386910595121153" target="_blank" rel="noopener">Open on LinkedIn</a></p></article><article class="card"><span class="tag">Jan 2026</span><h3>Machine learning algorithms and their MATLAB implementation</h3><p><b>Faculty development programme, PPI, Parul University</b></p><p>Expert sessions for faculty.</p><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7416097036883808256" title="Machine learning algorithms and their MATLAB implementation" loading="lazy" allowfullscreen style="width:100%;height:560px;border:0;border-radius:8px;background:#fff"></iframe><p style="font-size:.85rem"><a href="https://www.linkedin.com/feed/update/urn:li:share:7416097036883808256" target="_blank" rel="noopener">Open on LinkedIn</a></p></article><article class="card"><span class="tag">2 Jul 2025</span><h3>Speed control of three-phase induction motors</h3><p><b>Sankalchand Patel University</b></p><p>Derivation of the governing equations and the fundamental speed control techniques.</p><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7358010071550771200" title="Speed control of three-phase induction motors" loading="lazy" allowfullscreen style="width:100%;height:560px;border:0;border-radius:8px;background:#fff"></iframe><p style="font-size:.85rem"><a href="https://www.linkedin.com/feed/update/urn:li:share:7358010071550771200" target="_blank" rel="noopener">Open on LinkedIn</a></p></article><article class="card"><span class="tag">Mar 2025</span><h3>Advanced battery and thermal management in electric vehicles</h3><p><b>STTP, GIDC Degree Engineering College, Navsari</b></p><p>Expert talk in a short-term training programme.</p><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7303409458339049474" title="Advanced battery and thermal management in electric vehicles" loading="lazy" allowfullscreen style="width:100%;height:560px;border:0;border-radius:8px;background:#fff"></iframe><p style="font-size:.85rem"><a href="https://www.linkedin.com/feed/update/urn:li:share:7303409458339049474" target="_blank" rel="noopener">Open on LinkedIn</a></p></article><article class="card"><span class="tag">Sep 2024</span><h3>Inverter-based resources: modelling, stability and grid impact</h3><p><b>STTP, SVNIT</b></p><p>MATLAB modelling of grid-forming and grid-following technologies, grid impact and stability of two grid-forming systems.</p><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7244377725954670593" title="Inverter-based resources: modelling, stability and grid impact" loading="lazy" allowfullscreen style="width:100%;height:560px;border:0;border-radius:8px;background:#fff"></iframe><p style="font-size:.85rem"><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7244377725954670593" target="_blank" rel="noopener">Open on LinkedIn</a></p></article><article class="card"><span class="tag">Apr 2024</span><h3>Selection of motors for electric vehicles</h3><p>Talk on motor selection for EVs.</p><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7188086569168232449" title="Selection of motors for electric vehicles" loading="lazy" allowfullscreen style="width:100%;height:560px;border:0;border-radius:8px;background:#fff"></iframe><p style="font-size:.85rem"><a href="https://www.linkedin.com/feed/update/urn:li:share:7188086569168232449" target="_blank" rel="noopener">Open on LinkedIn</a></p></article><article class="card"><span class="tag">Mar 2024</span><h3>Design and development of electric vehicles</h3><p><b>Government Polytechnic, Navsari</b></p><p>For electrical engineering students.</p><iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7178368197849464833" title="Design and development of electric vehicles" loading="lazy" allowfullscreen style="width:100%;height:560px;border:0;border-radius:8px;background:#fff"></iframe><p style="font-size:.85rem"><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7178368197849464833" target="_blank" rel="noopener">Open on LinkedIn</a></p></article></div></div></section>
+<header class="hero">
+  <div class="grid-bg"></div>
+  <canvas id="scope" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Invited speaker · live signal</span>
+      <h1>Expert<br><em>talks.</em></h1>
+      <p class="lead">Sessions at IITs, SVNIT, government engineering colleges and private universities on power systems, electric vehicles, inverter-based resources and protection. Tap any poster to see the original LinkedIn post.</p>
+      <a class="cta" href="enquiry.html">Invite me to speak <span>→</span></a>
+    </div>
+    <div class="readouts" aria-label="Talk statistics">
+      <div class="readout"><span class="ch">CH1</span><b data-count="15">0</b><small>Sessions delivered</small></div>
+      <div class="readout"><span class="ch">CH2</span><b data-count="10">0</b><small>Featured below</small></div>
+      <div class="readout"><span class="ch">CH3</span><b data-count="4">0</b><small>Core topic areas</small></div>
+      <div class="readout"><span class="ch">CH4</span><b>Jul<span style="font-size:.5em;opacity:.6"> 2026</span></b><small>Latest session</small></div>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true"><div id="tick"></div></div>
+
+<main class="wrap">
+  <div class="controls">
+    <h2>The signal log</h2>
+    <div class="chips" id="chips" role="group" aria-label="Filter by topic"></div>
+  </div>
+  <div class="timeline" id="timeline"></div>
+</main>
+
+<section class="invite">
+  <div class="wrap">
+    <div>
+      <h2>Need a speaker for your STTP, FDP or student session?</h2>
+      <div class="topics"><span>EV design</span><span>Battery &amp; thermal</span><span>Grid-forming inverters</span><span>Renewable integration</span><span>ML in MATLAB</span><span>Electric machines</span></div>
+    </div>
+    <a class="cta" href="enquiry.html">Send an invitation <span>→</span></a>
+  </div>
+</section>
+
+<dialog id="modal" aria-labelledby="m-title">
+  <div class="m-head"><b id="m-title"></b><button class="m-close" aria-label="Close" onclick="modal.close()">✕</button></div>
+  <div class="m-frame"><div class="m-load">Loading LinkedIn post…</div><iframe id="m-iframe" title="LinkedIn post" allowfullscreen></iframe></div>
+  <div class="m-foot"><span>Blank? Your browser may block LinkedIn embeds.</span><a id="m-link" target="_blank" rel="noopener">Open on LinkedIn ↗</a></div>
+</dialog>
+
 <footer>
   <div class="wrap">
     <span>© <span id="yr"></span> Dr. Jigneshkumar P. Desai</span>
     <span class="mono">PCB · Power electronics · Robotics · Teaching</span>
-    <span>Share: <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdjignesh02.github.io%2Ftalks.html" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdjignesh02.github.io%2Ftalks.html" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.linkedin.com/in/jigneshkumar-desai-7ab74045" target="_blank" rel="noopener">Follow on LinkedIn</a> · <a href="https://www.facebook.com/jigs.desai.7" target="_blank" rel="noopener">Follow on Facebook</a></span>
+    <span>Share: <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdjignesh02.github.io%2Ftalks.html" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdjignesh02.github.io%2Ftalks.html" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.linkedin.com/in/jigneshkumar-desai-7ab74045" target="_blank" rel="noopener">Follow on LinkedIn</a></span>
   </div>
 </footer>
+<a class="wa" href="https://wa.me/919427630486?text=Hello%2C%20I%20saw%20your%20website" target="_blank" rel="noopener">WhatsApp</a>
 
 <script>
-document.getElementById('yr').textContent = new Date().getFullYear();
-document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+const CATS={
+  grid:{label:"Power systems",c:"#c9ef63"},
+  ev:{label:"Electric vehicles",c:"#66b9c5"},
+  ai:{label:"AI & ML",c:"#9b8cf0"},
+  mach:{label:"Electric machines",c:"#f0b54a"}
+};
+const TALKS=[
+ {d:"30 Jul 2026",y:2026,cat:"grid",art:"grid",t:"Renewable integration issues and hybrid energy systems",v:"Department of Electrical Engineering, SKP University (online)",x:"Online expert session.",u:"urn:li:share:7488829070277836800"},
+ {d:"Jul 2026",y:2026,cat:"ai",art:"ai",t:"AI for sustainability, with hands-on",v:"International summer school programme (online)",x:"Online talk with a hands-on component.",u:"urn:li:share:7486310751561834498"},
+ {d:"Jun 2026",y:2026,cat:"grid",art:"grid2",t:"Recent technological advancements in smart and sustainable power systems",v:"Department of Electrical Engineering, Ganpat University",x:"Expert lecture in a five-day short-term training programme (STTP).",u:"urn:li:ugcPost:7472147237146554368"},
+ {d:"Feb 2026",y:2026,cat:"ev",art:"car",t:"Electric machines and design of electric and hybrid vehicles",v:"SPCE, SPU",x:"For B.Tech Electrical Engineering students and faculty: electric machines, EV and hybrid vehicle design, and sustainable transportation.",u:"urn:li:ugcPost:7432386910595121153"},
+ {d:"Jan 2026",y:2026,cat:"ai",art:"ml",t:"Machine learning algorithms and their MATLAB implementation",v:"Faculty development programme, PPI, Parul University",x:"Expert sessions for faculty.",u:"urn:li:share:7416097036883808256"},
+ {d:"2 Jul 2025",y:2025,cat:"mach",art:"motor",t:"Speed control of three-phase induction motors",v:"Sankalchand Patel University",x:"Derivation of the governing equations and the fundamental speed control techniques.",u:"urn:li:share:7358010071550771200"},
+ {d:"Mar 2025",y:2025,cat:"ev",art:"battery",t:"Advanced battery and thermal management in electric vehicles",v:"STTP, GIDC Degree Engineering College, Navsari",x:"Expert talk in a short-term training programme.",u:"urn:li:share:7303409458339049474"},
+ {d:"Sep 2024",y:2024,cat:"grid",art:"inverter",t:"Inverter-based resources: modelling, stability and grid impact",v:"STTP, SVNIT",x:"MATLAB modelling of grid-forming and grid-following technologies, grid impact and stability of two grid-forming systems.",u:"urn:li:ugcPost:7244377725954670593"},
+ {d:"Apr 2024",y:2024,cat:"ev",art:"motor2",t:"Selection of motors for electric vehicles",v:"",x:"Talk on motor selection for EVs.",u:"urn:li:share:7188086569168232449"},
+ {d:"Mar 2024",y:2024,cat:"ev",art:"car2",t:"Design and development of electric vehicles",v:"Government Polytechnic, Navsari",x:"For electrical engineering students.",u:"urn:li:ugcPost:7178368197849464833"}
+];
+
+/* ---- generative posters: one engineering motif per topic ---- */
+const P="#f4f2ea";
+function wave(y,amp,f,ph,w=640){let d=`M0 ${y}`;for(let x=0;x<=w;x+=6)d+=` L${x} ${(y+amp*Math.sin(x/w*Math.PI*2*f+ph)).toFixed(1)}`;return d}
+function art(k,c){
+  const s=[];const g=`<g stroke="${P}" stroke-opacity=".08">${Array.from({length:14},(_,i)=>`<path d="M${i*48} 0V336"/>`).join("")}${Array.from({length:8},(_,i)=>`<path d="M0 ${i*48}H640"/>`).join("")}</g>`;
+  s.push(g);
+  if(k==="grid"||k==="grid2"){
+    // three-phase waves + pylon
+    [0,2.09,4.19].forEach((p,i)=>s.push(`<path d="${wave(200,46,2.5,p)}" fill="none" stroke="${i?P:c}" stroke-opacity="${i?.35:1}" stroke-width="${i?2:3.5}"/>`));
+    const x=k==="grid"?470:150;
+    s.push(`<g fill="none" stroke="${P}" stroke-width="3" stroke-linejoin="round"><path d="M${x-40} 330 L${x} 70 L${x+40} 330 M${x-58} 120H${x+58} M${x-44} 170H${x+44} M${x-28} 230 L${x+28} 280 M${x+28} 230 L${x-28} 280"/></g>`);
+    if(k==="grid") s.push(`<circle cx="120" cy="96" r="34" fill="${c}"/>`+Array.from({length:12},(_,i)=>{const a=i*Math.PI/6;return `<path d="M${120+46*Math.cos(a)} ${96+46*Math.sin(a)}L${120+60*Math.cos(a)} ${96+60*Math.sin(a)}" stroke="${c}" stroke-width="4" stroke-linecap="round"/>`}).join(""));
+    else s.push(`<g stroke="${c}" stroke-width="5" stroke-linecap="round" fill="none"><path d="M500 330V130"/><path d="M500 130l-6-70M500 130l64 30M500 130l-58 42" /></g><circle cx="500" cy="130" r="9" fill="${c}"/>`);
+  } else if(k==="ai"||k==="ml"){
+    const L=k==="ai"?[3,5,5,2]:[4,6,3];const xs=L.map((_,i)=>110+i*(420/(L.length-1)));
+    const pts=L.map((n,i)=>Array.from({length:n},(_,j)=>[xs[i],168+(j-(n-1)/2)*52]));
+    for(let i=0;i<pts.length-1;i++)pts[i].forEach(a=>pts[i+1].forEach(b=>s.push(`<path d="M${a[0]} ${a[1]}L${b[0]} ${b[1]}" stroke="${P}" stroke-opacity=".22"/>`)));
+    pts.flat().forEach((p,i)=>s.push(`<circle cx="${p[0]}" cy="${p[1]}" r="${i%4?10:13}" fill="${i%4?P:c}" stroke="${c}" stroke-width="3"/>`));
+    if(k==="ml") s.push(`<text x="560" y="300" font-family="JetBrains Mono,monospace" font-size="22" fill="${c}" text-anchor="end">&gt;&gt; fitcsvm(X,y)</text>`);
+    else s.push(`<path d="M560 60c-40 0-60 40-30 70 20-30 40-40 30-70z" fill="${c}"/>`);
+  } else if(k==="car"||k==="car2"){
+    s.push(`<path d="${wave(70,10,6,0)}" fill="none" stroke="${c}" stroke-opacity=".5" stroke-width="2"/>`);
+    s.push(`<g fill="none" stroke="${P}" stroke-width="4" stroke-linejoin="round"><path d="M90 250 L120 190 Q140 150 190 145 L330 140 Q380 140 420 180 L470 190 Q540 198 550 250 Z"/><path d="M190 150 L200 190 H310 L320 145 M330 145 L345 190 H405"/></g>`);
+    s.push(`<circle cx="190" cy="255" r="34" fill="${c}" stroke="${P}" stroke-width="4"/><circle cx="450" cy="255" r="34" fill="${c}" stroke="${P}" stroke-width="4"/><circle cx="190" cy="255" r="10" fill="#14221d"/><circle cx="450" cy="255" r="10" fill="#14221d"/>`);
+    s.push(`<path d="M300 205 l-14 24h12l-8 20 22-28h-12l10-16z" fill="${c}"/>`);
+    if(k==="car2") s.push(`<g stroke="${c}" stroke-width="2" stroke-dasharray="6 6" fill="none"><path d="M60 300H600"/><path d="M90 110H230"/></g><text x="92" y="100" font-family="JetBrains Mono,monospace" font-size="14" fill="${c}">L = 4.2 m</text>`);
+  } else if(k==="motor"||k==="motor2"){
+    const cx=k==="motor"?320:200,cy=168;
+    for(let i=0;i<24;i++){const a=i*Math.PI/12;s.push(`<rect x="-6" y="-112" width="12" height="26" rx="2" fill="${P}" fill-opacity=".85" transform="translate(${cx} ${cy}) rotate(${a*180/Math.PI})"/>`)}
+    s.push(`<circle cx="${cx}" cy="${cy}" r="120" fill="none" stroke="${P}" stroke-width="3"/><circle cx="${cx}" cy="${cy}" r="76" fill="${c}"/>`);
+    for(let i=0;i<8;i++){s.push(`<path d="M${cx} ${cy}L${cx+70*Math.cos(i*Math.PI/4)} ${cy+70*Math.sin(i*Math.PI/4)}" stroke="#14221d" stroke-width="3"/>`)}
+    s.push(`<circle cx="${cx}" cy="${cy}" r="14" fill="#14221d" stroke="${P}" stroke-width="3"/>`);
+    if(k==="motor") s.push(`<path d="M480 60 A 140 140 0 0 1 480 280" fill="none" stroke="${c}" stroke-width="3" marker-end="url(#a)"/><text x="520" y="175" font-family="JetBrains Mono,monospace" font-size="26" fill="${c}">ω</text>`);
+    else { // torque-speed curve
+      s.push(`<g fill="none" stroke="${P}" stroke-width="2"><path d="M370 290H600M370 290V60"/></g><path d="M370 110 H460 Q520 120 600 270" fill="none" stroke="${c}" stroke-width="4"/><text x="380" y="80" font-family="JetBrains Mono,monospace" font-size="14" fill="${P}">T</text><text x="585" y="312" font-family="JetBrains Mono,monospace" font-size="14" fill="${P}">n</text>`);
+    }
+  } else if(k==="battery"){
+    for(let i=0;i<5;i++){const x=80+i*100,lvl=[1,.85,.7,.9,.55][i];
+      s.push(`<rect x="${x}" y="70" width="70" height="200" rx="10" fill="none" stroke="${P}" stroke-width="3"/><rect x="${x+25}" y="56" width="20" height="14" rx="3" fill="${P}"/><rect x="${x+8}" y="${78+184*(1-lvl)}" width="54" height="${184*lvl}" rx="5" fill="${c}" fill-opacity="${.55+lvl*.45}"/>`)}
+    s.push(`<path d="${wave(300,8,8,0)}" fill="none" stroke="#e66c55" stroke-width="3"/><text x="560" y="40" font-family="JetBrains Mono,monospace" font-size="16" fill="#e66c55" text-anchor="end">T_cell 34°C</text>`);
+  } else if(k==="inverter"){
+    let d="M0 230";let up=0;for(let x=0;x<640;x+=8){const duty=.5+.42*Math.sin(x/640*Math.PI*4);const h=up?160:300;d+=` L${x} ${h}`;up=(x/8)%2===0?(Math.random()<duty?1:0):up;d+=` L${x+8} ${h}`}
+    s.push(`<path d="${d}" fill="none" stroke="${P}" stroke-opacity=".28" stroke-width="2"/>`);
+    s.push(`<path d="${wave(230,70,2,0)}" fill="none" stroke="${c}" stroke-width="4"/>`);
+    s.push(`<g transform="translate(440 40)" stroke="${P}" stroke-width="3" fill="none"><rect width="150" height="96" rx="10"/><path d="M20 70 L130 26"/><path d="M24 34h30M90 70q10-16 20 0t20 0"/></g>`);
+  }
+  return `<svg viewBox="0 0 640 336" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="${c}"/></marker><radialGradient id="v"><stop offset=".55" stop-color="#14221d" stop-opacity="0"/><stop offset="1" stop-color="#14221d" stop-opacity=".7"/></radialGradient></defs>${s.join("")}<rect width="640" height="336" fill="url(#v)"/></svg>`;
+}
+
+/* ---- render ---- */
+const tl=document.getElementById("timeline");
+let lastY=null,html="";
+TALKS.forEach((k,i)=>{
+  const cat=CATS[k.cat];
+  if(k.y!==lastY){html+=`<div class="year" data-y="${k.y}"><b>${k.y}</b></div>`;lastY=k.y}
+  html+=`<article class="talk" data-cat="${k.cat}" data-y="${k.y}" style="--c:${cat.c}">
+    <div class="card">
+      <button class="poster" data-i="${i}" aria-label="Preview LinkedIn post: ${k.t}">
+        ${art(k.art,cat.c)}
+        <span class="no">TALK ${String(TALKS.length-i).padStart(2,"0")}</span>
+        <span class="cat">${cat.label}</span>
+        <span class="play">Preview post</span>
+      </button>
+      <div class="body">
+        <div class="meta"><span>${k.d}</span><span>${/online/i.test(k.v)?"Online":""}</span></div>
+        <h3>${k.t}</h3>
+        ${k.v?`<p class="venue">${k.v}</p>`:""}
+        <p class="desc">${k.x}</p>
+        <div class="actions"><button data-i="${i}">Preview</button><a href="https://www.linkedin.com/feed/update/${k.u}" target="_blank" rel="noopener">Open on LinkedIn ↗</a></div>
+      </div>
+    </div>
+  </article>`;
+});
+tl.innerHTML=html;
+
+/* filter chips */
+const chips=document.getElementById("chips");
+const counts={};TALKS.forEach(t=>counts[t.cat]=(counts[t.cat]||0)+1);
+chips.innerHTML=`<button class="chip-f" aria-pressed="true" data-f="all">All <span class="n">${TALKS.length}</span></button>`+
+  Object.entries(CATS).map(([k,v])=>`<button class="chip-f" aria-pressed="false" data-f="${k}" style="--c:${v.c}"><span class="dot"></span>${v.label} <span class="n">${counts[k]||0}</span></button>`).join("");
+chips.addEventListener("click",e=>{
+  const b=e.target.closest(".chip-f");if(!b)return;
+  chips.querySelectorAll(".chip-f").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  const f=b.dataset.f;
+  document.querySelectorAll(".talk").forEach(t=>t.classList.toggle("hide",f!=="all"&&t.dataset.cat!==f));
+  document.querySelectorAll(".year").forEach(y=>{y.style.display=[...document.querySelectorAll(`.talk[data-y="${y.dataset.y}"]:not(.hide)`)].length?"":"none"});
+});
+
+/* ticker */
+const venues=[...new Set(TALKS.map(t=>t.v).filter(Boolean).map(v=>v.replace(/\s*\(online\)/,"")))];
+const tk=venues.map(v=>`<span>${v}</span><i>✦</i>`).join("");
+document.getElementById("tick").innerHTML=tk+tk;
+
+/* modal: load LinkedIn embed only on demand */
+const modal=document.getElementById("modal"),ifr=document.getElementById("m-iframe");
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-i]");if(!b)return;
+  const k=TALKS[+b.dataset.i];
+  document.getElementById("m-title").textContent=k.t;
+  document.getElementById("m-link").href="https://www.linkedin.com/feed/update/"+k.u;
+  ifr.src="https://www.linkedin.com/embed/feed/update/"+k.u;
+  modal.showModal();
+});
+modal.addEventListener("close",()=>ifr.src="about:blank");
+modal.addEventListener("click",e=>{if(e.target===modal)modal.close()});
+
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll(".talk").forEach(t=>io.observe(t));
+
+/* counters */
+document.querySelectorAll("[data-count]").forEach(el=>{const n=+el.dataset.count;let i=0;const s=setInterval(()=>{el.textContent=++i;if(i>=n)clearInterval(s)},900/n)});
+
+/* oscilloscope hero */
+(function(){
+  const cv=document.getElementById("scope"),ctx=cv.getContext("2d");let W,H,t=0;
+  const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function size(){const r=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*r;cv.height=H*r;ctx.setTransform(r,0,0,r,0,0)}
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    [["rgba(201,239,99,.9)",0,2.4],["rgba(102,185,197,.45)",2.094,1.4],["rgba(230,108,85,.45)",4.189,1.4]].forEach(([col,ph,lw])=>{
+      ctx.beginPath();ctx.strokeStyle=col;ctx.lineWidth=lw;ctx.shadowColor=col;ctx.shadowBlur=lw>2?14:0;
+      for(let x=0;x<=W;x+=4){const y=H*.62+H*.16*Math.sin(x/W*Math.PI*5+ph-t)*(.6+.4*Math.sin(x/W*Math.PI));x?ctx.lineTo(x,y):ctx.moveTo(x,y)}
+      ctx.stroke();
+    });
+    ctx.shadowBlur=0;t+=.018;if(!still)requestAnimationFrame(draw);
+  }
+  size();addEventListener("resize",size);draw();
+})();
+
+document.getElementById("yr").textContent=new Date().getFullYear();
+document.querySelectorAll("#menu a").forEach(a=>a.addEventListener("click",()=>document.getElementById("menu").classList.remove("open")));
 </script>
 <script src="chat.js" defer></script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script>
 <script defer src="/_vercel/insights/script.js"></script>
-<a class="wa" href="https://wa.me/919427630486?text=Hello%2C%20I%20saw%20your%20website" target="_blank" rel="noopener">WhatsApp</a>
-<script src="pro.js" defer></script>
 </body>
 </html>
