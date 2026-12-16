@@ -1,17 +1,10 @@
 {
  "services": {
-  "src": "images/open/00.jpg",
-  "title": "Samung Galaxy S III Mini Board Codename Closeup (freddy2001).jpg",
-  "by": "Freddy2001",
-  "license": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Samung_Galaxy_S_III_Mini_Board_Codename_Closeup_(freddy2001).jpg"
- },
- "process": {
-  "src": "images/open/01.jpg",
-  "title": "Reflow oven.jpg",
-  "by": "Nelatan",
-  "license": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Reflow_oven.jpg"
+  "src": "images/open/home-services.jpg",
+  "title": "Hameg Oscilloscope HMO3004 Series.jpg",
+  "by": "Ordercrazy",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Hameg_Oscilloscope_HMO3004_Series.jpg"
  },
  "research": {
   "src": "images/open/02.jpg",
@@ -21,18 +14,18 @@
   "url": "https://commons.wikimedia.org/wiki/File:DSC04737_APG_Leoben_Substation,_Leoben-Donawitz,_2026-04.jpg"
  },
  "teaching": {
-  "src": "images/open/11.jpg",
-  "title": "Arduino & breadboard, mounted.jpg",
-  "by": "TreyDanger",
-  "license": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Arduino_%26_breadboard,_mounted.jpg"
+  "src": "images/open/home-teaching.jpg",
+  "title": "Students at Wikidata Workshop, St. Joseph's College of Engineering and Technology, Palai.jpg",
+  "by": "Ambadyanands",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Students_at_Wikidata_Workshop,_St._Joseph%27s_College_of_Engineering_and_Technology,_Palai.jpg"
  },
  "experience": {
-  "src": "images/open/05.jpg",
-  "title": "Ohio University Lecture Hall.jpg",
-  "by": "Garden Sprite",
-  "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Ohio_University_Lecture_Hall.jpg"
+  "src": "images/open/home-experience.jpg",
+  "title": "Main Reading Room of the New Bulgarian University Library - January 22, 2013.jpg",
+  "by": "НБУ фото",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Main_Reading_Room_of_the_New_Bulgarian_University_Library_-_January_22,_2013.jpg"
  },
  "blog.html": {
   "src": "images/open/09.jpg",
@@ -91,11 +84,11 @@
   "url": "https://commons.wikimedia.org/wiki/File:Curiosity_-_Robot_Geologist_and_Chemist_in_One!.jpg"
  },
  "publications": {
-  "src": "images/open/05.jpg",
-  "title": "Ohio University Lecture Hall.jpg",
-  "by": "Garden Sprite",
-  "license": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Ohio_University_Lecture_Hall.jpg"
+  "src": "images/open/home-publications.jpg",
+  "title": "Suzzallo Reading Room University of Washington restoration Seattle Washington 2026.jpg",
+  "by": "Guywelch2000",
+  "license": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Suzzallo_Reading_Room_University_of_Washington_restoration_Seattle_Washington_2026.jpg"
  },
  "awards": {
   "src": "images/open/09.jpg",
