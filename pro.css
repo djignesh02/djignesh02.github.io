@@ -279,6 +279,7 @@ nav ul a[aria-current]::after { right: 0; }
 .roles span::before { display: none; }
 .roles span:nth-child(n) { border-color: var(--line); }
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.hero .cta { max-width: 710px; }
 .btn {
   min-height: 54px;
   display: inline-flex;
@@ -583,6 +584,41 @@ summary { cursor: pointer; padding: 12px 0; font-size: 18px; font-weight: 800; }
 .contact .card { background: #242721; border-color: rgba(255,255,255,.14); }
 .contact .card p { color: #c5c8bf; }
 
+/* Keep the service cards readable even where legacy inline styles remain. */
+body section .svc {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--ink);
+}
+body section .svc img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  aspect-ratio: auto;
+  object-fit: cover;
+}
+body section .svc div { padding: 22px; }
+body section .svc h3 { color: var(--ink); font-size: 19px; line-height: 1.25; }
+body section .svc p,
+body section .svc .cr { color: var(--muted); }
+body section .svc .paid {
+  display: inline-block;
+  margin-right: 10px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--lime);
+  color: var(--ink);
+  padding: 5px 11px;
+  font-size: 12px;
+  font-weight: 800;
+}
+body section .svc a {
+  color: #126d68;
+  border-bottom: 1px solid currentColor;
+  font-weight: 800;
+}
+
 footer {
   order: 10;
   padding: 64px 0 38px;
@@ -718,6 +754,7 @@ dialog.zoom::backdrop { background: rgba(23,25,21,.92); }
   .hero h2.hero-title, .hero h1 { font-size: 48px; }
   .hero .lead { margin-bottom: 24px; }
   .hero .headshot { height: 390px; border-radius: 42% 42% 4px 4px; }
+  .hero .cta { max-width: 100%; }
   .cta { align-items: flex-start; flex-direction: column; }
   .btn { min-height: 50px; }
   .stats { grid-template-columns: repeat(2, 1fr); }
