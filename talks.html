@@ -95,7 +95,10 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;heig
 .card{background:var(--card);border:1.5px solid var(--ink);border-radius:16px;overflow:hidden;box-shadow:6px 6px 0 var(--ink);transition:transform .25s,box-shadow .25s}
 .card:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--c)}
 .poster{position:relative;aspect-ratio:16/8.4;background:var(--ink);overflow:hidden;cursor:pointer;display:block;width:100%;border:0;padding:0;text-align:left}
-.poster svg{position:absolute;inset:0;width:100%;height:100%}
+.poster svg,.poster .ph{position:absolute;inset:0;width:100%;height:100%}
+.poster .ph{object-fit:cover;transition:transform .5s}.card:hover .poster .ph{transform:scale(1.04)}
+.poster::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,34,29,.55),transparent 35%,transparent 60%,rgba(20,34,29,.6))}
+.poster .no,.poster .cat,.poster .play{z-index:1}
 .poster .no{position:absolute;left:16px;top:14px;font:500 12px var(--f-m);color:var(--c);letter-spacing:.1em}
 .poster .cat{position:absolute;right:14px;top:12px;font:600 11px var(--f-m);text-transform:uppercase;letter-spacing:.1em;background:var(--c);color:var(--ink);padding:3px 9px;border-radius:99px}
 .poster .play{position:absolute;left:16px;bottom:14px;display:inline-flex;align-items:center;gap:8px;background:var(--paper);color:var(--ink);font:600 13px var(--f-b);padding:7px 14px 7px 10px;border-radius:99px;transition:transform .2s}
@@ -131,11 +134,7 @@ dialog::backdrop{background:rgba(20,34,29,.7);backdrop-filter:blur(4px)}
 .m-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line)}
 .m-head b{font:700 15px/1.2 var(--f-d)}
 .m-close{border:0;background:var(--ink);color:var(--paper);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:16px;flex:none}
-.m-frame{position:relative;height:min(640px,calc(100vh - 170px));background:#f3f2ef}
-.m-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.m-load{position:absolute;inset:0;display:grid;place-items:center;font:500 13px var(--f-m);color:var(--muted)}
-.m-foot{padding:12px 16px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.m-foot a{font-weight:700;color:var(--ink)}
+.m-frame{max-height:calc(100vh - 120px);overflow-y:auto;background:#f3f2ef;padding:12px}
 
 footer{background:var(--ink);color:rgba(244,242,234,.7);font-size:13px;padding:26px 0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
@@ -180,7 +179,7 @@ footer a{color:var(--lime);text-decoration:none}
     <div>
       <span class="eyebrow">Invited speaker · live signal</span>
       <h1>Expert<br><em>talks.</em></h1>
-      <p class="lead">Sessions at IITs, SVNIT, government engineering colleges and private universities on power systems, electric vehicles, inverter-based resources and protection. Tap any poster to see the original LinkedIn post.</p>
+      <p class="lead">Sessions at IITs, SVNIT, government engineering colleges and private universities on power systems, electric vehicles, inverter-based resources and protection. Tap any photo to read the original LinkedIn post.</p>
       <a class="cta" href="enquiry.html">Invite me to speak <span>→</span></a>
     </div>
     <div class="readouts" aria-label="Talk statistics">
@@ -214,8 +213,7 @@ footer a{color:var(--lime);text-decoration:none}
 
 <dialog id="modal" aria-labelledby="m-title">
   <div class="m-head"><b id="m-title"></b><button class="m-close" aria-label="Close" onclick="modal.close()">✕</button></div>
-  <div class="m-frame"><div class="m-load">Loading LinkedIn post…</div><iframe id="m-iframe" title="LinkedIn post" allowfullscreen></iframe></div>
-  <div class="m-foot"><span>Blank? Your browser may block LinkedIn embeds.</span><a id="m-link" target="_blank" rel="noopener">Open on LinkedIn ↗</a></div>
+  <div class="m-frame" id="m-body"></div>
 </dialog>
 
 <footer>
@@ -227,6 +225,7 @@ footer a{color:var(--lime);text-decoration:none}
 </footer>
 <a class="wa" href="https://wa.me/919427630486?text=Hello%2C%20I%20saw%20your%20website" target="_blank" rel="noopener">WhatsApp</a>
 
+<script src="li-posts.js"></script>
 <script>
 const CATS={
   grid:{label:"Power systems",c:"#c9ef63"},
@@ -247,14 +246,13 @@ const TALKS=[
  {d:"Mar 2024",y:2024,cat:"ev",art:"car2",t:"Design and development of electric vehicles",v:"Government Polytechnic, Navsari",x:"For electrical engineering students.",u:"urn:li:ugcPost:7178368197849464833"}
 ];
 
-/* ---- generative posters: one engineering motif per topic ---- */
+/* ---- generative posters: one engineering motif per topic (shown if a photo can't load) ---- */
 const P="#f4f2ea";
 function wave(y,amp,f,ph,w=640){let d=`M0 ${y}`;for(let x=0;x<=w;x+=6)d+=` L${x} ${(y+amp*Math.sin(x/w*Math.PI*2*f+ph)).toFixed(1)}`;return d}
 function art(k,c){
   const s=[];const g=`<g stroke="${P}" stroke-opacity=".08">${Array.from({length:14},(_,i)=>`<path d="M${i*48} 0V336"/>`).join("")}${Array.from({length:8},(_,i)=>`<path d="M0 ${i*48}H640"/>`).join("")}</g>`;
   s.push(g);
   if(k==="grid"||k==="grid2"){
-    // three-phase waves + pylon
     [0,2.09,4.19].forEach((p,i)=>s.push(`<path d="${wave(200,46,2.5,p)}" fill="none" stroke="${i?P:c}" stroke-opacity="${i?.35:1}" stroke-width="${i?2:3.5}"/>`));
     const x=k==="grid"?470:150;
     s.push(`<g fill="none" stroke="${P}" stroke-width="3" stroke-linejoin="round"><path d="M${x-40} 330 L${x} 70 L${x+40} 330 M${x-58} 120H${x+58} M${x-44} 170H${x+44} M${x-28} 230 L${x+28} 280 M${x+28} 230 L${x-28} 280"/></g>`);
@@ -280,7 +278,7 @@ function art(k,c){
     for(let i=0;i<8;i++){s.push(`<path d="M${cx} ${cy}L${cx+70*Math.cos(i*Math.PI/4)} ${cy+70*Math.sin(i*Math.PI/4)}" stroke="#14221d" stroke-width="3"/>`)}
     s.push(`<circle cx="${cx}" cy="${cy}" r="14" fill="#14221d" stroke="${P}" stroke-width="3"/>`);
     if(k==="motor") s.push(`<path d="M480 60 A 140 140 0 0 1 480 280" fill="none" stroke="${c}" stroke-width="3" marker-end="url(#a)"/><text x="520" y="175" font-family="JetBrains Mono,monospace" font-size="26" fill="${c}">ω</text>`);
-    else { // torque-speed curve
+    else {
       s.push(`<g fill="none" stroke="${P}" stroke-width="2"><path d="M370 290H600M370 290V60"/></g><path d="M370 110 H460 Q520 120 600 270" fill="none" stroke="${c}" stroke-width="4"/><text x="380" y="80" font-family="JetBrains Mono,monospace" font-size="14" fill="${P}">T</text><text x="585" y="312" font-family="JetBrains Mono,monospace" font-size="14" fill="${P}">n</text>`);
     }
   } else if(k==="battery"){
@@ -301,21 +299,23 @@ const tl=document.getElementById("timeline");
 let lastY=null,html="";
 TALKS.forEach((k,i)=>{
   const cat=CATS[k.cat];
+  const post=(window.LI_POSTS||{})[k.u]||{imgs:[]};
   if(k.y!==lastY){html+=`<div class="year" data-y="${k.y}"><b>${k.y}</b></div>`;lastY=k.y}
   html+=`<article class="talk" data-cat="${k.cat}" data-y="${k.y}" style="--c:${cat.c}">
     <div class="card">
-      <button class="poster" data-i="${i}" aria-label="Preview LinkedIn post: ${k.t}">
+      <button class="poster" data-i="${i}" aria-label="View LinkedIn post: ${k.t}">
         ${art(k.art,cat.c)}
+        ${post.imgs[0]?`<img class="ph" src="${post.imgs[0]}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}
         <span class="no">TALK ${String(TALKS.length-i).padStart(2,"0")}</span>
         <span class="cat">${cat.label}</span>
-        <span class="play">Preview post</span>
+        <span class="play">View post${post.imgs.length>1?" · "+post.imgs.length+" photos":""}</span>
       </button>
       <div class="body">
         <div class="meta"><span>${k.d}</span><span>${/online/i.test(k.v)?"Online":""}</span></div>
         <h3>${k.t}</h3>
         ${k.v?`<p class="venue">${k.v}</p>`:""}
         <p class="desc">${k.x}</p>
-        <div class="actions"><button data-i="${i}">Preview</button><a href="https://www.linkedin.com/feed/update/${k.u}" target="_blank" rel="noopener">Open on LinkedIn ↗</a></div>
+        <div class="actions"><button data-i="${i}">View post</button><a href="https://www.linkedin.com/feed/update/${k.u}" target="_blank" rel="noopener">Open on LinkedIn ↗</a></div>
       </div>
     </div>
   </article>`;
@@ -340,17 +340,16 @@ const venues=[...new Set(TALKS.map(t=>t.v).filter(Boolean).map(v=>v.replace(/\s*
 const tk=venues.map(v=>`<span>${v}</span><i>✦</i>`).join("");
 document.getElementById("tick").innerHTML=tk+tk;
 
-/* modal: load LinkedIn embed only on demand */
-const modal=document.getElementById("modal"),ifr=document.getElementById("m-iframe");
+/* modal: LinkedIn post rendered natively (no iframe) */
+const modal=document.getElementById("modal"),mb=document.getElementById("m-body");
 document.addEventListener("click",e=>{
   const b=e.target.closest("[data-i]");if(!b)return;
   const k=TALKS[+b.dataset.i];
   document.getElementById("m-title").textContent=k.t;
-  document.getElementById("m-link").href="https://www.linkedin.com/feed/update/"+k.u;
-  ifr.src="https://www.linkedin.com/embed/feed/update/"+k.u;
+  mb.innerHTML=window.LI?LI.html(k.u):`<p><a href="https://www.linkedin.com/feed/update/${k.u}" target="_blank" rel="noopener">Open on LinkedIn ↗</a></p>`;
+  if(window.LI)LI.wire(mb);mb.scrollTop=0;
   modal.showModal();
 });
-modal.addEventListener("close",()=>ifr.src="about:blank");
 modal.addEventListener("click",e=>{if(e.target===modal)modal.close()});
 
 /* reveal on scroll */
