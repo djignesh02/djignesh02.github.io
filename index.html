@@ -27,6 +27,7 @@
     <a class="brand" href="#top"><span class="chip mono">JD</span>Dr. J. P. Desai</a>
     <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">Menu</button>
     <ul id="menu">
+      <li><a href="#support">Research support</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#research">Research</a></li>
       <li><a href="#teaching">Teaching</a></li>
@@ -69,6 +70,8 @@
     </div>
     <div class="cta">
       <a class="btn primary" href="mailto:jpd.fetr@gmail.com?subject=Project%20enquiry">Discuss a project</a>
+      <a class="btn ghost" href="#support">See research services</a>
+      <a class="btn ghost" href="#pay">Pay with Google Pay</a>
       <a class="btn ghost" href="cv.html">View / download CV</a>
     </div>
 
@@ -82,6 +85,55 @@
     </div>
   </div>
 </header>
+
+<style>
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:28px}
+.svc{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.svc img{display:block;width:100%;height:auto;aspect-ratio:5/3;object-fit:cover}
+.svc div{padding:18px}
+.svc p{color:var(--muted);margin:8px 0 14px}
+.paid{color:var(--green);border:1px solid var(--green);border-radius:6px;padding:2px 8px;margin-right:14px;font-size:.85rem;white-space:nowrap}
+.svc .cr{display:block;margin-top:12px;color:var(--muted);font-size:.75rem}
+.pay{margin-top:28px}.pay ol{margin:10px 0 16px 20px}.pay .num{font-size:1.5rem;margin-right:14px}
+</style>
+<section id="support">
+  <div class="wrap">
+    <h2>Research and development support</h2>
+    <p class="lead">Paid services, quoted according to scope. Academic support is guidance and editing that follows your university’s and journal’s rules.</p>
+    <div class="svc-grid">
+    <article class="svc">
+      <img src="images/open/svc-publication.jpg" alt="Photo for Research publication support" width="400" height="240" loading="lazy">
+      <div><h3>Research publication support</h3><p>Journal selection, manuscript editing, formatting, figures and help replying to reviewers. Acceptance is decided by the journal.</p><span class="paid">Paid service</span>
+      <a href="https://wa.me/919427630486?text=Hello%2C%20I%20want%20a%20quote%20for%20Research%20publication%20support" target="_blank" rel="noopener">Ask for a quote</a><small class="cr">Photo: <a href="https://commons.wikimedia.org/wiki/File:Vitoria-University-Library-food-science-journals-4489.jpg" target="_blank" rel="noopener">Vmenkov, CC BY-SA 3.0</a> (cropped)</small></div>
+    </article>
+    <article class="svc">
+      <img src="images/open/svc-ai.jpg" alt="Photo for AI solution support" width="400" height="240" loading="lazy">
+      <div><h3>AI solution support</h3><p>Machine-learning models, data analysis, computer vision and automation for research and engineering problems.</p><span class="paid">Paid service</span>
+      <a href="https://wa.me/919427630486?text=Hello%2C%20I%20want%20a%20quote%20for%20AI%20solution%20support" target="_blank" rel="noopener">Ask for a quote</a><small class="cr">Photo: <a href="https://commons.wikimedia.org/wiki/File:Artificial_Neural_Network_with_Chip.jpg" target="_blank" rel="noopener">mikemacmarketing / photo on flickr, CC BY 2.0</a> (cropped)</small></div>
+    </article>
+    <article class="svc">
+      <img src="images/open/svc-thesis.jpg" alt="Photo for Thesis writing support" width="400" height="240" loading="lazy">
+      <div><h3>Thesis writing support</h3><p>Guidance on structure and method, feedback on your drafts, language editing and formatting. You remain the author.</p><span class="paid">Paid service</span>
+      <a href="https://wa.me/919427630486?text=Hello%2C%20I%20want%20a%20quote%20for%20Thesis%20writing%20support" target="_blank" rel="noopener">Ask for a quote</a><small class="cr">Photo: <a href="https://commons.wikimedia.org/wiki/File:Person_writing_in_a_notebook_while_sitting_at_a_desk.jpg" target="_blank" rel="noopener">Shixart1985, CC BY 2.0</a> (cropped)</small></div>
+    </article>
+    <article class="svc">
+      <img src="images/open/svc-phd.jpg" alt="Photo for PhD project completion support" width="400" height="240" loading="lazy">
+      <div><h3>PhD project completion support</h3><p>Mentoring on your simulations, experiments, hardware prototype, result analysis and viva preparation.</p><span class="paid">Paid service</span>
+      <a href="https://wa.me/919427630486?text=Hello%2C%20I%20want%20a%20quote%20for%20PhD%20project%20completion%20support" target="_blank" rel="noopener">Ask for a quote</a><small class="cr">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dr_Emily_Heckman,_Principal_Electronics_Engineer_from_the_Sensors_Directorate_of_the_Air_Force_Research_Laboratory,_leads_a_team_of_engineers_and_scientists_in_the_development_of_new_products_for_the_warfighter_(8215688).jpg" target="_blank" rel="noopener">U.S. Air Force AFRL by Keith C Lewis, Public domain</a> (cropped)</small></div>
+    </article>
+    <article class="svc">
+      <img src="images/open/svc-hardware.jpg" alt="Photo for Hardware development support" width="400" height="240" loading="lazy">
+      <div><h3>Hardware development support</h3><p>Circuit design, PCB layout, embedded firmware, power electronics prototyping and testing.</p><span class="paid">Paid service</span>
+      <a href="https://wa.me/919427630486?text=Hello%2C%20I%20want%20a%20quote%20for%20Hardware%20development%20support" target="_blank" rel="noopener">Ask for a quote</a><small class="cr">Photo: <a href="https://commons.wikimedia.org/wiki/File:8_%C5%9Al%C4%85ski_Festiwal_Nauki,_MCK,_Katowice,,_09.12.2024,_1234.jpg" target="_blank" rel="noopener">Krzysztof Popławski, CC BY-SA 4.0</a> (cropped)</small></div>
+    </article>
+    </div>
+    <article class="card pay" id="pay">
+      <h3>Pay with Google Pay</h3>
+      <ol><li>Ask for a quote and agree on the work and fee.</li><li>In Google Pay, pay the agreed amount to the number below. Check that the name shown is correct before paying.</li><li>Send the payment screenshot on WhatsApp.</li></ol>
+      <p><b class="num mono">+91 94276 30486</b><button type="button" class="btn ghost" onclick="navigator.clipboard.writeText('9427630486').then(()=>this.textContent='Number copied')">Copy number</button></p>
+    </article>
+  </div>
+</section>
 
 <section id="services">
   <div class="wrap">
