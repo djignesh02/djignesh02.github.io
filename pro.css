@@ -18,3 +18,4 @@ h1{background:linear-gradient(100deg,var(--text) 55%,var(--copper2));-webkit-bac
 main section{padding:32px 0}main h2{margin-bottom:20px}.post{margin-bottom:20px}.post h3{margin-top:18px}.by{font-size:.85rem;color:var(--muted)}
 .scope{margin-top:32px;border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:16px}.scope canvas{display:block;width:100%;height:140px}.scope input{width:100%;accent-color:var(--copper)}
 @media (prefers-reduced-motion:reduce){.card{transition:none}}
+.photo{margin:0 0 28px}header .photo{margin:24px 0 0}.photo img{display:block;width:100%;height:clamp(180px,30vw,320px);object-fit:cover;border-radius:12px}.photo figcaption{font-size:.72rem;margin-top:6px;opacity:.75}

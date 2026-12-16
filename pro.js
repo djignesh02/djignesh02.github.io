@@ -29,3 +29,19 @@
   }
   r.oninput=function(){if(still)draw()};draw();
 })();
+fetch('data/images.json').then(function(r){return r.json()}).then(function(d){
+  var page=location.pathname.split('/').pop()||'index.html';
+  function add(host,v,after){
+    if(!host||!v)return;
+    var f=document.createElement('figure');f.className='photo';
+    var i=document.createElement('img');i.src=v.src;i.alt='Illustrative photo: '+v.title.replace(/\.\w+$/,'');i.loading='lazy';
+    var c=document.createElement('figcaption'),a=document.createElement('a');a.href=v.url;a.textContent='Illustrative photo by '+v.by+', '+v.license+', Wikimedia Commons (cropped)';
+    c.appendChild(a);f.append(i,c);after?after.after(f):host.appendChild(f);
+  }
+  if(page==='index.html')['services','process','research','teaching','publications','experience','awards'].forEach(function(id){
+    var s=document.getElementById(id),h=s&&s.querySelector('h2');if(h)add(h.parentNode,d[id],h)});
+  else{
+    add(document.querySelector('header .wrap'),d[page]);
+    document.querySelectorAll('main h2').forEach(function(h){add(h.parentNode,d[h.textContent],h)});
+  }
+}).catch(function(){});

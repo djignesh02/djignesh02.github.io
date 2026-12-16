@@ -21,11 +21,11 @@
   "url": "https://commons.wikimedia.org/wiki/File:DSC04737_APG_Leoben_Substation,_Leoben-Donawitz,_2026-04.jpg"
  },
  "teaching": {
-  "src": "images/open/03.jpg",
-  "title": "Electronics Lab of SRMS Engineering College Lucknow.jpg",
-  "by": "Anant 69",
-  "license": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Electronics_Lab_of_SRMS_Engineering_College_Lucknow.jpg"
+  "src": "images/open/11.jpg",
+  "title": "Arduino & breadboard, mounted.jpg",
+  "by": "TreyDanger",
+  "license": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Arduino_%26_breadboard,_mounted.jpg"
  },
  "experience": {
   "src": "images/open/05.jpg",
@@ -68,5 +68,47 @@
   "by": "NASA/JPL-Caltech",
   "license": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:Curiosity_-_Robot_Geologist_and_Chemist_in_One!.jpg"
+ },
+ "products.html": {
+  "src": "images/open/00.jpg",
+  "title": "Samung Galaxy S III Mini Board Codename Closeup (freddy2001).jpg",
+  "by": "Freddy2001",
+  "license": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Samung_Galaxy_S_III_Mini_Board_Codename_Closeup_(freddy2001).jpg"
+ },
+ "work.html": {
+  "src": "images/open/14.jpg",
+  "title": "Electronics workbench.jpg",
+  "by": "James Bastow",
+  "license": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Electronics_workbench.jpg"
+ },
+ "videos.html": {
+  "src": "images/open/b06.jpg",
+  "title": "Curiosity - Robot Geologist and Chemist in One!.jpg",
+  "by": "NASA/JPL-Caltech",
+  "license": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Curiosity_-_Robot_Geologist_and_Chemist_in_One!.jpg"
+ },
+ "publications": {
+  "src": "images/open/05.jpg",
+  "title": "Ohio University Lecture Hall.jpg",
+  "by": "Garden Sprite",
+  "license": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ohio_University_Lecture_Hall.jpg"
+ },
+ "awards": {
+  "src": "images/open/09.jpg",
+  "title": "Solar park inverter and mounts.jpg",
+  "by": "Lauri Veerde",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Solar_park_inverter_and_mounts.jpg"
+ },
+ "gallery.html": {
+  "src": "images/open/02.jpg",
+  "title": "DSC04737 APG Leoben Substation, Leoben-Donawitz, 2026-04.jpg",
+  "by": "Aciarium",
+  "license": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:DSC04737_APG_Leoben_Substation,_Leoben-Donawitz,_2026-04.jpg"
  }
 }
