@@ -44,7 +44,7 @@
     return FALLBACK;
   }
 
-  var css = "#chat-root{position:fixed;right:18px;bottom:18px;z-index:9999;font-family:Inter,system-ui,sans-serif;font-size:14px}" +
+  var css = "#chat-root{position:fixed;right:16px;bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:9999;font-family:Inter,system-ui,sans-serif;font-size:14px}" +
     "#chat-btn{background:#e0a458;color:#1a1206;border:0;border-radius:999px;padding:12px 18px;font-weight:600;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.35)}" +
     "#chat-box{display:none;width:330px;max-width:calc(100vw - 36px);height:440px;max-height:70vh;background:#13231d;color:#e8efe9;border:1px solid #1f3a30;border-radius:14px;overflow:hidden;flex-direction:column;box-shadow:0 8px 30px rgba(0,0,0,.45);margin-bottom:10px}" +
     "#chat-root.open #chat-box{display:flex}" +

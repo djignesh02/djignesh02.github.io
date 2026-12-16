@@ -218,3 +218,20 @@ input,textarea{width:100%;padding:10px 12px;margin:4px 0 12px;border-radius:6px;
 .wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;background:#1fa855;color:#fff;font-weight:600;padding:11px 18px;border-radius:999px}
 footer{padding-bottom:80px}
 :focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+
+/* product cards */
+.products .card{display:flex;flex-direction:column}
+.products .shot{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;margin-bottom:16px}
+.products .cta{margin-top:auto}
+/* menu: collapse before the links start wrapping */
+@media (max-width:1150px){
+  nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:16px 24px;border-bottom:1px solid var(--line);max-height:calc(100vh - 64px);overflow-y:auto}
+  nav ul.open{display:flex}
+  .menu-btn{display:block}
+}
+@media (min-width:1151px){nav ul{gap:16px;white-space:nowrap}nav ul a{font-size:.86rem}}
+.brand{white-space:nowrap}
+.products .noimg{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;background:var(--bg2);border:1px solid var(--line);font:700 1.6rem "Space Grotesk",sans-serif;color:var(--copper2)}
+.noimg small{font:400 .95rem Inter,sans-serif;color:var(--muted);margin-top:8px}
+.brand{margin-right:20px}
+@media (min-width:1151px){nav ul{gap:13px}}
