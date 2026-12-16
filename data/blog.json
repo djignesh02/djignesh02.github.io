@@ -1,1 +1,25 @@
-[]
+[
+ {
+  "date": "16 Dec 2026",
+  "papers": [
+   {
+    "title": "Local AI Agents in Power Electronics Simulation: Deployment, Measurements and Costs",
+    "link": "http://arxiv.org/abs/2611.24880v1",
+    "authors": "Yuzhuo Li, Pasan Gunawardena, Yunwei Li",
+    "excerpt": "Agentic artificial intelligence (AI) is emerging in power electronics, where it drives the simulation loop that engineers used to close largely by hand. In this loop, a converter design, or a study of the network it connects to, is built, run, measured and revised until it satisfies its…"
+   },
+   {
+    "title": "Can STATCOM and UPS-Based Voltage Support Mitigate Fault-Induced Reductions in AI Data Center Grid Power Draw?",
+    "link": "http://arxiv.org/abs/2611.16569v1",
+    "authors": "Ziang Liu, Yimeng Liu, Francis Yunhe Hou",
+    "excerpt": "Artificial intelligence data centers (AIDCs) are rapidly increasing in number and capacity. These large electronic loads are interfaced through power electronic devices and can sharply reduce grid power intake during fault-induced voltage sags. Disturbances exceeding equipment ride-through…"
+   },
+   {
+    "title": "Circuit Theory-Informed AI for Condition Monitoring in Power Electronics",
+    "link": "http://arxiv.org/abs/2611.09141v1",
+    "authors": "Yubo Song, Pascal A. Schirmer, Subham Sahoo",
+    "excerpt": "Artificial intelligence for power electronics is evolving toward a deeper comprehension of system intrinsic behaviors and dynamics. As a novel integration of neural computation and electric circuits, spike-based neuromorphic computing offers promising potential in high energy efficiency and…"
+   }
+  ]
+ }
+]
