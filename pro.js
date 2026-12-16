@@ -69,3 +69,4 @@ fetch('data/images.json').then(function(r){return r.json()}).then(function(d){
     document.querySelectorAll('main h2').forEach(function(h){add(h.parentNode,d[h.textContent],h)});
   }
 }).catch(function(){});
+(function(){var p=location.pathname.split('/').pop()||'index.html';if(/enquiry|privacy/.test(p))return;var s=document.createElement('script');s.src='leads.js';s.defer=true;document.body.appendChild(s)})();
