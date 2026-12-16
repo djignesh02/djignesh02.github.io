@@ -134,3 +134,72 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .teaser span{color:var(--muted);font-size:.92rem}
 @media (max-width:900px){.videos{grid-template-columns:1fr 1fr}.vbox.big{grid-column:span 2}}
 @media (max-width:600px){.videos,.teasers{grid-template-columns:1fr}.vbox.big{grid-column:auto}}
+
+/* ===== Vibrant theme: three-phase colours (delete this block to revert) ===== */
+:root{
+  --bg:#110d2b; --bg2:#19133d; --panel:#211a4d; --line:#3b3278;
+  --text:#f6f4ff; --muted:#c3bdea;
+  --r:#ff5c7a; --y:#ffd23f; --b:#3db8ff; --g:#3ef0a8; --v:#b78bff;
+  --copper:#ffb02e; --copper2:#ffd77a; --green:var(--g);
+  --accent:var(--y);
+}
+nav{background:rgba(17,13,43,.88);border-bottom:0}
+nav::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--r),var(--y),var(--b))}
+nav ul a:hover{color:var(--y)}
+
+/* hero */
+.hero{background:
+  radial-gradient(60% 70% at 8% 0%,rgba(255,92,122,.38),transparent 70%),
+  radial-gradient(50% 65% at 95% 10%,rgba(61,184,255,.40),transparent 70%),
+  radial-gradient(55% 60% at 55% 105%,rgba(183,139,255,.34),transparent 70%)}
+.hero svg.traces{opacity:.6}
+.traces path{stroke:var(--y);stroke-dasharray:14 8;animation:current 1.6s linear infinite}
+.traces path:nth-child(3n+1){stroke:var(--r)}
+.traces path:nth-child(3n){stroke:var(--b)}
+.traces circle{stroke:var(--g);fill:var(--bg)}
+@keyframes current{to{stroke-dashoffset:-22}}
+.hero h1 span{color:var(--y)}
+.hero h1 span:nth-of-type(1){color:var(--r)}
+.hero h1 span:nth-of-type(3){color:var(--b)}
+.roles span:nth-child(1){border-color:var(--r)} .roles span:nth-child(1)::before{background:var(--r)}
+.roles span:nth-child(2){border-color:var(--y)} .roles span:nth-child(2)::before{background:var(--y)}
+.roles span:nth-child(3){border-color:var(--b)} .roles span:nth-child(3)::before{background:var(--b)}
+.roles span:nth-child(4){border-color:var(--g)}
+.btn.primary{background:linear-gradient(90deg,#ff7a8f,var(--y));color:#1d0b12}
+.btn.ghost{border:2px solid var(--b);color:#a9e0ff}
+
+/* stats */
+.stat:nth-child(6n+1){--accent:var(--r)} .stat:nth-child(6n+2){--accent:var(--y)}
+.stat:nth-child(6n+3){--accent:var(--g)} .stat:nth-child(6n+4){--accent:var(--b)}
+.stat:nth-child(6n+5){--accent:var(--v)} .stat:nth-child(6n){--accent:#ff9f45}
+.stat{border-top:4px solid var(--accent)}
+.stat b{color:var(--accent)}
+
+/* one accent per section */
+#services,#publications{--accent:var(--y)}
+#process,#experience{--accent:var(--b)}
+#research,#books,#contact{--accent:var(--r)}
+#teaching,#media{--accent:var(--g)}
+#students{--accent:var(--v)}
+section{border-top-color:color-mix(in srgb,var(--accent) 45%,transparent);
+  background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 13%,var(--bg)),var(--bg) 420px)}
+.kicker,.list .yr,.card .tag,.step::before{color:var(--accent)}
+.hero .kicker{color:var(--g)}
+h2::after{content:"";display:block;width:72px;height:5px;margin-top:10px;border-radius:3px;background:var(--accent)}
+.card{border-top:4px solid var(--accent);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.grid .card:nth-child(4n+1){--accent:var(--r)} .grid .card:nth-child(4n+2){--accent:var(--y)}
+.grid .card:nth-child(4n+3){--accent:var(--b)} .grid .card:nth-child(4n){--accent:var(--g)}
+.service .icon{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 20%,transparent)}
+.service .icon svg{stroke:var(--accent)}
+.step{border-left:4px solid var(--accent)}
+.step:nth-child(1){--accent:var(--r)} .step:nth-child(2){--accent:var(--y)}
+.step:nth-child(3){--accent:var(--b)} .step:nth-child(4){--accent:var(--g)}
+#experience .list li{border-bottom-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+#experience .grid>div+div{--accent:var(--v)}
+.badge{border-color:var(--y)}
+details{border-left:5px solid var(--accent)}
+.chips span{border-color:var(--accent)}
+.teaser:hover,.vbox:hover{border-color:var(--y)}
+
+@media (prefers-reduced-motion:reduce){.traces path{animation:none}.card{transition:none}.card:hover{transform:none}html{scroll-behavior:auto}}
