@@ -1,0 +1,27 @@
+name: Daily website report
+on:
+  schedule:
+    - cron: '30 17 * * *'   # 11:00 pm India time
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build report
+        run: python scripts/daily_report.py > report.md
+        env:
+          PSI_KEY: ${{ secrets.PSI_KEY }}
+      - name: Post report (GitHub emails it to you)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh issue list --state open --search "Daily website report in:title" --json number -q '.[0].number')
+          if [ -z "$n" ]; then
+            url=$(gh issue create --title "Daily website report" --body "Nightly reports appear below. @${{ github.repository_owner }}")
+            n=${url##*/}
+          fi
+          gh issue comment "$n" --body-file report.md
