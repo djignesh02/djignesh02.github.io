@@ -154,6 +154,7 @@ table{{border-collapse:collapse;width:100%}} td{{vertical-align:top;padding:3px 
 @media print{{body{{background:#fff}} .bar,#chat-root{{display:none!important}} .page{{box-shadow:none;margin:0;padding:0;max-width:none}} a{{color:#1c2421;text-decoration:none}} @page{{size:A4;margin:16mm 15mm}} h2{{break-after:avoid}} li,tr{{break-inside:avoid}}}}
 @media (max-width:640px){{.page{{padding:28px 20px}} td.w{{width:100px}}}}
 </style>
+<link rel="stylesheet" href="pro.css">
 </head>
 <body>
 <div class="bar"><a href="index.html">← Back to website</a><span>Updated {stamp}</span><button onclick="window.print()">Download PDF</button></div>
@@ -186,6 +187,7 @@ table{{border-collapse:collapse;width:100%}} td{{vertical-align:top;padding:3px 
 <p class="stamp">Publication lists are updated automatically from ORCID; last updated {stamp}.</p>
 </main>
 <script src="chat.js" defer></script>
+<script src="pro.js" defer></script>
 </body>
 </html>
 """
