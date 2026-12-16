@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects and books | Dr. Jigneshkumar P. Desai</title>
+<meta name="description" content="Completed projects, books, a buck converter calculator and feedback for Dr. J. P. Desai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="chip mono">JD</span>Dr. J. P. Desai</a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="index.html#teaching">Teaching</a></li>
+      <li><a href="index.html#students">Students</a></li>
+      <li><a href="index.html#books">Books</a></li>
+      <li><a href="index.html#publications">Publications</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="work.html">Projects &amp; Books</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="enquiry.html">Enquiry</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-head"><div class="wrap"><h1>Projects and books</h1></div></header>
+<section><div class="wrap"><h2>Completed and supervised projects</h2><div class="grid g3" style="margin-top:28px"><article class="card"><h3>Microgrid research project</h3><p>Principal Investigator. Ganpat University, 2024.</p></article><article class="card"><h3>Robot development, Robofest 3.0</h3><p>Principal Investigator. Funded by GUJCOST, 2023.</p></article><article class="card"><h3>High-gain DC-DC converter</h3><p>M.Tech project supervised for renewable applications, 2019.</p></article><article class="card"><h3>Differential relay with harmonic restraint</h3><p>Arduino and MATLAB hardware project supervised, 2019.</p></article><article class="card"><h3>PCB design CNC machine</h3><p>Arduino-based project supervised, 2019.</p></article><article class="card"><h3>Flexible power point tracking</h3><p>M.Tech project supervised on microgrid battery life, 2024.</p></article></div></div></section>
+<section><div class="wrap"><h2>Books</h2><div class="grid g3" style="margin-top:28px"><article class="card"><img src="images/book-crc-ai-protection.jpg" alt="Cover of Power System Protection with Artificial Intelligence Applications" onerror="this.remove()" style="width:120px;margin-bottom:12px"><h3>Power System Protection with Artificial Intelligence Applications</h3><p>CRC Press, 2025<br>ISBN 9781032513966</p><p><a href="https://www.amazon.in/s?k=9781032513966" target="_blank" rel="noopener">Find on Amazon</a></p></article><article class="card"><img src="images/book-power-electronics-pcb.jpg" alt="Cover of Power Electronics: Principles, Simulations, and PCB" onerror="this.remove()" style="width:120px;margin-bottom:12px"><h3>Power Electronics: Principles, Simulations, and PCB</h3><p>ANE Publications, 2025<br>ISBN 9789349830745</p><p><a href="https://www.amazon.in/s?k=9789349830745" target="_blank" rel="noopener">Find on Amazon</a></p></article><article class="card"><img src="images/book-wiley-special-machinery.jpg" alt="Cover of Special Electrical Machinery" onerror="this.remove()" style="width:120px;margin-bottom:12px"><h3>Special Electrical Machinery</h3><p>Wiley, 2024 (editor)<br>ISBN 9781394193615</p><p><a href="https://www.amazon.in/s?k=9781394193615" target="_blank" rel="noopener">Find on Amazon</a></p></article><article class="card"><img src="images/book-springer-power-swing.jpg" alt="Cover of Power Swing Detection and Generator Out-of-Step Protection" onerror="this.remove()" style="width:120px;margin-bottom:12px"><h3>Power Swing Detection and Generator Out-of-Step Protection</h3><p>Springer Nature, 2023<br>ISBN 9789811995453</p><p><a href="https://www.amazon.in/s?k=9789811995453" target="_blank" rel="noopener">Find on Amazon</a></p></article><article class="card"><img src="images/book-grin-ipmsm.jpg" alt="Cover of Speed Control of Interior Permanent Magnet Synchronous Machine" onerror="this.remove()" style="width:120px;margin-bottom:12px"><h3>Speed Control of Interior Permanent Magnet Synchronous Machine</h3><p>GRIN Verlag, 2022<br>ISBN 9783346731333</p><p><a href="https://www.amazon.in/s?k=9783346731333" target="_blank" rel="noopener">Find on Amazon</a></p></article><article class="card"><img src="images/book-grin-internal-arc.jpg" alt="Cover of Pressure Estimation During Internal Arc Test of Circuit Breaker" onerror="this.remove()" style="width:120px;margin-bottom:12px"><h3>Pressure Estimation During Internal Arc Test of Circuit Breaker</h3><p>GRIN Verlag, 2021<br>ISBN 9783346580689</p><p><a href="https://www.amazon.in/s?k=9783346580689" target="_blank" rel="noopener">Find on Amazon</a></p></article></div></div></section>
+<section><div class="wrap"><h2>Buck converter calculator</h2><p class="lead">Ideal continuous-conduction estimate, with 30% current ripple and 1% voltage ripple.</p><div class="card" style="max-width:460px">
+<label>Input voltage (V)<input id="vi" type="number" value="24"></label><label>Output voltage (V)<input id="vo" type="number" value="12"></label>
+<label>Load current (A)<input id="io" type="number" value="2"></label><label>Switching frequency (kHz)<input id="fs" type="number" value="100"></label><p id="out" aria-live="polite"></p></div>
+<script>function calc(){const g=i=>+document.getElementById(i).value,V=g('vi'),o=g('vo'),I=g('io'),f=g('fs')*1000,out=document.getElementById('out');
+if(!(o>0&&V>o&&I>0&&f>0)){out.textContent='Enter positive values, with output below input.';return}
+const D=o/V,dI=.3*I,L=(V-o)*D/(f*dI),C=dI/(8*f*.01*o);out.textContent=`Duty ${(D*100).toFixed(1)}% · L ≥ ${(L*1e6).toFixed(1)} µH · C ≥ ${(C*1e6).toFixed(1)} µF`}
+['vi','vo','io','fs'].forEach(i=>document.getElementById(i).addEventListener('input',calc));calc();</script></div></section>
+<section><div class="wrap"><h2>Feedback</h2><p class="lead">Worked with me, attended a course or read a book? Tell me how it went.</p><form class="card" style="max-width:560px" action="https://formsubmit.co/jpd.fetr@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Website feedback"><label>Name<input name="name" required></label><label>Email<input type="email" name="email" required></label>
+<label>Feedback<textarea name="message" rows="5" required></textarea></label><p><label><input type="checkbox" name="contact_ok" value="yes" style="width:auto"> You may email me about your projects, courses and books.</label></p>
+<p style="font-size:.85rem">Your details are sent to Dr. Desai by email through FormSubmit. This site also counts visits anonymously when hosted on Vercel.</p><button class="btn primary" type="submit" style="border:0;cursor:pointer">Send feedback</button></form></div></section>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Dr. Jigneshkumar P. Desai</span>
+    <span class="mono">PCB · Power electronics · Robotics · Teaching</span>
+    <span>Share: <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdjignesh02.github.io%2Fwork.html" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdjignesh02.github.io%2Fwork.html" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.linkedin.com/in/jigneshkumar-desai-7ab74045" target="_blank" rel="noopener">Follow on LinkedIn</a> · <a href="https://www.facebook.com/jigs.desai.7" target="_blank" rel="noopener">Follow on Facebook</a></span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+</script>
+<script src="chat.js" defer></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

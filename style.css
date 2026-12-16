@@ -203,3 +203,14 @@ details{border-left:5px solid var(--accent)}
 .teaser:hover,.vbox:hover{border-color:var(--y)}
 
 @media (prefers-reduced-motion:reduce){.traces path{animation:none}.card{transition:none}.card:hover{transform:none}html{scroll-behavior:auto}}
+
+/* ===== Professional theme (delete this block to return to the vibrant look) ===== */
+:root{--bg:#0d1626;--bg2:#111d31;--panel:#16243b;--line:#293a57;--text:#f2f5fa;--muted:#b4c0d3;
+--r:#d9a441;--y:#d9a441;--b:#d9a441;--g:#d9a441;--v:#d9a441;--copper:#d9a441;--copper2:#ebc77a;--radius:8px}
+nav{background:rgba(13,22,38,.94)} nav::after{height:1px;background:var(--line)}
+.hero{background:linear-gradient(180deg,#14233d,var(--bg))}
+.hero svg.traces{opacity:.15} .traces path{animation:none;stroke-dasharray:none}
+section{background:var(--bg)} section:nth-of-type(even){background:var(--bg2)}
+.stat,.card{border-top-width:2px} .card:hover{transform:none}
+.btn.primary{background:var(--copper)}
+input,textarea{width:100%;padding:10px 12px;margin:4px 0 12px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
