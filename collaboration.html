@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research collaboration | Dr. Jigneshkumar P. Desai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<link rel="stylesheet" href="pro.css">
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="chip mono">JD</span>Dr. J. P. Desai</a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="index.html#teaching">Teaching</a></li>
+      <li><a href="index.html#students">Students</a></li>
+      <li><a href="index.html#books">Books</a></li>
+      <li><a href="index.html#publications">Publications</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="products.html">Products</a></li><li><a href="blog.html">Blog</a></li><li><a href="opensource.html">Open source</a></li>
+      <li><a href="work.html">Projects &amp; Books</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="enquiry.html">Enquiry</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page" id="top"><div class="wrap"><h1>Research collaboration and updates</h1><p class="lead">Joint papers, book chapters, funded proposals and PhD research in power system protection, power electronics, AI and robotics.</p></div></header>
+<main><div class="wrap">
+<h2>Work with me</h2>
+<p class="lead">Send your topic, what you have done so far, the help you need and your timeline. Authorship follows each person’s actual contribution.</p>
+<div class="cta" style="margin-bottom:40px"><a class="btn primary" href="enquiry.html">Propose a collaboration</a><a class="btn ghost" href="index.html#publications">All publications</a></div>
+<h2>Latest publications</h2>
+<ul id="latest" style="margin:12px 0 40px 20px"><li><a href="index.html#publications">See the publication list</a></li></ul>
+<h2>Profiles and updates</h2>
+<p style="margin:8px 0 48px"><a href="https://www.linkedin.com/in/jigneshkumar-desai-7ab74045" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.facebook.com/jigs.desai.7" target="_blank" rel="noopener">Facebook</a> · <a href="https://scholar.google.com/citations?user=HQkLwc8AAAAJ" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://www.researchgate.net/profile/Jigneshkumar-Desai" target="_blank" rel="noopener">ResearchGate</a> · <a href="https://orcid.org/0000-0002-4985-1960" target="_blank" rel="noopener">ORCID</a></p>
+</div></main>
+<script>
+fetch('data/publications.json').then(r=>r.json()).then(d=>{
+  const u=document.getElementById('latest');
+  const items=d.items.slice().sort((a,b)=>b.year-a.year).slice(0,10);
+  if(!items.length)return; u.textContent='';
+  items.forEach(p=>{const li=document.createElement('li'),t=document.createElement(p.doi?'a':'span');t.textContent=p.title;if(p.doi){t.href='https://doi.org/'+p.doi;t.target='_blank';t.rel='noopener'}li.append(t,' ('+p.year+', '+p.venue+')');u.append(li)});
+}).catch(()=>{});
+</script>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Dr. Jigneshkumar P. Desai</span>
+    <span class="mono">PCB · Power electronics · Robotics · Teaching</span>
+    <span>Share: <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdjignesh02.github.io%2Fproducts.html" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdjignesh02.github.io%2Fproducts.html" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.linkedin.com/in/jigneshkumar-desai-7ab74045" target="_blank" rel="noopener">Follow on LinkedIn</a> · <a href="https://www.facebook.com/jigs.desai.7" target="_blank" rel="noopener">Follow on Facebook</a></span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+</script>
+<script src="chat.js" defer></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<a class="wa" href="https://wa.me/919427630486?text=Hello%2C%20I%20saw%20your%20website" target="_blank" rel="noopener">WhatsApp</a>
+<script src="pro.js" defer></script>
+</body>
+</html>
