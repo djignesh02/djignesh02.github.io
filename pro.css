@@ -12,3 +12,9 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.92)}
 .headshot{display:block;width:180px;height:180px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:4px solid var(--copper);margin-bottom:24px}
 .designs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
 .designs figure{margin:0}.designs img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}.designs figcaption{margin-top:10px}
+@media (max-width:1400px){nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:16px 24px;border-bottom:1px solid var(--line);max-height:calc(100vh - 64px);overflow-y:auto}nav ul.open{display:flex}.menu-btn{display:block}}
+.card{transition:transform .25s,box-shadow .25s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(0,0,0,.28)}
+h1{background:linear-gradient(100deg,var(--text) 55%,var(--copper2));-webkit-background-clip:text;background-clip:text}
+main section{padding:32px 0}main h2{margin-bottom:20px}.post{margin-bottom:20px}.post h3{margin-top:18px}.by{font-size:.85rem;color:var(--muted)}
+.scope{margin-top:32px;border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:16px}.scope canvas{display:block;width:100%;height:140px}.scope input{width:100%;accent-color:var(--copper)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
