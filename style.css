@@ -214,3 +214,7 @@ section{background:var(--bg)} section:nth-of-type(even){background:var(--bg2)}
 .stat,.card{border-top-width:2px} .card:hover{transform:none}
 .btn.primary{background:var(--copper)}
 input,textarea{width:100%;padding:10px 12px;margin:4px 0 12px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
+
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;background:#1fa855;color:#fff;font-weight:600;padding:11px 18px;border-radius:999px}
+footer{padding-bottom:80px}
+:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
