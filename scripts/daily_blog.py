@@ -16,7 +16,7 @@ for x in root.findall('a:entry',ns):
     names=[n.text for n in x.findall('a:author/a:name',ns)]
     s=t('summary')
     text=t('title')+' '+s
-    if not (re.search(POWER,text,re.I) and re.search(AI,text,re.I)): continue
+    if not ((re.search(POWER,t('title'),re.I) or len(re.findall(POWER,text,re.I))>1) and re.search(AI,text,re.I)): continue
     new.append({'title':t('title'),'link':t('id'),'authors':', '.join(names[:4])+(' et al.' if len(names)>4 else ''),'excerpt':s[:300].rsplit(' ',1)[0]+'…'})
     if len(new)==3: break
 if new and not any(d['date']==today for d in posts):
