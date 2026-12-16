@@ -18,7 +18,8 @@
     "i10_index": "5",
     "citations": "222+",
     "sci_papers": "9",
-    "scopus_papers": "17"
+    "scopus_papers": "17",
+    "expert_talks": "15"
   },
   "summary": "Associate Professor and researcher with 15 years of teaching and research in power systems and power electronics, and hands-on experience in PCB design, converter hardware, hardware-in-the-loop testing and robotics. Ph.D. (GTU, 2022) on blackout prevention by power swing detection and generator out-of-step protection. Author of books with Wiley, CRC Press and Springer Nature, holder of a granted utility patent and a granted design patent, and Principal Investigator on funded microgrid and robotics projects. IEEE Senior Member and reviewer for IEEE Transactions on Power Systems and IEEE Transactions on Power Delivery.",
   "interests": [
@@ -425,7 +426,9 @@
     ]
   ],
   "awards": [
-    "2025: IEARG Award in Research and Development, Math Think Foundation with Sharda University",
+    "2025: Alan Turing Excellence Award in Research and Development, IEARG Awards (Math Think Foundation with Sharda University)",
+    "2025: Best Paper, ICCI 2025, SVNIT Surat",
+    "2025: Session Chair, IEEE SPERT 2025",
     "2025: Research grant from KCG, Government of Gujarat, as Principal Investigator",
     "2023: Selected for Robofest 3.0 by GUJCOST with a robot development grant"
   ],
@@ -460,5 +463,57 @@
     "Open source: 5 MATLAB simulation models shared with the research community",
     "Robotics trainer for school students (mBlock, Arduino and Aviskar kits)"
   ],
-  "facebook": "https://www.facebook.com/jigs.desai.7"
+  "facebook": "https://www.facebook.com/jigs.desai.7",
+  "expert_talks": [
+    [
+      "30 Jul 2026",
+      "Renewable integration issues and hybrid energy systems",
+      "Department of Electrical Engineering, SKP University (online)"
+    ],
+    [
+      "Jul 2026",
+      "AI for sustainability, with hands-on",
+      "International summer school programme (online)"
+    ],
+    [
+      "Jun 2026",
+      "Lecture in STTP on recent technological advancements in smart and sustainable power systems",
+      "Department of Electrical Engineering, Ganpat University"
+    ],
+    [
+      "Feb 2026",
+      "Electric machines and design of electric and hybrid vehicles",
+      "SPCE, SPU"
+    ],
+    [
+      "Jan 2026",
+      "Machine learning algorithms and their MATLAB implementation",
+      "Faculty development programme, PPI, Parul University"
+    ],
+    [
+      "2 Jul 2025",
+      "Speed control of three-phase induction motors",
+      "Sankalchand Patel University"
+    ],
+    [
+      "Mar 2025",
+      "Advanced battery and thermal management in electric vehicles",
+      "STTP, GIDC Degree Engineering College, Navsari"
+    ],
+    [
+      "Sep 2024",
+      "Inverter-based resources: modelling, stability and grid impact",
+      "STTP, SVNIT"
+    ],
+    [
+      "Apr 2024",
+      "Selection of motors for electric vehicles",
+      ""
+    ],
+    [
+      "Mar 2024",
+      "Design and development of electric vehicles",
+      "Government Polytechnic, Navsari"
+    ]
+  ]
 }

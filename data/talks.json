@@ -1,1 +1,72 @@
-[]
+[
+ {
+  "date": "30 Jul 2026",
+  "topic": "Renewable integration issues and hybrid energy systems",
+  "host": "Department of Electrical Engineering, SKP University (online)",
+  "summary": "Online expert session.",
+  "linkedin": "urn:li:share:7488829070277836800"
+ },
+ {
+  "date": "Jul 2026",
+  "topic": "AI for sustainability, with hands-on",
+  "host": "International summer school programme (online)",
+  "summary": "Online talk with a hands-on component.",
+  "linkedin": "urn:li:share:7486310751561834498"
+ },
+ {
+  "date": "Jun 2026",
+  "topic": "Lecture in STTP on recent technological advancements in smart and sustainable power systems",
+  "host": "Department of Electrical Engineering, Ganpat University",
+  "summary": "Expert lecture in a five-day short-term training programme.",
+  "linkedin": "urn:li:ugcPost:7472147237146554368"
+ },
+ {
+  "date": "Feb 2026",
+  "topic": "Electric machines and design of electric and hybrid vehicles",
+  "host": "SPCE, SPU",
+  "summary": "For B.Tech Electrical Engineering students and faculty: electric machines, EV and hybrid vehicle design, and sustainable transportation.",
+  "linkedin": "urn:li:ugcPost:7432386910595121153"
+ },
+ {
+  "date": "Jan 2026",
+  "topic": "Machine learning algorithms and their MATLAB implementation",
+  "host": "Faculty development programme, PPI, Parul University",
+  "summary": "Expert sessions for faculty.",
+  "linkedin": "urn:li:share:7416097036883808256"
+ },
+ {
+  "date": "2 Jul 2025",
+  "topic": "Speed control of three-phase induction motors",
+  "host": "Sankalchand Patel University",
+  "summary": "Derivation of the governing equations and the fundamental speed control techniques.",
+  "linkedin": "urn:li:share:7358010071550771200"
+ },
+ {
+  "date": "Mar 2025",
+  "topic": "Advanced battery and thermal management in electric vehicles",
+  "host": "STTP, GIDC Degree Engineering College, Navsari",
+  "summary": "Expert talk in a short-term training programme.",
+  "linkedin": "urn:li:share:7303409458339049474"
+ },
+ {
+  "date": "Sep 2024",
+  "topic": "Inverter-based resources: modelling, stability and grid impact",
+  "host": "STTP, SVNIT",
+  "summary": "MATLAB modelling of grid-forming and grid-following technologies, grid impact and stability of two grid-forming systems.",
+  "linkedin": "urn:li:ugcPost:7244377725954670593"
+ },
+ {
+  "date": "Apr 2024",
+  "topic": "Selection of motors for electric vehicles",
+  "host": "",
+  "summary": "Talk on motor selection for EVs.",
+  "linkedin": "urn:li:share:7188086569168232449"
+ },
+ {
+  "date": "Mar 2024",
+  "topic": "Design and development of electric vehicles",
+  "host": "Government Polytechnic, Navsari",
+  "summary": "For electrical engineering students.",
+  "linkedin": "urn:li:ugcPost:7178368197849464833"
+ }
+]

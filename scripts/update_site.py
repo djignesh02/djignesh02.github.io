@@ -178,6 +178,7 @@ table{{border-collapse:collapse;width:100%}} td{{vertical-align:top;padding:3px 
 <h2>Research funding</h2><ul>{gr}</ul>
 <h2>Supervision</h2><p><b>Ph.D. scholars</b></p><ul>{phd}</ul><p><b>M.Tech / M.E. projects</b></p><ul>{ms}</ul>
 <h2>Awards and recognition</h2><ul>{li(e(x) for x in p["awards"])}</ul>
+<h2>Invited expert talks ({e(m.get("expert_talks", ""))} delivered; selected)</h2><ul>{li(e(t) + (", " + e(h) if h else "") + " (" + e(d) + ")" for d, t, h in p.get("expert_talks", []))}</ul>
 <h2>Editorial and reviewer roles</h2><ul>{li(e(x) for x in p["editorial"])}</ul>
 <h2>Professional memberships</h2><ul>{li(e(x) for x in p["memberships"])}</ul>
 <h2>Certifications</h2><ul>{li(e(x) for x in p["certifications"])}</ul>
