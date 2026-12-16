@@ -9,3 +9,6 @@ dialog.zoom{margin:auto;border:0;background:transparent;max-width:92vw;max-heigh
 dialog.zoom img{display:block;max-width:92vw;max-height:90vh;border-radius:8px}
 dialog.zoom::backdrop{background:rgba(5,9,18,.92)}
 .order{padding:56px 0}.order h2{margin-bottom:28px}.order .cta{margin-top:32px}
+.headshot{display:block;width:180px;height:180px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:4px solid var(--copper);margin-bottom:24px}
+.designs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.designs figure{margin:0}.designs img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}.designs figcaption{margin-top:10px}
