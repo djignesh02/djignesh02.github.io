@@ -32,6 +32,7 @@
       <li><a href="research.html">Code &amp; data</a></li>
       <li><a href="talks.html">Expert talks</a></li>
       <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="life.html">Personal life</a></li>
       <li><a href="videos.html">Videos</a></li>
       <li><a href="cv.html">CV</a></li>
       <li><a href="enquiry.html">Enquiry</a></li>
@@ -44,11 +45,12 @@
 <section><div class="wrap"><h2>Research records on Zenodo</h2><div class="grid g2"><article class="card"><span class="tag">2023 · CC BY 4.0</span><h3>Transmission line planning using global best artificial bee colony method</h3><p>Open record of the journal article, with its file.</p><p><a class="btn ghost" href="https://zenodo.org/records/8283449" target="_blank" rel="noopener">Open on Zenodo</a></p></article></div></div></section>
 <section><div class="wrap"><h2>Open-access papers and abstracts</h2><div id="oa"><p>See <a href="index.html#publications">all publications with DOI links</a>.</p></div></div></section>
 <script>
-fetch('data/openaccess.json').then(r=>r.json()).then(list=>{
+Promise.all(['data/openaccess.json','data/journal_covers.json'].map(u=>fetch(u).then(r=>r.json()))).then(([list,covers])=>{
   if(!list.length)return;const box=document.getElementById('oa');box.textContent='';
   const add=(p,tag,text)=>{const el=document.createElement(tag);if(text)el.textContent=text;p.append(el);return el};
   const link=(p,href,text)=>{if(!/^https?:/.test(href))return;const a=add(p,'a',text);a.href=href;a.target='_blank';a.rel='noopener';a.style.marginRight='16px'};
   list.forEach(w=>{const c=add(box,'article');c.className='card';c.style.marginBottom='16px';
+    const k=Object.keys(covers).find(n=>w.venue.startsWith(n));if(k){const i=add(c,'img');i.referrerPolicy='no-referrer';i.onerror=()=>i.remove();i.src=covers[k];i.alt='Cover of '+k;i.width=64;i.style.cssText='float:right;margin-left:12px;border-radius:4px'}
     add(c,'h3',w.title);add(c,'p',[w.venue,w.year,w.license&&w.license.toUpperCase()].filter(Boolean).join(' · '));
     if(w.abstract){const d=add(c,'details');add(d,'summary','Abstract');add(d,'p',w.abstract)}
     const p=add(c,'p');link(p,w.url,'Read the paper');link(p,w.pdf,'PDF')});

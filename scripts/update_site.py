@@ -97,13 +97,22 @@ def doi_html(d):
     return '<span class="nodoi">No DOI</span>'
 
 
+def cover_html(venue):
+    covers = load_json("journal_covers.json")
+    for name, url in covers.items():
+        if venue.startswith(name):
+            return (f'<img src="{e(url)}" alt="Cover of {e(name)}" width="56" loading="lazy" referrerpolicy="no-referrer" '
+                    'onerror="this.remove()" style="float:right;margin:0 0 8px 12px;border-radius:4px">')
+    return ""
+
+
 def site_block(items):
     groups = [("journal", "Journal articles"), ("conference", "Conference papers"), ("chapter", "Book chapters")]
     counts = {k: sum(1 for i in items if i["kind"] == k) for k, _ in groups}
     parts = [f'<p class="lead">{counts["journal"]} journal articles, {counts["conference"]} conference papers and {counts["chapter"]} book chapters, updated automatically from ORCID. Click a DOI to open the paper at the publisher.</p>']
     for n, (k, label) in enumerate(groups):
         lis = "\n".join(
-            f'<li><span class="yr">{e(i["year"])}</span><div><div class="t">{e(i["title"])}</div><div class="m">{e(i["venue"])}</div>{doi_html(i["doi"])}</div></li>'
+            f'<li><span class="yr">{e(i["year"])}</span><div>{cover_html(i["venue"])}<div class="t">{e(i["title"])}</div><div class="m">{e(i["venue"])}</div>{doi_html(i["doi"])}</div></li>'
             for i in items if i["kind"] == k)
         parts.append(f'<details{" open" if n == 0 else ""}><summary>{label} ({counts[k]})</summary><ul class="list">\n{lis}\n</ul></details>')
     return "\n".join(parts), counts
