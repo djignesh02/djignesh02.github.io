@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register for live seminars and online classes | Dr. Jigneshkumar P. Desai</title>
+<meta name="description" content="Register for live seminars and online classes by Dr. Jigneshkumar P. Desai in power systems, MATLAB, EVs, microgrids and AI, and get his blog updates by email.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.form{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:grid;gap:16px;max-width:760px}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form label{display:block;font-size:.88rem;color:var(--muted);margin-bottom:6px}
+.form input,.form select,.form textarea{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--copper);border-color:transparent}
+.form textarea{min-height:90px;resize:vertical}
+.check{display:flex;gap:10px;align-items:flex-start}.check input{width:auto;margin-top:5px}.check label{color:var(--text);font-size:.92rem;margin:0}
+.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0 0 26px;max-width:760px;padding:0;list-style:none}.perks li{border:1px solid var(--line);border-radius:6px;padding:12px 14px}.perks b{display:block}
+.form .err{color:#ff8a80;font-size:.82rem;margin-top:4px;display:none}
+.form button{justify-self:start;border:0;cursor:pointer;font:inherit}
+.note{color:var(--muted);font-size:.85rem}
+.sent{display:none;background:#123326;border:1px solid var(--green);border-radius:var(--radius);padding:18px;margin-bottom:22px;max-width:760px}
+@media (max-width:600px){.form .row{grid-template-columns:1fr}}
+</style>
+<link rel="canonical" href="https://djignesh02.github.io/register.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://djignesh02.github.io/register.html">
+<meta property="og:title" content="Register for live seminars and online classes | Dr. Jigneshkumar P. Desai">
+<meta property="og:description" content="Register for live seminars and online classes by Dr. Jigneshkumar P. Desai in power systems, MATLAB, EVs, microgrids and AI, and get his blog updates by email.">
+<meta property="og:image" content="https://djignesh02.github.io/images/pcb-design.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="pro.css">
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="chip mono">JD</span>Dr. J. P. Desai</a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="index.html#research">Research</a></li>
+      <li><a href="index.html#teaching">Teaching</a></li>
+      <li><a href="index.html#students">Students</a></li>
+      <li><a href="index.html#books">Books</a></li>
+      <li><a href="index.html#publications">Publications</a></li>
+      <li><a href="index.html#experience">Experience</a></li>
+      <li><a href="products.html">Products</a></li><li><a href="blog.html">Blog</a></li><li><a href="opensource.html">Open source</a></li>
+      <li><a href="work.html">Projects &amp; Books</a></li>
+      <li><a href="research.html">Code &amp; data</a></li>
+      <li><a href="talks.html">Expert talks</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="life.html">Personal life</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="enquiry.html">Enquiry</a></li>
+      <li><a href="register.html">Register</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <span class="kicker">Live seminars &amp; online classes</span>
+    <h1>Register for a seminar or class</h1>
+    <p class="lead">Choose a live seminar or an online class. I'll email you the date, joining link and any fee details. Registered learners also get my blog updates on AI and power electronics.</p>
+  </div>
+</header>
+
+<section style="border-top:none;padding-top:10px">
+  <div class="wrap">
+    <ul class="perks">
+      <li><b>Live seminars</b>Expert talks and webinars, online</li>
+      <li><b>Online classes</b>Simulation files and doubt-clearing sessions</li>
+      <li><b>Blog updates</b>A short email digest of new posts. Unsubscribe any time</li>
+    </ul>
+    <div class="sent" id="sent" role="status" tabindex="-1"></div>
+    <form class="form" id="register" novalidate>
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <div class="row">
+        <div><label for="name">Your name *</label><input id="name" name="name" autocomplete="name" required><div class="err">Enter your name.</div></div>
+        <div><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" required><div class="err">Enter a valid email address.</div></div>
+      </div>
+      <div class="row">
+        <div><label for="phone">WhatsApp number (optional)</label><input id="phone" name="whatsapp" type="tel" autocomplete="tel"></div>
+        <div><label for="org">College, company or city (optional)</label><input id="org" name="organisation"></div>
+      </div>
+      <div class="row">
+        <div><label for="program">Register for *</label>
+          <select id="program" name="program" required>
+            <option value="">Choose one</option>
+            <optgroup label="Live">
+              <option>Next live seminar / webinar</option>
+              <option>Live workshop or FDP for my institute</option>
+            </optgroup>
+            <optgroup label="Online classes">
+              <option>Power System Protection Masterclass</option>
+              <option>MATLAB for Power Engineers</option>
+              <option>Electric Vehicle Technology</option>
+              <option>Microgrid Design &amp; Protection</option>
+              <option>AI in Power Systems</option>
+              <option>Smart Grid Technology</option>
+              <option>Protection of Transmission Line (MOOC)</option>
+            </optgroup>
+            <optgroup label="Updates only">
+              <option>Blog updates only</option>
+            </optgroup>
+          </select><div class="err">Choose a seminar or class.</div></div>
+        <div><label for="role">I am a (optional)</label>
+          <select id="role" name="role"><option value="">Choose one</option><option>Student (UG)</option><option>Student (PG / Ph.D.)</option><option>Faculty</option><option>Industry professional</option><option>Other</option></select></div>
+      </div>
+      <div><label for="msg">Anything you want covered? (optional)</label><textarea id="msg" name="message"></textarea></div>
+      <div class="check"><input type="checkbox" id="consent" name="consent" value="yes" required><label for="consent">Email me about this seminar or class and send my blog updates. I can unsubscribe from any email with one click. *</label></div>
+      <div class="err" id="consent-err">Tick the box so I can send you the joining details.</div>
+      <button class="btn primary" type="submit">Register</button>
+      <p class="note">Your details are used only to send you seminar and class details and blog updates, and are never shared. See the <a href="privacy.html">privacy page</a>.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Dr. Jigneshkumar P. Desai</span>
+    <span class="mono">PCB · Power electronics · Robotics · Teaching</span>
+    <span>Share: <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdjignesh02.github.io%2Fregister.html" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdjignesh02.github.io%2Fregister.html" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.linkedin.com/in/jigneshkumar-desai-7ab74045" target="_blank" rel="noopener">Follow on LinkedIn</a> · <a href="https://www.facebook.com/jigs.desai.7" target="_blank" rel="noopener">Follow on Facebook</a></span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+</script>
+<script src="register.js?v=1"></script>
+<script src="chat.js" defer></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<a class="wa" href="https://wa.me/919427630486?text=Hello%2C%20I%20saw%20your%20website" target="_blank" rel="noopener">WhatsApp</a>
+<script src="pro.js" defer></script>
+</body>
+</html>

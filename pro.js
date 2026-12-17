@@ -1,7 +1,7 @@
 (function(){
   var m=document.getElementById('menu');if(!m)return;
   var root=location.pathname.indexOf('/solar/')>-1?'../':'';
-  var items=[['Software',root+'index.html#software'],['Courses',root+'courses.html'],['Consultancy',root+'consultancy.html']];
+  var items=[['Software',root+'index.html#software'],['Courses',root+'courses.html'],['Consultancy',root+'consultancy.html'],['Register',root+'register.html']];
   var hrefs=[].map.call(m.querySelectorAll('a'),function(a){return a.getAttribute('href')});
   var first=m.querySelector('li');
   items.forEach(function(it){

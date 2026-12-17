@@ -19,3 +19,12 @@ Google Scholar has no public API and blocks automated access, so new papers reac
 
 ## Enquiry form
 The form sends to jpd.fetr@gmail.com through FormSubmit (formsubmit.co). The first submission sends a one-time activation email to that address; click the link in it once to start receiving enquiries.
+
+## Monthly headline
+`headline.js` changes the home-page headline on the 1st of every month (India time). Edit its `HEADLINES` list to change the wording; there is one entry per month.
+
+## Achievement details
+Achievement cards and the patents/funding cards open a pop-up with full details and a shareable link (for example `index.html#detail-icci-2025`). Edit the `DETAILS` list in `details.js` to change them, and add `data-detail="your-id"` to any card to make it clickable.
+
+## Seminar and class registrations, blog updates by email
+`register.html` takes registrations. Setup for automatic blog-update emails: `newsletter/SETUP.md`.
