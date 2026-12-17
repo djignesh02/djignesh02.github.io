@@ -80,3 +80,51 @@ a.stat:hover small::after,a.stat:focus-visible small::after{opacity:1}
 #achievements .card[hidden]{display:none}
 /* centre the pop-up (the base stylesheet resets margins) */
 .detail-dlg{margin:auto;position:fixed;inset:0;height:fit-content}
+
+/* Contact section: high-contrast teal, cream and coral palette */
+#contact.contact{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(135deg,#102e2b 0%,#173e38 68%,#24564d 100%);
+  color:var(--paper);
+}
+#contact.contact::before{
+  content:"";
+  position:absolute;
+  width:260px;
+  height:260px;
+  right:-150px;
+  bottom:-150px;
+  border:34px solid rgba(201,239,99,.12);
+  border-radius:50%;
+  pointer-events:none;
+}
+#contact .kicker{color:var(--lime)}
+#contact .kicker::before{background:var(--lime);box-shadow:0 0 0 4px rgba(201,239,99,.12)}
+#contact h2{color:#fff}
+#contact h2::after{background:var(--coral);width:88px}
+#contact .lead{color:#d7e4df}
+#contact .card{
+  background:var(--white);
+  border:1px solid rgba(247,246,240,.38);
+  box-shadow:0 18px 38px rgba(7,31,27,.22);
+  color:var(--ink);
+}
+#contact .card h3{color:var(--ink)}
+#contact .card p{color:#52635c}
+#contact .card a{color:#167c79;text-decoration-thickness:1.5px;text-underline-offset:3px}
+#contact .card a:hover{color:#a94838}
+#contact .card:nth-child(3n+1){border-top:5px solid var(--coral)}
+#contact .card:nth-child(3n+2){border-top:5px solid var(--lime)}
+#contact .card:nth-child(3n){border-top:5px solid #66b9c5}
+#contact .btn.primary{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+#contact .btn.ghost{border-color:rgba(247,246,240,.72);color:#fff}
+
+@media (max-width:600px){
+  #contact.contact{padding:72px 0}
+  #contact h2::after{width:72px;height:4px}
+  #contact .lead{margin-bottom:28px}
+  #contact .cta{gap:10px}
+  #contact .cta .btn{width:100%;justify-content:center}
+  #contact .card{box-shadow:0 12px 26px rgba(7,31,27,.16)}
+}
