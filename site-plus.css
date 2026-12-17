@@ -65,6 +65,15 @@ a.stat:hover small::after,a.stat:focus-visible small::after{opacity:1}
 .reg-band li{border:1px solid rgba(247,246,240,.22);border-radius:6px;padding:12px 14px}
 .reg-band li b{display:block;color:var(--lime)}
 
+/* The section's ID overrides the alternating section background in pro.css. */
+#live.reg-band{background:linear-gradient(135deg,#102e2b 0%,#173e38 68%,#24564d 100%);color:#f7f6f0}
+#live .kicker,#live h2{color:#fff}
+#live .kicker::before{background:var(--lime);box-shadow:0 0 0 4px rgba(201,239,99,.16)}
+#live .lead{color:#e1ece8}
+#live.reg-band li{background:rgba(7,31,27,.3);border-color:rgba(247,246,240,.3);color:#f1f5f2}
+#live.reg-band li b{color:#d8fa83}
+#live .btn.ghost{color:#fff;border-color:rgba(255,255,255,.72)}
+
 /* Headline is now the page's h1: keep the two coloured words */
 .hero h1.hero-title span:nth-of-type(1){font-family:Georgia,serif;font-weight:400;font-style:italic;color:var(--coral);-webkit-text-fill-color:var(--coral)}
 .hero h1.hero-title span:nth-of-type(2){color:#167c79;-webkit-text-fill-color:#167c79}
