@@ -1,5 +1,28 @@
 [
  {
+  "date": "17 Dec 2026",
+  "papers": [
+   {
+    "title": "Preliminary Exploration of Large Models Based on Self-Supervised Learning for Health Monitoring of Power Electronic Converters",
+    "link": "http://arxiv.org/abs/2610.18138v1",
+    "authors": "Xinyuan Liao, Xiangtian Deng, Yang Liu, Zhaobing Cai et al.",
+    "excerpt": "Current artificial intelligence (AI) methods for power electronics converters make limited use of the abundant unlabeled data generated during real-world operation. This underexplored resource holds significant potential for advancing model performance. To address this gap, this paper presents…"
+   },
+   {
+    "title": "Flatness-based Neural Network Control of DC-DC Converters",
+    "link": "http://arxiv.org/abs/2609.39849v1",
+    "authors": "Kamakshi Tatkare, Ufuk Topcu, Brian Johnson",
+    "excerpt": "In this work, we present a simple method to engineer a small neural network to control power converters. Learning-based methods have emerged as a promising approach for power converter control over wide operating point variations. However, many of these approaches do not exploit the analytical…"
+   },
+   {
+    "title": "Parameter Estimation of Power Electronic Converters with Differentiable Physics Simulation",
+    "link": "http://arxiv.org/abs/2608.30915v1",
+    "authors": "Pingjunjin Tan, Chunlin Lv, Jinjun Liu, Yang Li",
+    "excerpt": "This article proposes a differentiable physics simulation (DP simulation)-based parameter estimation method for the condition monitoring of power electronic converters. In the proposed method, the time-domain simulation of converter dynamics is embedded into a differentiable computational graph,…"
+   }
+  ]
+ },
+ {
   "date": "16 Dec 2026",
   "papers": [
    {
