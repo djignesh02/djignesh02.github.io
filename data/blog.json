@@ -1,5 +1,28 @@
 [
  {
+  "date": "18 Dec 2026",
+  "papers": [
+   {
+    "title": "Neural Controlled Differential Equations for EMT-Level Surrogate Modeling of Grid-Forming Inverters",
+    "link": "http://arxiv.org/abs/2607.16258v1",
+    "authors": "Jiagang Qu, Yong Tao, Dan Wang, Enyi Li et al.",
+    "excerpt": "The application of artificial intelligence methods in power electronic converter modeling is becoming increasingly widespread, but existing applications still face many challenges, such as difficulties in multi-time-scale hybrid analysis and the lack of physics-aware evaluation criteria and…"
+   },
+   {
+    "title": "Quantized Probabilistic AI for Gear Fault Diagnosis in Motor Drives",
+    "link": "http://arxiv.org/abs/2605.05032v1",
+    "authors": "Subham Sahoo, Huai Wang, Frede Blaabjerg",
+    "excerpt": "Deploying large artificial intelligence (AI) models in power electronics often demands high computational resources. Driven by the quantization paradigm, this digest proposes a quantization-aware training (QAT) principle to substantially minimize the number of bits required and simultaneously…"
+   },
+   {
+    "title": "Unlocking Embodied Probabilistic Computational Features in Motor Drives",
+    "link": "http://arxiv.org/abs/2605.05001v1",
+    "authors": "Subham Sahoo, Huai Wang, Frede Blaabjerg",
+    "excerpt": "Artificial intelligence (AI)-driven fault diagnosis in motor drives often requires significant computational efforts and time for re-training, in addition to the limited knowledge behind the model and suitability of training and learning mechanisms. This work bridges this gap by proposing a…"
+   }
+  ]
+ },
+ {
   "date": "17 Dec 2026",
   "papers": [
    {
