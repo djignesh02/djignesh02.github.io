@@ -21,7 +21,7 @@ for p in pages:
 for a,page in sorted(assets.items()):
     code,body,_=get(a)
     if code!=200: broken.append(f"- `{a[len(BASE):]}` on {page} ({code})")
-    elif len(body)>500_000: broken.append(f"- `{a[len(BASE):]}` is large ({len(body)//1024} KB); compress it")
+    elif len(body)>(3_000_000 if a.endswith('.mp4') else 500_000): broken.append(f"- `{a[len(BASE):]}` is large ({len(body)//1024} KB); compress it")
 
 now=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30)))
 print(f"## Website report, {now:%d %b %Y, %H:%M} IST\n")
