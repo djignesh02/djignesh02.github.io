@@ -160,7 +160,16 @@ h1{{font-size:26px;margin:0}} h2{{font-size:15px;text-transform:uppercase;letter
 p,li,td{{font-size:13.5px}} ul{{margin:4px 0;padding-left:18px}} li{{margin-bottom:3px}}
 table{{border-collapse:collapse;width:100%}} td{{vertical-align:top;padding:3px 0}} td.w{{width:150px;color:#555;font-family:system-ui,sans-serif;font-size:12.5px}}
 .s{{color:#555;font-size:12.5px}} a{{color:#0c447c}} .stamp{{font-size:11.5px;color:#666;margin-top:24px;font-family:system-ui,sans-serif}}
-@media print{{body{{background:#fff}} .bar,#chat-root{{display:none!important}} .page{{box-shadow:none;margin:0;padding:0;max-width:none}} a{{color:#1c2421;text-decoration:none}} @page{{size:A4;margin:16mm 15mm}} h2{{break-after:avoid}} li,tr{{break-inside:avoid}}}}
+@media print{{body{{background:#fff}} .bar,#chat-root{{display:none!important}} .page{{box-shadow:none;margin:0;padding:0;max-width:none}} a{{color:#1c2421;text-decoration:none}} .page{{max-width:860px}}
+.page .metrics,.page td.w,.page .stamp{{font-family:Georgia,'Times New Roman',serif}}
+.page h1{{font-size:30px}} .page h2{{font-size:16px;margin-top:24px}}
+.page p,.page li,.page td{{font-size:15.5px;line-height:1.55}}
+.page .sub,.page .contact{{font-size:15px}}
+.page .metrics,.page .s,.page td.w,.page .stamp{{font-size:13.5px}}
+.page .metrics{{border-top:1px solid #cfdcd6;border-bottom:1px solid #cfdcd6;padding:7px 0}}
+.page td.w{{width:170px;padding-right:10px}}
+@media (max-width:640px){{.page td.w{{width:92px}}}}
+@page{{size:A4;margin:16mm 15mm}} h2{{break-after:avoid}} li,tr{{break-inside:avoid}}}}
 @media (max-width:640px){{.page{{padding:28px 20px}} td.w{{width:100px}}}}
 </style>
 <link rel="stylesheet" href="pro.css" media="screen">
@@ -173,9 +182,10 @@ table{{border-collapse:collapse;width:100%}} td{{vertical-align:top;padding:3px 
 html,body{{background:#fff!important;margin:0;padding:0}}
 body>:not(main){{display:none!important}}
 .page{{max-width:none;margin:0!important;padding:0!important;box-shadow:none}}
-.page h1{{font-size:18pt}} .page h2{{font-size:11pt;margin:11pt 0 5pt;break-after:avoid}}
-.page p,.page li,.page td,.page .sub,.page .contact{{font-size:10pt;line-height:1.35}}
-.page .metrics,.page .s,.page td.w,.page .stamp{{font-size:9pt}}
+.page h1{{font-size:21pt}} .page h2{{font-size:12.5pt;margin:12pt 0 6pt;break-after:avoid}}
+.page p,.page li,.page td,.page .sub,.page .contact{{font-size:11pt;line-height:1.4}}
+.page .metrics,.page .s,.page td.w,.page .stamp{{font-size:10pt}}
+.page td.w{{width:112pt}}
 .page a{{color:inherit;text-decoration:none;overflow-wrap:anywhere}}
 ul,ol{{margin:2pt 0;padding-left:16pt}} li,tr{{break-inside:avoid}} p{{orphans:3;widows:3}}
 *{{-webkit-print-color-adjust:exact;print-color-adjust:exact;animation:none!important;transition:none!important;opacity:1!important;transform:none!important}}
