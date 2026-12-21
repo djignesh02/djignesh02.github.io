@@ -235,3 +235,5 @@ footer{padding-bottom:80px}
 .noimg small{font:400 .95rem Inter,sans-serif;color:var(--muted);margin-top:8px}
 .brand{margin-right:20px}
 @media (min-width:1151px){nav ul{gap:13px}}
+
+:where(img[width][height]){height:auto}

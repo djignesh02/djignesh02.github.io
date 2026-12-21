@@ -226,7 +226,7 @@ def main():
             f.write(s2)
 
     with open(os.path.join(ROOT, "cv.html"), "w", encoding="utf-8") as f:
-        f.write(cv_page(p, items, counts, stamp))
+        f.write(cv_page(p, items, counts, stamp).replace("</head>", '<link rel="canonical" href="https://djignesh02.github.io/cv.html">\n<meta property="og:title" content="CV | Dr. Jigneshkumar Pramodbhai Desai">\n<meta property="og:url" content="https://djignesh02.github.io/cv.html">\n<meta property="og:image" content="https://djignesh02.github.io/images/linkedin-preview.jpg">\n<link rel="icon" href="data:image/svg+xml,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'><text y=\'.9em\' font-size=\'90\'>⚡</text></svg>">\n' + "</head>", 1))
     print(f"Done: {counts}, ORCID live = {live}")
 
 
