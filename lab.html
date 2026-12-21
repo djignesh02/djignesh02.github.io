@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power Swing Lab | Dr. J. P. Desai</title>
+<meta name="description" content="Interactive power swing and out-of-step protection lab: clear a fault on a single machine infinite bus system and watch the impedance path on the R-X plane.">
+<link rel="canonical" href="https://djignesh02.github.io/lab.html">
+<link rel="stylesheet" href="style.css">
+<style>
+.lab{max-width:960px;margin:auto;padding:32px 16px}.lab label{display:block;margin:12px 0 4px}.lab input{width:100%;max-width:420px}
+.lab canvas{width:100%;max-width:460px;background:#0b1411;border-radius:8px}.views{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px}.views>div{flex:1;min-width:280px}
+#verdict{font-size:1.2rem;font-weight:700}
+</style>
+</head>
+<body>
+<main class="lab">
+<p><a href="index.html">Back to website</a></p>
+<h1>Can your relay survive the swing?</h1>
+<p>A three-phase fault hits the sending bus and one line is tripped to clear it. Choose how fast the breaker acts, then run the system. The relay must block on a recoverable swing and trip when the generator slips a pole.</p>
+<label for="t">Fault clearing time: <b id="tv"></b> ms</label><input type="range" id="t" min="20" max="600" step="5" value="150">
+<label for="p">Generator loading: <b id="pv"></b> pu</label><input type="range" id="p" min="0.3" max="1.2" step="0.05" value="0.9">
+<label for="h">Inertia constant H: <b id="hv"></b> s</label><input type="range" id="h" min="2" max="10" step="0.5" value="5">
+<p><button class="btn primary" id="run">Run the fault</button> <button class="btn primary" id="cct">Find critical clearing time</button></p>
+<p id="verdict" role="status"></p>
+<div class="views">
+<div><h2>Impedance seen by the relay (R-X)</h2><canvas id="rx" width="460" height="360" role="img" aria-label="Impedance trajectory between two pairs of blinders"></canvas><p>Solid lines are the inner blinders, dashed lines the outer ones.</p></div>
+<div><h2>Rotor angle against time</h2><canvas id="d" width="460" height="360" role="img" aria-label="Rotor angle over three seconds"></canvas><p>The horizontal line marks 180 degrees.</p></div>
+</div>
+<p><small>Simplified classical model for teaching: E = 1.2 pu, V = 1.0 pu, no damping or losses, 50 Hz. It is not for relay setting.</small></p>
+</main>
+<script>
+const $=i=>document.getElementById(i),E=1.2,V=1,XA=.3,XPRE=.7,XPOST=.9,RI=.5,RO=.8,DT=.001;
+function sim(tc,Pm,H){
+  if(Pm*XPOST>=E)return null;
+  const M=2*H/(2*Math.PI*50);let d=Math.asin(Pm*XPRE/E),w=0,pts=[],slip=false;
+  for(let t=-.1;t<3;t+=DT){
+    const fault=t>=0&&t<tc,X=t<0?XPRE:XPOST,pe=fault?0:E*V/X*Math.sin(d);
+    if(t>=0){w+=(Pm-pe)/M*DT;d+=w*DT}
+    const a=E*Math.cos(d),b=E*Math.sin(d),den=(a-V)**2+b*b;
+    const re=(a*(a-V)+b*b)/den,im=(b*(a-V)-a*b)/den;
+    pts.push({t,d,R:fault?0:-X*im,X:fault?0:X*re-XA});
+    if(d>Math.PI){slip=true}
+    if(d>2*Math.PI)break;
+  }
+  return {pts,slip};
+}
+function axes(c){const g=c.getContext('2d');g.clearRect(0,0,460,360);g.lineWidth=1;g.strokeStyle='#4d6158';return g}
+const line=(g,x1,y1,x2,y2)=>{g.beginPath();g.moveTo(x1,y1);g.lineTo(x2,y2);g.stroke()};
+let frame;
+function run(){
+  cancelAnimationFrame(frame);
+  const tc=$('t').value/1000,r=sim(tc,+$('p').value,+$('h').value);
+  if(!r){$('verdict').textContent='No stable operating point after line tripping. Reduce the loading.';return}
+  const rx=axes($('rx')),dg=axes($('d')),X=R=>230+R*130,Y=x=>220-x*130,TX=t=>(t+.1)/3.1*460,DY=d=>340-d*180/Math.PI;
+  line(rx,0,Y(0),460,Y(0));line(rx,X(0),0,X(0),360);line(dg,0,340,460,340);line(dg,0,DY(Math.PI),460,DY(Math.PI));
+  rx.strokeStyle='#e0a458';for(const s of[-1,1]){line(rx,X(s*RI),0,X(s*RI),360);rx.setLineDash([6,6]);line(rx,X(s*RO),0,X(s*RO),360);rx.setLineDash([])}
+  $('verdict').textContent='Running';
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;let i=1;
+  (function step(){
+    const end=still?r.pts.length:Math.min(i+20,r.pts.length);
+    for(;i<end;i++){const a=r.pts[i-1],b=r.pts[i];
+      rx.lineWidth=2;rx.strokeStyle='#c9ef63';if(Math.abs(a.R-b.R)<.3)line(rx,X(a.R),Y(a.X),X(b.R),Y(b.X));
+      dg.lineWidth=2;dg.strokeStyle='#c9ef63';line(dg,TX(a.t),DY(a.d),TX(b.t),DY(b.d))}
+    if(i<r.pts.length)frame=requestAnimationFrame(step);
+    else $('verdict').textContent=r.slip?'Out of step: the generator slipped a pole. The relay should trip to separate it.':'Stable power swing: the relay should block the distance element and ride through.';
+  })();
+}
+$('run').onclick=run;
+$('cct').onclick=()=>{const P=+$('p').value,H=+$('h').value;if(!sim(0,P,H))return run();
+  let lo=0,hi=1;for(let k=0;k<12;k++){const m=(lo+hi)/2;sim(m,P,H).slip?hi=m:lo=m}
+  run();cancelAnimationFrame(frame);$('t').value=Math.floor(lo*200)*5;show();run();
+  $('cct').textContent='Critical clearing time: '+Math.round(lo*1000)+' ms';};
+const show=()=>{for(const[i,o]of[['t','tv'],['p','pv'],['h','hv']])$(o).textContent=$(i).value};
+for(const i of['t','p','h'])$(i).oninput=()=>{show();if(i!=='t')$('cct').textContent='Find critical clearing time'};
+show();run();
+</script>
+</body>
+</html>
